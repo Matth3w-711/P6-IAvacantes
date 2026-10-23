@@ -1,0 +1,1 @@
+# Este módulo sirve para hacer pruebas que quizás, o no, se integren al proyecto más adelante.

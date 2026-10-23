@@ -1,0 +1,10 @@
+# Archivos de variables de entorno y credenciales
+.env
+
+# Carpetas de Python (archivos temporales y cachés)
+__pycache__/
+*.pyc
+
+# Archivos del sistema operativo
+.DS_Store
+Thumbs.db

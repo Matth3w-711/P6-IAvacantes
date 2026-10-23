@@ -1,0 +1,362 @@
+id_general,url_vacante,source,extraction_date,puesto,annual_salary,salary_currency,ia_status,ia_terms,modalidad,location
+adzuna1,https://www.adzuna.com.mx/details/5589628504?utm_medium=api&utm_source=7fe752c9,adzuna,2026-10-19,Documentation Agent,120256.0,MXN,no,,presencial,Mexico
+adzuna2,https://www.adzuna.com.mx/details/4854290397?utm_medium=api&utm_source=7fe752c9,adzuna,2026-10-19,Desarrollador Backend - Por proyecto de 5 meses y presencial,384000.0,MXN,no,,presencial,Mexico
+adzuna3,https://www.adzuna.com.mx/details/5522071888?utm_medium=api&utm_source=7fe752c9,adzuna,2026-10-19,Senior Software Engineer with Accounting Experience (LATAM),87000.0,MXN,no,,presencial,Mexico
+adzuna4,https://www.adzuna.com.mx/details/5584569492?utm_medium=api&utm_source=7fe752c9,adzuna,2026-10-19,Becario de TI,36000.0,MXN,no,,presencial,Mexico
+adzuna5,https://www.adzuna.com.mx/details/5849680229?utm_medium=api&utm_source=7fe752c9,adzuna,2026-10-19,Biology Expert - AI Trainer (Mexico),83200.0,MXN,si,ai,remoto,Mexico
+adzuna6,https://www.adzuna.com.mx/details/5672547313?utm_medium=api&utm_source=7fe752c9,adzuna,2026-10-19,FBS AIOps Engineer,1.0,MXN,no,,presencial,Mexico
+adzuna7,https://www.adzuna.com.mx/details/5815811113?utm_medium=api&utm_source=7fe752c9,adzuna,2026-10-19,Desarrollador Python Full Stack Sr - REMOTO - 2795,450000.0,MXN,no,,remoto,Mexico
+adzuna8,https://www.adzuna.com.mx/details/5805329561?utm_medium=api&utm_source=7fe752c9,adzuna,2026-10-19,Software Developer (Connectivity Solutions for Linear Actuators),738000.0,MXN,no,,presencial,Mexico
+adzuna9,https://www.adzuna.com.mx/details/5882754210?utm_medium=api&utm_source=7fe752c9,adzuna,2026-10-19,Software Engineer in Test II,1200.0,MXN,no,,presencial,Mexico
+adzuna10,https://www.adzuna.com.mx/details/5840384638?utm_medium=api&utm_source=7fe752c9,adzuna,2026-10-19,Data Engineer- Azure,18.0,MXN,no,,presencial,Mexico
+adzuna11,https://www.adzuna.com.mx/details/5905909113?utm_medium=api&utm_source=7fe752c9,adzuna,2026-10-19,Técnico de Soporte y Mantenimiento TPV en CDMX Sur con Auto o Moto,162000.0,MXN,no,,presencial,Mexico
+adzuna12,https://www.adzuna.com.mx/details/5835734897?utm_medium=api&utm_source=7fe752c9,adzuna,2026-10-19,Desarrollador Android,336000.0,MXN,no,,presencial,Mexico
+adzuna13,https://www.adzuna.com.mx/details/5814442393?utm_medium=api&utm_source=7fe752c9,adzuna,2026-10-19,Trainee Ing. Industrial sin experiencia para empresa de TI,126000.0,MXN,no,,presencial,Mexico
+adzuna14,https://www.adzuna.com.mx/details/5933448107?utm_medium=api&utm_source=7fe752c9,adzuna,2026-10-19,Técnico de terminales bancarias (TPV),144000.0,MXN,no,,remoto,Mexico
+adzuna15,https://www.adzuna.com.mx/details/5905899957?utm_medium=api&utm_source=7fe752c9,adzuna,2026-10-19,Backend Developer (Mexico),130000.0,MXN,si,ai,presencial,Mexico
+adzuna16,https://www.adzuna.com.mx/details/5889567283?utm_medium=api&utm_source=7fe752c9,adzuna,2026-10-19,Sr. Software Engineer (MXC),1200.0,MXN,no,,presencial,Mexico
+adzuna17,https://www.adzuna.com.mx/details/5901691840?utm_medium=api&utm_source=7fe752c9,adzuna,2026-10-19,"Senior Software Architec - Java, Spring Boot, AWS",810000.0,MXN,no,,presencial,Mexico
+adzuna18,https://www.adzuna.com.mx/details/5879939242?utm_medium=api&utm_source=7fe752c9,adzuna,2026-10-19,Diseñador Web Especialista en WordPress y Campañas Digitales,159000.0,MXN,no,,presencial,Mexico
+adzuna19,https://www.adzuna.com.mx/details/5930852687?utm_medium=api&utm_source=7fe752c9,adzuna,2026-10-19,Desarrollador Front End React,540000.0,MXN,no,,presencial,Mexico
+adzuna20,https://www.adzuna.com.mx/details/5784270244?utm_medium=api&utm_source=7fe752c9,adzuna,2026-10-19,Consultor de implementación de software,198000.0,MXN,no,,presencial,Mexico
+adzuna21,https://www.adzuna.com.mx/details/5912660546?utm_medium=api&utm_source=7fe752c9,adzuna,2026-10-19,"Software Engineer (Cloud, DevEx)",75000.0,MXN,no,,remoto,Mexico
+adzuna22,https://www.adzuna.com.mx/details/5634882453?utm_medium=api&utm_source=7fe752c9,adzuna,2026-10-19,Staff Software Engineer,2220000.0,MXN,no,,presencial,Mexico
+adzuna23,https://www.adzuna.com.mx/details/5884843442?utm_medium=api&utm_source=7fe752c9,adzuna,2026-10-19,Senior MLOps Engineer,153850.0,MXN,si,"machine learning, generative ai, ai, nlp",presencial,Mexico
+adzuna24,https://www.adzuna.com.mx/details/5699790205?utm_medium=api&utm_source=7fe752c9,adzuna,2026-10-19,Technical Product Owner - ONLY México - Fully Remote,65000.0,MXN,no,,remoto,Mexico
+adzuna25,https://www.adzuna.com.mx/details/5130000925?utm_medium=api&utm_source=7fe752c9,adzuna,2026-10-19,SU - Back-End Developer,48000.0,MXN,no,,remoto,Mexico
+adzuna26,https://www.adzuna.com.mx/details/5908322311?utm_medium=api&utm_source=7fe752c9,adzuna,2026-10-19,Senior Front End Engineer,85000.0,MXN,si,ai,presencial,Mexico
+adzuna27,https://www.adzuna.com.mx/details/5882775980?utm_medium=api&utm_source=7fe752c9,adzuna,2026-10-19,Yura Harness Supervisor de Seguridad Industrial y Medio Ambiente,144000.0,MXN,no,,presencial,Mexico
+adzuna28,https://www.adzuna.com.mx/details/5934348130?utm_medium=api&utm_source=7fe752c9,adzuna,2026-10-19,Soporte SOC N1 FW EDR SIEM Remoto,288000.0,MXN,no,,remoto,Mexico
+adzuna29,https://www.adzuna.com.mx/details/5934358391?utm_medium=api&utm_source=7fe752c9,adzuna,2026-10-19,Security Engineer IAM PAM CyberArk,450000.0,MXN,no,,presencial,Mexico
+adzuna30,https://www.adzuna.com.mx/details/5558318658?utm_medium=api&utm_source=7fe752c9,adzuna,2026-10-19,Ingeniero de soporte e implementación TI,180000.0,MXN,no,,presencial,Mexico
+adzuna31,https://www.adzuna.com.mx/details/5832078116?utm_medium=api&utm_source=7fe752c9,adzuna,2026-10-19,IT Operations Specialist (CDMX),600000.0,MXN,si,"ia, ai",presencial,Mexico
+adzuna32,https://www.adzuna.com.mx/details/5869189766?utm_medium=api&utm_source=7fe752c9,adzuna,2026-10-19,Ingeniero Mecatrónico,300000.0,MXN,no,,presencial,Mexico
+adzuna33,https://www.adzuna.com.mx/details/5779473291?utm_medium=api&utm_source=7fe752c9,adzuna,2026-10-19,Desarrollador Movil iOS/ Android,210000.0,MXN,no,,presencial,Mexico
+adzuna34,https://www.adzuna.com.mx/details/5920954076?utm_medium=api&utm_source=7fe752c9,adzuna,2026-10-19,Ingeniero De Investigacion Y Desarrollo En Formulaciones De Agroinsumos,420000.0,MXN,no,,presencial,Mexico
+adzuna35,https://www.adzuna.com.mx/details/5869146195?utm_medium=api&utm_source=7fe752c9,adzuna,2026-10-19,Desarrollador Semi Senior Full Stack,420000.0,MXN,no,,presencial,Mexico
+adzuna36,https://www.adzuna.com.mx/details/5929221181?utm_medium=api&utm_source=7fe752c9,adzuna,2026-10-19,"Senior Software Engineer, Security Platform",87000.0,MXN,no,,presencial,Mexico
+adzuna37,https://www.adzuna.com.mx/details/5887881609?utm_medium=api&utm_source=7fe752c9,adzuna,2026-10-19,Desarrollador Backend - Presencial y por proyecto,384000.0,MXN,no,,presencial,Mexico
+adzuna38,https://www.adzuna.com.mx/details/5908343449?utm_medium=api&utm_source=7fe752c9,adzuna,2026-10-19,Técnico instalador de terminales bancarias,144000.0,MXN,no,,remoto,Mexico
+adzuna39,https://www.adzuna.com.mx/details/5932383222?utm_medium=api&utm_source=7fe752c9,adzuna,2026-10-19,Fullstack Developer,600000.0,MXN,no,,remoto,Mexico
+adzuna40,https://www.adzuna.com.mx/details/5895347353?utm_medium=api&utm_source=7fe752c9,adzuna,2026-10-19,"Marketing Manager, AI and Lifecycle (Mexico, Remote)",48000.0,MXN,si,ai,remoto,Mexico
+adzuna41,https://www.adzuna.com.mx/details/5505313048?utm_medium=api&utm_source=7fe752c9,adzuna,2026-10-19,Project manager - Business developer,371994.0,MXN,no,,presencial,Mexico
+adzuna42,https://www.adzuna.com.mx/details/5927716533?utm_medium=api&utm_source=7fe752c9,adzuna,2026-10-19,Analista Senior de inventarios,240000.0,MXN,no,,remoto,Mexico
+adzuna43,https://www.adzuna.com.mx/details/5932367290?utm_medium=api&utm_source=7fe752c9,adzuna,2026-10-19,Capturista de Servicios Técnicos de TPV en Guadalajara,117600.0,MXN,no,,presencial,Mexico
+adzuna44,https://www.adzuna.com.mx/details/5930839187?utm_medium=api&utm_source=7fe752c9,adzuna,2026-10-19,Ingeniero de Plataformas Cloud AWS y Azure (PaaS),1080000.0,MXN,no,,presencial,Mexico
+adzuna45,https://www.adzuna.com.mx/details/5843165128?utm_medium=api&utm_source=7fe752c9,adzuna,2026-10-19,"Ingeniero de Software - React, Python o Java",384000.0,MXN,no,,presencial,Mexico
+adzuna46,https://www.adzuna.com.mx/details/5934360342?utm_medium=api&utm_source=7fe752c9,adzuna,2026-10-19,Especialista IAM PAM CyberArk,450000.0,MXN,no,,presencial,Mexico
+adzuna47,https://www.adzuna.com.mx/details/5709628053?utm_medium=api&utm_source=7fe752c9,adzuna,2026-10-19,Backend / Presencial,408000.0,MXN,no,,presencial,Mexico
+adzuna48,https://www.adzuna.com.mx/details/5791384590?utm_medium=api&utm_source=7fe752c9,adzuna,2026-10-19,Software Engineering AI Trainer (Mexico),130000.0,MXN,si,ai,presencial,Mexico
+adzuna49,https://www.adzuna.com.mx/details/5771006780?utm_medium=api&utm_source=7fe752c9,adzuna,2026-10-19,"QA Automation Engineer (Java, Selenium, API)",840000.0,MXN,no,,presencial,Mexico
+adzuna50,https://www.adzuna.com.mx/details/5130025554?utm_medium=api&utm_source=7fe752c9,adzuna,2026-10-19,SU - Full-Stack Developer,48000.0,MXN,no,,remoto,Mexico
+adzuna51,https://www.adzuna.com.mx/details/5129982820?utm_medium=api&utm_source=7fe752c9,adzuna,2026-10-19,SU - Web Developer,48000.0,MXN,no,,remoto,Mexico
+adzuna52,https://www.adzuna.com.mx/details/5900729052?utm_medium=api&utm_source=7fe752c9,adzuna,2026-10-19,"Residente Técnico, especialista en Civilcad - Costos",228000.0,MXN,no,,presencial,Mexico
+adzuna53,https://www.adzuna.com.mx/details/5899850377?utm_medium=api&utm_source=7fe752c9,adzuna,2026-10-19,Product Owner Senior,540000.0,MXN,no,,presencial,Mexico
+adzuna54,https://www.adzuna.com.mx/details/5904037642?utm_medium=api&utm_source=7fe752c9,adzuna,2026-10-19,Data/Power Bi,90000.0,MXN,no,,presencial,Mexico
+adzuna55,https://www.adzuna.com.mx/details/5856945091?utm_medium=api&utm_source=7fe752c9,adzuna,2026-10-19,Desarrollador Backend - Presencial,384000.0,MXN,no,,presencial,Mexico
+adzuna56,https://www.adzuna.com.mx/details/5811344622?utm_medium=api&utm_source=7fe752c9,adzuna,2026-10-19,Senior Developer Experience Engineer,215000.0,MXN,no,,presencial,Mexico
+adzuna57,https://www.adzuna.com.mx/details/5206606421?utm_medium=api&utm_source=7fe752c9,adzuna,2026-10-19,Auxiliar de Telecomunicaciones - Con experiencia,108000.0,MXN,si,cv,presencial,Mexico
+adzuna58,https://www.adzuna.com.mx/details/5920977186?utm_medium=api&utm_source=7fe752c9,adzuna,2026-10-19,Bilingual IT Service Desk Agent,204000.0,MXN,no,,remoto,Mexico
+adzuna59,https://www.adzuna.com.mx/details/5835731616?utm_medium=api&utm_source=7fe752c9,adzuna,2026-10-19,Desarrollador Java APIs,340800.0,MXN,no,,presencial,Mexico
+adzuna60,https://www.adzuna.com.mx/details/5929184042?utm_medium=api&utm_source=7fe752c9,adzuna,2026-10-19,Auxiliar IT - Recién egresado,114000.0,MXN,no,,presencial,Mexico
+adzuna61,https://www.adzuna.com.mx/details/5667943430?utm_medium=api&utm_source=7fe752c9,adzuna,2026-10-19,Norteno Dialect Specialist - Freelance AI Trainer Project,12480.0,MXN,si,ai,presencial,Mexico
+adzuna62,https://www.adzuna.com.mx/details/5934353207?utm_medium=api&utm_source=7fe752c9,adzuna,2026-10-19,Analista SOC Engineer N1 Remoto,288000.0,MXN,no,,remoto,Mexico
+adzuna63,https://www.adzuna.com.mx/details/5889523136?utm_medium=api&utm_source=7fe752c9,adzuna,2026-10-19,Senior Software Engineer (Remote),64000.0,MXN,no,,remoto,Mexico
+adzuna64,https://www.adzuna.com.mx/details/5887939488?utm_medium=api&utm_source=7fe752c9,adzuna,2026-10-19,Sr Machine Learning Engineer - AWS,12.0,MXN,si,machine learning,presencial,Mexico
+adzuna65,https://www.adzuna.com.mx/details/5209833785?utm_medium=api&utm_source=7fe752c9,adzuna,2026-10-19,FrontEnd / Presencial,384000.0,MXN,no,,presencial,Mexico
+adzuna66,https://www.adzuna.com.mx/details/5855475997?utm_medium=api&utm_source=7fe752c9,adzuna,2026-10-19,FrontEnd - Hibrído,378000.0,MXN,no,,presencial,Mexico
+adzuna67,https://www.adzuna.com.mx/details/5922408983?utm_medium=api&utm_source=7fe752c9,adzuna,2026-10-19,Automation Specialist- Mexico (Remote),480000.0,MXN,si,ai,remoto,Mexico
+adzuna68,https://www.adzuna.com.mx/details/5932383768?utm_medium=api&utm_source=7fe752c9,adzuna,2026-10-19,Analista de APIS,480000.0,MXN,no,,presencial,Mexico
+adzuna69,https://www.adzuna.com.mx/details/5900719354?utm_medium=api&utm_source=7fe752c9,adzuna,2026-10-19,Tecnico en Mantenimiento,42000.0,MXN,no,,presencial,Mexico
+adzuna70,https://www.adzuna.com.mx/details/5879874098?utm_medium=api&utm_source=7fe752c9,adzuna,2026-10-19,Desarrollador Java APIs - Microservicios,340800.0,MXN,no,,presencial,Mexico
+adzuna71,https://www.adzuna.com.mx/details/4971860248?utm_medium=api&utm_source=7fe752c9,adzuna,2026-10-19,Desarrollador Backend - Presencial y por proyecto,492000.0,MXN,no,,presencial,Mexico
+adzuna72,https://www.adzuna.com.mx/details/5858364853?utm_medium=api&utm_source=7fe752c9,adzuna,2026-10-19,Desarrollador Big Data,750000.0,MXN,no,,presencial,Mexico
+adzuna73,https://www.adzuna.com.mx/details/5924397279?utm_medium=api&utm_source=7fe752c9,adzuna,2026-10-19,Senior AI Engineer,7.0,MXN,si,ai,presencial,Mexico
+adzuna74,https://www.adzuna.com.mx/details/5636098019?utm_medium=api&utm_source=7fe752c9,adzuna,2026-10-19,Full Stack React Developer - Remote ONLY MÉXICO,60000.0,MXN,no,,remoto,Mexico
+adzuna75,https://www.adzuna.com.mx/details/5887947485?utm_medium=api&utm_source=7fe752c9,adzuna,2026-10-19,Tecnico de Ensamble de Cables Arnés,156000.0,MXN,no,,presencial,Mexico
+adzuna76,https://www.adzuna.com.mx/details/5879905380?utm_medium=api&utm_source=7fe752c9,adzuna,2026-10-19,Técnico instalador de terminales bancarias,138000.0,MXN,no,,remoto,Mexico
+adzuna77,https://www.adzuna.com.mx/details/5930862960?utm_medium=api&utm_source=7fe752c9,adzuna,2026-10-19,Client Partner | Enterprise Platform Sales,4160.0,MXN,si,"machine learning, ai",presencial,Mexico
+adzuna78,https://www.adzuna.com.mx/details/5584648195?utm_medium=api&utm_source=7fe752c9,adzuna,2026-10-19,Desarrollador Python Senior Remoto 2571,600000.0,MXN,no,,remoto,Mexico
+adzuna79,https://www.adzuna.com.mx/details/5895350410?utm_medium=api&utm_source=7fe752c9,adzuna,2026-10-19,Sr Machine Learning Architect - AWS,12.0,MXN,si,machine learning,presencial,Mexico
+adzuna80,https://www.adzuna.com.mx/details/5859766135?utm_medium=api&utm_source=7fe752c9,adzuna,2026-10-19,Java / .Net Developer,1800.0,MXN,no,,presencial,Mexico
+adzuna81,https://www.adzuna.com.mx/details/5784325366?utm_medium=api&utm_source=7fe752c9,adzuna,2026-10-19,Full-Stack Developer (Mexico),130000.0,MXN,si,ai,presencial,Mexico
+adzuna82,https://www.adzuna.com.mx/details/5925963551?utm_medium=api&utm_source=7fe752c9,adzuna,2026-10-19,Mechnical Engineering Expert,93600.0,MXN,si,ai,remoto,Mexico
+adzuna83,https://www.adzuna.com.mx/details/5923497216?utm_medium=api&utm_source=7fe752c9,adzuna,2026-10-19,Senior Account Executive - AI Programs (US market),84000.0,MXN,si,"data science, ai",presencial,Mexico
+adzuna84,https://www.adzuna.com.mx/details/5087109276?utm_medium=api&utm_source=7fe752c9,adzuna,2026-10-19,Backend Java (TS) - 3 meses,372000.0,MXN,no,,presencial,Mexico
+adzuna85,https://www.adzuna.com.mx/details/5869136016?utm_medium=api&utm_source=7fe752c9,adzuna,2026-10-19,Tecnico en AR (Anti Reflejante ),156000.0,MXN,si,cv,presencial,Mexico
+adzuna86,https://www.adzuna.com.mx/details/5930883867?utm_medium=api&utm_source=7fe752c9,adzuna,2026-10-19,Ingeniero Arquitecto,271699.0,MXN,no,,presencial,Mexico
+adzuna87,https://www.adzuna.com.mx/details/5848375133?utm_medium=api&utm_source=7fe752c9,adzuna,2026-10-19,Desarrollador Java APIs,334800.0,MXN,no,,presencial,Mexico
+adzuna88,https://www.adzuna.com.mx/details/5882739381?utm_medium=api&utm_source=7fe752c9,adzuna,2026-10-19,Microsoft Full Stack Engineer,80000.0,MXN,no,,presencial,Mexico
+adzuna89,https://www.adzuna.com.mx/details/5929200964?utm_medium=api&utm_source=7fe752c9,adzuna,2026-10-19,"Técnico Soporte y Mantenimiento TPV en Tepic, Nay. con Auto o Moto Propia",150000.0,MXN,no,,presencial,Mexico
+adzuna90,https://www.adzuna.com.mx/details/5797366274?utm_medium=api&utm_source=7fe752c9,adzuna,2026-10-19,Técnicos de Mantenimiento y Maquinaria pesada - Especialista en maquinaria pesada,192000.0,MXN,no,,presencial,Mexico
+adzuna91,https://www.adzuna.com.mx/details/5355297727?utm_medium=api&utm_source=7fe752c9,adzuna,2026-10-19,K'iche' (Mayan) Language Specialist - Freelance AI Trainer Project,16640.0,MXN,si,ai,presencial,Mexico
+adzuna92,https://www.adzuna.com.mx/details/5889496889?utm_medium=api&utm_source=7fe752c9,adzuna,2026-10-19,"Sr. Software Engineer, AI Agent & Orchestration (MXC)",1200.0,MXN,si,ai,presencial,Mexico
+adzuna93,https://www.adzuna.com.mx/details/5927710892?utm_medium=api&utm_source=7fe752c9,adzuna,2026-10-19,Analista de Controles Internos y SOX,420000.0,MXN,no,,presencial,Mexico
+adzuna94,https://www.adzuna.com.mx/details/5923512172?utm_medium=api&utm_source=7fe752c9,adzuna,2026-10-19,Digital Business Manager,6240.0,MXN,si,inteligencia artificial,presencial,Mexico
+adzuna95,https://www.adzuna.com.mx/details/5895382866?utm_medium=api&utm_source=7fe752c9,adzuna,2026-10-19,PMO Seguimiento de Proyectos y Alta Dirección,264000.0,MXN,no,,presencial,Mexico
+adzuna96,https://www.adzuna.com.mx/details/5933463515?utm_medium=api&utm_source=7fe752c9,adzuna,2026-10-19,ServiceNow Developer - ServiceNow ITOM Event Management Developer,810000.0,MXN,no,,presencial,Mexico
+adzuna97,https://www.adzuna.com.mx/details/5908397974?utm_medium=api&utm_source=7fe752c9,adzuna,2026-10-19,Soporte técnico en campo,132000.0,MXN,no,,remoto,Mexico
+adzuna98,https://www.adzuna.com.mx/details/5886376248?utm_medium=api&utm_source=7fe752c9,adzuna,2026-10-19,Senior Product Manager – LATAM,240.0,MXN,no,,presencial,Mexico
+adzuna99,https://www.adzuna.com.mx/details/5929202677?utm_medium=api&utm_source=7fe752c9,adzuna,2026-10-19,Senior Software Engineer – JIT Proxy,100000.0,MXN,si,ai,presencial,Mexico
+adzuna100,https://www.adzuna.com.mx/details/5934344782?utm_medium=api&utm_source=7fe752c9,adzuna,2026-10-19,Python PHP Full Stack Developer,384000.0,MXN,si,ia,presencial,Mexico
+adzuna101,https://www.adzuna.com.mx/details/5932391126?utm_medium=api&utm_source=7fe752c9,adzuna,2026-10-19,Técnico de Soporte y Mantenimiento TPV CDMX Poniente con Automóvil Propio,162000.0,MXN,no,,presencial,Mexico
+adzuna102,https://www.adzuna.com.mx/details/5553117828?utm_medium=api&utm_source=7fe752c9,adzuna,2026-10-19,Ligthing designer - Project Developer,258000.0,MXN,no,,presencial,Mexico
+adzuna103,https://www.adzuna.com.mx/details/5887881473?utm_medium=api&utm_source=7fe752c9,adzuna,2026-10-19,Desarrollador .NET Core,462000.0,MXN,no,,presencial,Mexico
+adzuna104,https://www.adzuna.com.mx/details/5891898928?utm_medium=api&utm_source=7fe752c9,adzuna,2026-10-19,Técnico especialista en reparación de Terminales Bancarias,144000.0,MXN,no,,remoto,Mexico
+adzuna105,https://www.adzuna.com.mx/details/5934361011?utm_medium=api&utm_source=7fe752c9,adzuna,2026-10-19,Técnico de soporte en sitio,192000.0,MXN,no,,presencial,Mexico
+adzuna106,https://www.adzuna.com.mx/details/5829666922?utm_medium=api&utm_source=7fe752c9,adzuna,2026-10-19,Freelance Soporte Técnico en Campo,31200.0,MXN,no,,presencial,Mexico
+adzuna107,https://www.adzuna.com.mx/details/5835744268?utm_medium=api&utm_source=7fe752c9,adzuna,2026-10-19,Desarrollador .NET,300000.0,MXN,no,,presencial,Mexico
+adzuna108,https://www.adzuna.com.mx/details/5889546002?utm_medium=api&utm_source=7fe752c9,adzuna,2026-10-19,Software Engineer,867876.0,MXN,si,ai,presencial,Mexico
+adzuna109,https://www.adzuna.com.mx/details/5917369292?utm_medium=api&utm_source=7fe752c9,adzuna,2026-10-19,Senior Fullstack Engineer,240.0,MXN,no,,presencial,Mexico
+adzuna110,https://www.adzuna.com.mx/details/5849691426?utm_medium=api&utm_source=7fe752c9,adzuna,2026-10-19,Remote AI Automation Strategist,33600.0,MXN,si,ai,remoto,Mexico
+adzuna111,https://www.adzuna.com.mx/details/5757585008?utm_medium=api&utm_source=7fe752c9,adzuna,2026-10-19,Backend Microservicios - Presencial,384000.0,MXN,no,,presencial,Mexico
+adzuna112,https://www.adzuna.com.mx/details/5525914403?utm_medium=api&utm_source=7fe752c9,adzuna,2026-10-19,Software Engineer II (Mexico),52800.0,MXN,no,,presencial,Mexico
+adzuna113,https://www.adzuna.com.mx/details/5591513353?utm_medium=api&utm_source=7fe752c9,adzuna,2026-10-19,"Ingeniero/a en Bases de Datos, software y Hardware",29120.0,MXN,no,,presencial,Mexico
+adzuna114,https://www.adzuna.com.mx/details/5899842736?utm_medium=api&utm_source=7fe752c9,adzuna,2026-10-19,Senior Fullstack Engineer,240.0,MXN,no,,presencial,Mexico
+adzuna115,https://www.adzuna.com.mx/details/5930854138?utm_medium=api&utm_source=7fe752c9,adzuna,2026-10-19,AWS Azure Platform Engineer (PaaS),1080000.0,MXN,no,,presencial,Mexico
+adzuna116,https://www.adzuna.com.mx/details/5509208883?utm_medium=api&utm_source=7fe752c9,adzuna,2026-10-19,Help Desk - IT Support,839994.0,MXN,no,,presencial,Mexico
+adzuna117,https://www.adzuna.com.mx/details/5326524244?utm_medium=api&utm_source=7fe752c9,adzuna,2026-10-19,Backend microservicios - Presencial,540000.0,MXN,no,,presencial,Mexico
+adzuna118,https://www.adzuna.com.mx/details/5922361779?utm_medium=api&utm_source=7fe752c9,adzuna,2026-10-19,QA automation Software,504000.0,MXN,no,,presencial,Mexico
+adzuna119,https://www.adzuna.com.mx/details/5844293621?utm_medium=api&utm_source=7fe752c9,adzuna,2026-10-19,Generative AI Analyst | Spanish (Mexico),9984.0,MXN,si,"generative ai, ai",remoto,Mexico
+adzuna120,https://www.adzuna.com.mx/details/5497453690?utm_medium=api&utm_source=7fe752c9,adzuna,2026-10-19,Frontend R - Hibrido y por proyecto,372000.0,MXN,no,,presencial,Mexico
+adzuna121,https://www.adzuna.com.mx/details/5895368448?utm_medium=api&utm_source=7fe752c9,adzuna,2026-10-19,Arquitecto De Proyectos Y Costos,390000.0,MXN,no,,presencial,Mexico
+adzuna122,https://www.adzuna.com.mx/details/5924394003?utm_medium=api&utm_source=7fe752c9,adzuna,2026-10-19,Mexico AI Deployment Strategist,54000.0,MXN,si,ai,presencial,Mexico
+adzuna123,https://www.adzuna.com.mx/details/5869201598?utm_medium=api&utm_source=7fe752c9,adzuna,2026-10-19,Especialista en Capacitación y Desarrollo ( Exp con herramientas de IA),240000.0,MXN,si,"inteligencia artificial, ia",presencial,Mexico
+adzuna124,https://www.adzuna.com.mx/details/5911683252?utm_medium=api&utm_source=7fe752c9,adzuna,2026-10-19,Desarrollador Full Stack PYTHON 2795,480000.0,MXN,no,,remoto,Mexico
+adzuna125,https://www.adzuna.com.mx/details/5510476096?utm_medium=api&utm_source=7fe752c9,adzuna,2026-10-19,Trainee sin Experiencia para Empresa de Tecnología,109800.0,MXN,no,,presencial,Mexico
+adzuna126,https://www.adzuna.com.mx/details/5415710566?utm_medium=api&utm_source=7fe752c9,adzuna,2026-10-19,Software Engineer - Fully Remote - Mexico Only,65000.0,MXN,no,,remoto,Mexico
+adzuna127,https://www.adzuna.com.mx/details/5065784622?utm_medium=api&utm_source=7fe752c9,adzuna,2026-10-19,Desarrollador de APIS y Microservicios,660000.0,MXN,no,,presencial,Mexico
+adzuna128,https://www.adzuna.com.mx/details/5129994871?utm_medium=api&utm_source=7fe752c9,adzuna,2026-10-19,SU - IT Support Specialist,18000.0,MXN,no,,remoto,Mexico
+adzuna129,https://www.adzuna.com.mx/details/5934360563?utm_medium=api&utm_source=7fe752c9,adzuna,2026-10-19,Técnico Redes en Sitio,192000.0,MXN,no,,presencial,Mexico
+adzuna130,https://www.adzuna.com.mx/details/5926066424?utm_medium=api&utm_source=7fe752c9,adzuna,2026-10-19,AI/ML Security Engineer,35.0,MXN,si,"machine learning, generative ai, ai",remoto,Mexico
+adzuna131,https://www.adzuna.com.mx/details/5917366078?utm_medium=api&utm_source=7fe752c9,adzuna,2026-10-19,Senior Fullstack Engineer,240.0,MXN,no,,presencial,Mexico
+adzuna132,https://www.adzuna.com.mx/details/5933455287?utm_medium=api&utm_source=7fe752c9,adzuna,2026-10-19,Soporte técnico en campo,144000.0,MXN,no,,remoto,Mexico
+adzuna133,https://www.adzuna.com.mx/details/4826631179?utm_medium=api&utm_source=7fe752c9,adzuna,2026-10-19,Desarrollador Backend,378000.0,MXN,no,,presencial,Mexico
+adzuna134,https://www.adzuna.com.mx/details/5657239997?utm_medium=api&utm_source=7fe752c9,adzuna,2026-10-19,UX Designer - Fully Remote - Mexico Only,25000.0,MXN,no,,remoto,Mexico
+adzuna135,https://www.adzuna.com.mx/details/5488116852?utm_medium=api&utm_source=7fe752c9,adzuna,2026-10-23,Sr. Java Developer 2691,720000.0,MXN,no,,presencial,Mexico
+adzuna136,https://www.adzuna.com.mx/details/5930236553?utm_medium=api&utm_source=7fe752c9,adzuna,2026-10-23,Becario de estrategia digital,126000.0,MXN,no,,presencial,Mexico
+adzuna137,https://www.adzuna.com.mx/details/5869186096?utm_medium=api&utm_source=7fe752c9,adzuna,2026-10-23,"Coordinador de Técnicos de TPV en Monterrey, Nuevo León",120000.0,MXN,no,,presencial,Mexico
+adzuna138,https://www.adzuna.com.mx/details/5878702149?utm_medium=api&utm_source=7fe752c9,adzuna,2026-10-23,Fullstack AI Software Engineer - LATAM,132000.0,MXN,si,ai,remoto,Mexico
+adzuna139,https://www.adzuna.com.mx/details/5912660462?utm_medium=api&utm_source=7fe752c9,adzuna,2026-10-23,Software Engineer,62500.0,MXN,no,,remoto,Mexico
+adzuna140,https://www.adzuna.com.mx/details/5930858625?utm_medium=api&utm_source=7fe752c9,adzuna,2026-10-23,Desarrollador Java Backend,600000.0,MXN,no,,presencial,Mexico
+adzuna141,https://www.adzuna.com.mx/details/5837086577?utm_medium=api&utm_source=7fe752c9,adzuna,2026-10-23,Ssr Fullstack Developer (Node.js  Next.js  RN),1800.0,MXN,no,,presencial,Mexico
+adzuna142,https://www.adzuna.com.mx/details/5936825419?utm_medium=api&utm_source=7fe752c9,adzuna,2026-10-23,"Senior Manager, Application Security",208500.0,MXN,no,,remoto,Mexico
+adzuna143,https://www.adzuna.com.mx/details/5936831417?utm_medium=api&utm_source=7fe752c9,adzuna,2026-10-23,Software Chief Technology Office - Finance Analyst,118600.0,MXN,no,,presencial,Mexico
+adzuna144,https://www.adzuna.com.mx/details/5936837326?utm_medium=api&utm_source=7fe752c9,adzuna,2026-10-23,REACT NATIVE Developer MOBILE REMOTO,720000.0,MXN,no,,remoto,Mexico
+adzuna145,https://www.adzuna.com.mx/details/5938018407?utm_medium=api&utm_source=7fe752c9,adzuna,2026-10-23,DevOps Automation Specialist,36500.0,MXN,no,,presencial,Mexico
+adzuna146,https://www.adzuna.com.mx/details/4942140670?utm_medium=api&utm_source=7fe752c9,adzuna,2026-10-23,FrontEnd React (Proyecto de 2 meses) - Hibrído,312000.0,MXN,no,,presencial,Mexico
+adzuna147,https://www.adzuna.com.mx/details/5667875686?utm_medium=api&utm_source=7fe752c9,adzuna,2026-10-23,Yucateco Dialect Specialist - Freelance AI Trainer Project,12480.0,MXN,si,ai,presencial,Mexico
+adzuna148,https://www.adzuna.com.mx/details/5194222431?utm_medium=api&utm_source=7fe752c9,adzuna,2026-10-23,Backend - Presencial y por proyecto,624000.0,MXN,no,,presencial,Mexico
+adzuna149,https://www.adzuna.com.mx/details/5910231445?utm_medium=api&utm_source=7fe752c9,adzuna,2026-10-23,Senior Software Engineer (.NET/C#) | Mexico City,31920.0,MXN,no,,remoto,Mexico
+adzuna150,https://www.adzuna.com.mx/details/5932385744?utm_medium=api&utm_source=7fe752c9,adzuna,2026-10-23,Staff Software Engineer,230000.0,MXN,si,ai,presencial,Mexico
+adzuna151,https://www.adzuna.com.mx/details/5835745249?utm_medium=api&utm_source=7fe752c9,adzuna,2026-10-23,Salesforce Developer - (APEX / LWC / APIs),390000.0,MXN,no,,presencial,Mexico
+adzuna152,https://www.adzuna.com.mx/details/5905704214?utm_medium=api&utm_source=7fe752c9,adzuna,2026-10-23,Dynatrace Platform Engineer,35000.0,MXN,no,,presencial,Mexico
+adzuna153,https://www.adzuna.com.mx/details/5910219578?utm_medium=api&utm_source=7fe752c9,adzuna,2026-10-23,Practicante Digital Administrtivo IT,92400.0,MXN,no,,presencial,Mexico
+adzuna154,https://www.adzuna.com.mx/details/5887890860?utm_medium=api&utm_source=7fe752c9,adzuna,2026-10-23,Remote Full Stack Developer (Frontend-Focused) - Mexico,32500.0,MXN,no,,remoto,Mexico
+adzuna155,https://www.adzuna.com.mx/details/5936843191?utm_medium=api&utm_source=7fe752c9,adzuna,2026-10-23,Soporte técnico en campo,132000.0,MXN,no,,remoto,Mexico
+adzuna156,https://www.adzuna.com.mx/details/5869185688?utm_medium=api&utm_source=7fe752c9,adzuna,2026-10-23,Arquitecto de software Nube,558000.0,MXN,no,,presencial,Mexico
+adzuna157,https://www.adzuna.com.mx/details/5936231950?utm_medium=api&utm_source=7fe752c9,adzuna,2026-10-23,Product & Systems Builder,660000.0,MXN,no,,presencial,Mexico
+adzuna158,https://www.adzuna.com.mx/details/5889531565?utm_medium=api&utm_source=7fe752c9,adzuna,2026-10-23,Guidewire Insuracenow Developer,32500.0,MXN,no,,presencial,Mexico
+adzuna159,https://www.adzuna.com.mx/details/5895374367?utm_medium=api&utm_source=7fe752c9,adzuna,2026-10-23,Analista de RH,180000.0,MXN,no,,presencial,Mexico
+adzuna160,https://www.adzuna.com.mx/details/5936229231?utm_medium=api&utm_source=7fe752c9,adzuna,2026-10-23,Robotics Data Collector(Mexico),4160.0,MXN,si,"artificial intelligence, ai",presencial,Mexico
+adzuna161,https://www.adzuna.com.mx/details/5904039900?utm_medium=api&utm_source=7fe752c9,adzuna,2026-10-23,Senior ServiceNow Developer,55000.0,MXN,no,,presencial,Mexico
+adzuna162,https://www.adzuna.com.mx/details/5930858637?utm_medium=api&utm_source=7fe752c9,adzuna,2026-10-23,Desarrollador Java APIs,372000.0,MXN,no,,presencial,Mexico
+adzuna163,https://www.adzuna.com.mx/details/5801751382?utm_medium=api&utm_source=7fe752c9,adzuna,2026-10-23,Soporte Web Hosting,132000.0,MXN,no,,presencial,Mexico
+adzuna164,https://www.adzuna.com.mx/details/5355303999?utm_medium=api&utm_source=7fe752c9,adzuna,2026-10-23,Nahuatl Language Specialist - Freelance AI Trainer Project,16640.0,MXN,si,ai,presencial,Mexico
+adzuna165,https://www.adzuna.com.mx/details/4854297660?utm_medium=api&utm_source=7fe752c9,adzuna,2026-10-23,Desarrollador Frontend (experiencia en UX) - Hibrído,348000.0,MXN,no,,presencial,Mexico
+adzuna166,https://www.adzuna.com.mx/details/5934347452?utm_medium=api&utm_source=7fe752c9,adzuna,2026-10-23,Técnico de soporte en sitio Automotriz Playa,180000.0,MXN,no,,presencial,Mexico
+adzuna167,https://www.adzuna.com.mx/details/5920973412?utm_medium=api&utm_source=7fe752c9,adzuna,2026-10-23,"Técnico de Soporte y Mantenimiento de TPV en Uruapan, Mich. con Auto Propio",150000.0,MXN,no,,presencial,Mexico
+adzuna168,https://www.adzuna.com.mx/details/5926227538?utm_medium=api&utm_source=7fe752c9,adzuna,2026-10-23,Desarrollador Power BI – Mid Senior 1926,18000.0,MXN,no,,remoto,Mexico
+adzuna169,https://www.adzuna.com.mx/details/5084115464?utm_medium=api&utm_source=7fe752c9,adzuna,2026-10-23,Desarrollador de APIS - 3 Meses,660000.0,MXN,no,,presencial,Mexico
+adzuna170,https://www.adzuna.com.mx/details/5897046358?utm_medium=api&utm_source=7fe752c9,adzuna,2026-10-23,Remote Senior Full Stack Developer – .NET Core & Angular,66000.0,MXN,no,,remoto,Mexico
+adzuna171,https://www.adzuna.com.mx/details/5889560669?utm_medium=api&utm_source=7fe752c9,adzuna,2026-10-23,Staff Software Engineer - Experience,1784376.0,MXN,si,"ai, gemini, claude, copilot, github copilot, openai",presencial,Mexico
+adzuna172,https://www.adzuna.com.mx/details/5349078402?utm_medium=api&utm_source=7fe752c9,adzuna,2026-10-23,FrontEnd / Presencial - 3 meses,540000.0,MXN,no,,presencial,Mexico
+adzuna173,https://www.adzuna.com.mx/details/5889547407?utm_medium=api&utm_source=7fe752c9,adzuna,2026-10-23,Senior Software Engineer,1512498.0,MXN,si,ai,presencial,Mexico
+adzuna174,https://www.adzuna.com.mx/details/5936837243?utm_medium=api&utm_source=7fe752c9,adzuna,2026-10-23,Desarrollador / Especialista de Integración IBM BPEL,570000.0,MXN,no,,presencial,Mexico
+adzuna175,https://www.adzuna.com.mx/details/5910251380?utm_medium=api&utm_source=7fe752c9,adzuna,2026-10-23,Yura Harness Auxiliar de Sistemas IT (Turno Nocturno),144000.0,MXN,no,,presencial,Mexico
+adzuna176,https://www.adzuna.com.mx/details/5929189331?utm_medium=api&utm_source=7fe752c9,adzuna,2026-10-23,Senior Software Development Engineer - Conduit,100000.0,MXN,si,ai,presencial,Mexico
+adzuna177,https://www.adzuna.com.mx/details/5934360628?utm_medium=api&utm_source=7fe752c9,adzuna,2026-10-23,Security Engineer IAM PAM CyberArk,450000.0,MXN,no,,presencial,Mexico
+adzuna178,https://www.adzuna.com.mx/details/5935575390?utm_medium=api&utm_source=7fe752c9,adzuna,2026-10-23,Desarrollador Jr Power BI,192000.0,MXN,no,,presencial,Mexico
+adzuna179,https://www.adzuna.com.mx/details/5922378556?utm_medium=api&utm_source=7fe752c9,adzuna,2026-10-23,Software Engineer II - OXM,21600.0,MXN,no,,presencial,Mexico
+adzuna180,https://www.adzuna.com.mx/details/5919582644?utm_medium=api&utm_source=7fe752c9,adzuna,2026-10-23,Level 2 – IT Support Specialist & Client Support 1756,36000.0,MXN,no,,remoto,Mexico
+adzuna181,https://www.adzuna.com.mx/details/5347869854?utm_medium=api&utm_source=7fe752c9,adzuna,2026-10-23,LaTex Specialist (Fluent in Spanish- Latin America) - Freelance AI Trainer Project,16640.0,MXN,si,ai,presencial,Mexico
+adzuna182,https://www.adzuna.com.mx/details/5510575836?utm_medium=api&utm_source=7fe752c9,adzuna,2026-10-23,Trainee Contable en Empresa de Tecnología,109800.0,MXN,no,,presencial,Mexico
+adzuna183,https://www.adzuna.com.mx/details/5869190933?utm_medium=api&utm_source=7fe752c9,adzuna,2026-10-23,B2B Operations Analyst,81973.0,MXN,no,,presencial,Mexico
+adzuna184,https://www.adzuna.com.mx/details/5869164682?utm_medium=api&utm_source=7fe752c9,adzuna,2026-10-23,"Senior Mobile/Web developer iOS, Android",660000.0,MXN,no,,presencial,Mexico
+adzuna185,https://www.adzuna.com.mx/details/5835732024?utm_medium=api&utm_source=7fe752c9,adzuna,2026-10-23,Desarrollador Android,432000.0,MXN,no,,presencial,Mexico
+adzuna186,https://www.adzuna.com.mx/details/5936843411?utm_medium=api&utm_source=7fe752c9,adzuna,2026-10-23,Consultor Soporte Implementación SASE SSE,348000.0,MXN,no,,remoto,Mexico
+adzuna187,https://www.adzuna.com.mx/details/5934355266?utm_medium=api&utm_source=7fe752c9,adzuna,2026-10-23,Sales Business Manager Microsoft Security,660000.0,MXN,si,ia,remoto,Mexico
+adzuna188,https://www.adzuna.com.mx/details/5724427856?utm_medium=api&utm_source=7fe752c9,adzuna,2026-10-23,Ingeniero industrial para soporte e implementación TI - Erp,186000.0,MXN,no,,presencial,Mexico
+adzuna189,https://www.adzuna.com.mx/details/5936826371?utm_medium=api&utm_source=7fe752c9,adzuna,2026-10-23,Staff Application Security Engineer,208500.0,MXN,no,,presencial,Mexico
+adzuna190,https://www.adzuna.com.mx/details/5815784110?utm_medium=api&utm_source=7fe752c9,adzuna,2026-10-23,Wonderful - Forward Deployed Engineer (CDMX),135000.0,MXN,si,ai,presencial,Mexico
+adzuna191,https://www.adzuna.com.mx/details/5848653707?utm_medium=api&utm_source=7fe752c9,adzuna,2026-10-23,FBS Frontend Web Developer (Remote),1.0,MXN,no,,remoto,Mexico
+adzuna192,https://www.adzuna.com.mx/details/5891906374?utm_medium=api&utm_source=7fe752c9,adzuna,2026-10-23,Integrador de APIs,330000.0,MXN,no,,presencial,Mexico
+adzuna193,https://www.adzuna.com.mx/details/5882771637?utm_medium=api&utm_source=7fe752c9,adzuna,2026-10-23,Project Manager TI - 2874,5096.0,MXN,no,,presencial,Mexico
+adzuna194,https://www.adzuna.com.mx/details/5890768133?utm_medium=api&utm_source=7fe752c9,adzuna,2026-10-23,"Ingeniero de Software - Python, SQL, RPA e IA",372000.0,MXN,si,"inteligencia artificial, ia",presencial,Mexico
+adzuna195,https://www.adzuna.com.mx/details/5816819181?utm_medium=api&utm_source=7fe752c9,adzuna,2026-10-23,Jr. Specialist IT Service,240000.0,MXN,no,,presencial,Mexico
+adzuna196,https://www.adzuna.com.mx/details/5934355443?utm_medium=api&utm_source=7fe752c9,adzuna,2026-10-23,Python PHP Full Stack Developer,384000.0,MXN,si,ia,presencial,Mexico
+adzuna197,https://www.adzuna.com.mx/details/5812621852?utm_medium=api&utm_source=7fe752c9,adzuna,2026-10-23,Shopify Plus Developer (Remote - US Time Zones) (NO US CANDIDATES),45000.0,MXN,no,,remoto,Mexico
+adzuna198,https://www.adzuna.com.mx/details/5835737345?utm_medium=api&utm_source=7fe752c9,adzuna,2026-10-23,Desarrollador de APIs,301200.0,MXN,no,,presencial,Mexico
+adzuna199,https://www.adzuna.com.mx/details/5015715517?utm_medium=api&utm_source=7fe752c9,adzuna,2026-10-23,Senior Software Engineer (Fullstack) - Mexico City,80000.0,MXN,no,,presencial,Mexico
+adzuna200,https://www.adzuna.com.mx/details/5886392028?utm_medium=api&utm_source=7fe752c9,adzuna,2026-10-23,Gerente de IT – Transformación Digital y Operaciones Tecnológicas,432000.0,MXN,no,,presencial,Mexico
+adzuna201,https://www.adzuna.com.mx/details/5934357501?utm_medium=api&utm_source=7fe752c9,adzuna,2026-10-23,Consultor Jr Ciberseguridad WAF Radware o Imperva,372000.0,MXN,no,,presencial,Mexico
+adzuna202,https://www.adzuna.com.mx/details/5869163400?utm_medium=api&utm_source=7fe752c9,adzuna,2026-10-23,Capturista de Servicios de Técnicos de TPV en Monterrey,117600.0,MXN,no,,presencial,Mexico
+adzuna203,https://www.adzuna.com.mx/details/5936830451?utm_medium=api&utm_source=7fe752c9,adzuna,2026-10-23,Técnico instalador de terminales bancarias,144000.0,MXN,no,,remoto,Mexico
+adzuna204,https://www.adzuna.com.mx/details/5922375359?utm_medium=api&utm_source=7fe752c9,adzuna,2026-10-23,Full Stack Developer,752000.0,MXN,no,,presencial,Mexico
+adzuna205,https://www.adzuna.com.mx/details/5936828423?utm_medium=api&utm_source=7fe752c9,adzuna,2026-10-23,Líder Telecom Voz y Contact Center Genesys Avaya,630000.0,MXN,no,,presencial,Mexico
+adzuna206,https://www.adzuna.com.mx/details/5252367094?utm_medium=api&utm_source=7fe752c9,adzuna,2026-10-23,Coding Specialist (Fluent in Spanish - Latin America) - Freelance AI Trainer Project,16640.0,MXN,si,ai,presencial,Mexico
+adzuna207,https://www.adzuna.com.mx/details/5877236955?utm_medium=api&utm_source=7fe752c9,adzuna,2026-10-23,Senior/Staff Software Engineer,60000.0,MXN,si,ai,presencial,Mexico
+adzuna208,https://www.adzuna.com.mx/details/5132782152?utm_medium=api&utm_source=7fe752c9,adzuna,2026-10-23,WordPress Developer (Remote),15720.0,MXN,no,,remoto,Mexico
+adzuna209,https://www.adzuna.com.mx/details/5904274825?utm_medium=api&utm_source=7fe752c9,adzuna,2026-10-23,Senior Software Engineer,60000.0,MXN,si,ai,presencial,Mexico
+adzuna210,https://www.adzuna.com.mx/details/5708513152?utm_medium=api&utm_source=7fe752c9,adzuna,2026-10-23,Director IT - experiencia comprobable,1020000.0,MXN,si,inteligencia artificial,presencial,Mexico
+adzuna211,https://www.adzuna.com.mx/details/5938146390?utm_medium=api&utm_source=7fe752c9,adzuna,2026-10-23,System Administrator I,17555.0,MXN,no,,remoto,Mexico
+adzuna212,https://www.adzuna.com.mx/details/5890798230?utm_medium=api&utm_source=7fe752c9,adzuna,2026-10-23,"Senior Software Engineer, Data Experiences",1586250.0,MXN,si,"ai, gemini, claude, copilot, github copilot, openai",presencial,Mexico
+adzuna213,https://www.adzuna.com.mx/details/5686026028?utm_medium=api&utm_source=7fe752c9,adzuna,2026-10-23,Desarrollador/a de software,132000.0,MXN,no,,presencial,Mexico
+adzuna214,https://www.adzuna.com.mx/details/5890775891?utm_medium=api&utm_source=7fe752c9,adzuna,2026-10-23,Desarrollador Android Sr,558000.0,MXN,no,,presencial,Mexico
+adzuna215,https://www.adzuna.com.mx/details/5830615182?utm_medium=api&utm_source=7fe752c9,adzuna,2026-10-23,"Technical Coordinator, Data Creators (CDMX)",420000.0,MXN,si,"ia, ai",presencial,Mexico
+adzuna216,https://www.adzuna.com.mx/details/5932393700?utm_medium=api&utm_source=7fe752c9,adzuna,2026-10-23,Senior Software Engineer,185000.0,MXN,si,ai,presencial,Mexico
+adzuna217,https://www.adzuna.com.mx/details/5899848118?utm_medium=api&utm_source=7fe752c9,adzuna,2026-10-23,Senior Fullstack Engineer,240.0,MXN,no,,presencial,Mexico
+adzuna218,https://www.adzuna.com.mx/details/5801670871?utm_medium=api&utm_source=7fe752c9,adzuna,2026-10-23,Ingeniero de Preventa GCP y Gemini AI,1260000.0,MXN,si,"inteligencia artificial, ai, gemini",presencial,Mexico
+adzuna219,https://www.adzuna.com.mx/details/5507719168?utm_medium=api&utm_source=7fe752c9,adzuna,2026-10-23,Analista de Producto Jr. - Sector Tecnología,192000.0,MXN,no,,presencial,Mexico
+adzuna220,https://www.adzuna.com.mx/details/5521982696?utm_medium=api&utm_source=7fe752c9,adzuna,2026-10-23,Ing. Industrial para funciones de Consultoría de Software,186000.0,MXN,no,,presencial,Mexico
+adzuna221,https://www.adzuna.com.mx/details/5925962314?utm_medium=api&utm_source=7fe752c9,adzuna,2026-10-23,Electrical Engineering Expert,93600.0,MXN,si,ai,remoto,Mexico
+adzuna222,https://www.adzuna.com.mx/details/5902915808?utm_medium=api&utm_source=7fe752c9,adzuna,2026-10-23,ServiceNow Developer,720000.0,MXN,no,,presencial,Mexico
+adzuna223,https://www.adzuna.com.mx/details/5144615617?utm_medium=api&utm_source=7fe752c9,adzuna,2026-10-23,Backend - 3 meses,384000.0,MXN,no,,presencial,Mexico
+adzuna224,https://www.adzuna.com.mx/details/5934359225?utm_medium=api&utm_source=7fe752c9,adzuna,2026-10-23,Técnico Redes en Sitio Automotriz Playa,180000.0,MXN,no,,presencial,Mexico
+adzuna225,https://www.adzuna.com.mx/details/5908317198?utm_medium=api&utm_source=7fe752c9,adzuna,2026-10-23,Desarrollador Full Stack,240000.0,MXN,no,,presencial,Mexico
+adzuna226,https://www.adzuna.com.mx/details/5576350261?utm_medium=api&utm_source=7fe752c9,adzuna,2026-10-23,Sr. C++ Developer,3600.0,MXN,no,,presencial,Mexico
+adzuna227,https://www.adzuna.com.mx/details/5595939422?utm_medium=api&utm_source=7fe752c9,adzuna,2026-10-23,Junior Software Engineer with Accounting Experience (Mexico),33000.0,MXN,no,,presencial,Mexico
+adzuna228,https://www.adzuna.com.mx/details/5886362630?utm_medium=api&utm_source=7fe752c9,adzuna,2026-10-23,Especialista en integración APIs,330000.0,MXN,no,,presencial,Mexico
+adzuna229,https://www.adzuna.com.mx/details/5934354473?utm_medium=api&utm_source=7fe752c9,adzuna,2026-10-23,Tester Ingeniero de pruebas SPEI,300000.0,MXN,si,ia,presencial,Mexico
+adzuna230,https://www.adzuna.com.mx/details/5911673166?utm_medium=api&utm_source=7fe752c9,adzuna,2026-10-23,Técnico de servicio en campo,144000.0,MXN,no,,remoto,Mexico
+adzuna231,https://www.adzuna.com.mx/details/5840392546?utm_medium=api&utm_source=7fe752c9,adzuna,2026-10-23,Sr. Backend Engineer,475625.0,MXN,si,ai,presencial,Mexico
+adzuna232,https://www.adzuna.com.mx/details/5756716276?utm_medium=api&utm_source=7fe752c9,adzuna,2026-10-23,Consultor ERP Odoo,360000.0,MXN,no,,presencial,Mexico
+adzuna233,https://www.adzuna.com.mx/details/5922405188?utm_medium=api&utm_source=7fe752c9,adzuna,2026-10-23,Sr. Software Engineer,1200.0,MXN,no,,presencial,Mexico
+adzuna234,https://www.adzuna.com.mx/details/5934356563?utm_medium=api&utm_source=7fe752c9,adzuna,2026-10-23,Ingeniero N1 Seguridad Redes,216000.0,MXN,no,,presencial,Mexico
+adzuna235,https://www.adzuna.com.mx/details/5872129513?utm_medium=api&utm_source=7fe752c9,adzuna,2026-10-23,Capturista de Servicios Técnicos TPV en CDMX,117600.0,MXN,no,,presencial,Mexico
+adzuna236,https://www.adzuna.com.mx/details/4942751057?utm_medium=api&utm_source=7fe752c9,adzuna,2026-10-23,Desarrollador Java Microservicios - Por proyecto,348000.0,MXN,no,,presencial,Mexico
+adzuna237,https://www.adzuna.com.mx/details/5936836177?utm_medium=api&utm_source=7fe752c9,adzuna,2026-10-23,Analista Soporte Implementación SASE SSE,348000.0,MXN,no,,remoto,Mexico
+adzuna238,https://www.adzuna.com.mx/details/5897052876?utm_medium=api&utm_source=7fe752c9,adzuna,2026-10-23,Gerente de producto,660000.0,MXN,no,,presencial,Mexico
+adzuna239,https://www.adzuna.com.mx/details/5824126976?utm_medium=api&utm_source=7fe752c9,adzuna,2026-10-23,HR AI Deployment & People Analystics Manager,471421.5,MXN,si,ai,presencial,Mexico
+adzuna240,https://www.adzuna.com.mx/details/5131484719?utm_medium=api&utm_source=7fe752c9,adzuna,2026-10-23,SU - Wordpress Developer,30000.0,MXN,no,,presencial,Mexico
+adzuna241,https://www.adzuna.com.mx/details/5576238972?utm_medium=api&utm_source=7fe752c9,adzuna,2026-10-23,Documentation Agent,120256.0,MXN,no,,presencial,Mexico
+adzuna242,https://www.adzuna.com.mx/details/5869195097?utm_medium=api&utm_source=7fe752c9,adzuna,2026-10-23,Soporte técnico en campo,132000.0,MXN,no,,remoto,Mexico
+adzuna243,https://www.adzuna.com.mx/details/5844295367?utm_medium=api&utm_source=7fe752c9,adzuna,2026-10-23,"Desarrollador de Automatización con IA (n8n, RPA y OpenAI)",960000.0,MXN,si,"ia, openai",presencial,Mexico
+adzuna244,https://www.adzuna.com.mx/details/5859763570?utm_medium=api&utm_source=7fe752c9,adzuna,2026-10-23,Frontend SA - Por proyecto. Modalidad Hibrida,372000.0,MXN,no,,presencial,Mexico
+adzuna245,https://www.adzuna.com.mx/details/5908313779?utm_medium=api&utm_source=7fe752c9,adzuna,2026-10-23,Desarrollador ETL/DWH - remoto - 2886,360000.0,MXN,no,,remoto,Mexico
+adzuna246,https://www.adzuna.com.mx/details/5621851058?utm_medium=api&utm_source=7fe752c9,adzuna,2026-10-23,Shopify Expert/Shopify Funnel Builder for DTC Brand (US Based/Remote),21000.0,MXN,no,,remoto,Mexico
+adzuna247,https://www.adzuna.com.mx/details/5710541196?utm_medium=api&utm_source=7fe752c9,adzuna,2026-10-23,Senior Software Engineer,27000.0,MXN,no,,presencial,Mexico
+adzuna248,https://www.adzuna.com.mx/details/5910242835?utm_medium=api&utm_source=7fe752c9,adzuna,2026-10-23,Senior Technical Support Analyst,240.0,MXN,no,,presencial,Mexico
+adzuna249,https://www.adzuna.com.mx/details/5936836100?utm_medium=api&utm_source=7fe752c9,adzuna,2026-10-23,Senior Web Browser Researcher,204500.0,MXN,no,,remoto,Mexico
+adzuna250,https://www.adzuna.com.mx/details/5843167316?utm_medium=api&utm_source=7fe752c9,adzuna,2026-10-23,"Senior Software Engineer, Applied AI (Mexico City)",1924200.0,MXN,si,ai,presencial,Mexico
+adzuna251,https://www.adzuna.com.mx/details/5935554871?utm_medium=api&utm_source=7fe752c9,adzuna,2026-10-23,Ingeniero Jr Power BI,192000.0,MXN,no,,presencial,Mexico
+adzuna252,https://www.adzuna.com.mx/details/5671020069?utm_medium=api&utm_source=7fe752c9,adzuna,2026-10-23,Desarrollador API/Microservicios,390000.0,MXN,no,,presencial,Mexico
+adzuna253,https://www.adzuna.com.mx/details/5932371336?utm_medium=api&utm_source=7fe752c9,adzuna,2026-10-23,Consultor /Soporte Oracle EBS Finanzas,540000.0,MXN,no,,presencial,Mexico
+adzuna254,https://www.adzuna.com.mx/details/5882730338?utm_medium=api&utm_source=7fe752c9,adzuna,2026-10-23,Desarrollador Móvil Nativo Android Sr,1200.0,MXN,no,,presencial,Mexico
+adzuna255,https://www.adzuna.com.mx/details/5882774072?utm_medium=api&utm_source=7fe752c9,adzuna,2026-10-23,Ingeniero de Software Senior – IA Generativa y Python,1080000.0,MXN,si,"inteligencia artificial, ia generativa, ia",presencial,Mexico
+adzuna256,https://www.adzuna.com.mx/details/5770959187?utm_medium=api&utm_source=7fe752c9,adzuna,2026-10-23,Physics Expert - AI Trainer (Mexico),83200.0,MXN,si,ai,remoto,Mexico
+adzuna257,https://www.adzuna.com.mx/details/5936821724?utm_medium=api&utm_source=7fe752c9,adzuna,2026-10-23,Soporte N2 Contact Center Genesys o Avaya,420000.0,MXN,no,,presencial,Mexico
+adzuna258,https://www.adzuna.com.mx/details/5933455438?utm_medium=api&utm_source=7fe752c9,adzuna,2026-10-23,Desarrollador Java API,720000.0,MXN,no,,presencial,Mexico
+adzuna259,https://www.adzuna.com.mx/details/5877240752?utm_medium=api&utm_source=7fe752c9,adzuna,2026-10-23,Senior project manager (infraestructura),930000.0,MXN,no,,presencial,Mexico
+adzuna260,https://www.adzuna.com.mx/details/5129992644?utm_medium=api&utm_source=7fe752c9,adzuna,2026-10-23,SU - Mobile Developer,51000.0,MXN,no,,presencial,Mexico
+adzuna261,https://www.adzuna.com.mx/details/5646489978?utm_medium=api&utm_source=7fe752c9,adzuna,2026-10-23,Programador Delphi,627000.0,MXN,no,,presencial,Mexico
+adzuna262,https://www.adzuna.com.mx/details/5934345938?utm_medium=api&utm_source=7fe752c9,adzuna,2026-10-23,Tester QA Banca SPEI,300000.0,MXN,si,ia,presencial,Mexico
+adzuna263,https://www.adzuna.com.mx/details/5934347709?utm_medium=api&utm_source=7fe752c9,adzuna,2026-10-23,Analista Microsoft SOC Intune EndPoint Bilingue,660000.0,MXN,no,,presencial,Mexico
+adzuna264,https://www.adzuna.com.mx/details/5856956235?utm_medium=api&utm_source=7fe752c9,adzuna,2026-10-23,Planeador Logístico - Ingeniero Industrial con especialidad en logística,180000.0,MXN,no,,presencial,Mexico
+adzuna265,https://www.adzuna.com.mx/details/5914895074?utm_medium=api&utm_source=7fe752c9,adzuna,2026-10-23,Ssr Fullstack Developer (Node.js  Next.js),2200.0,MXN,no,,presencial,Mexico
+adzuna266,https://www.adzuna.com.mx/details/5597374096?utm_medium=api&utm_source=7fe752c9,adzuna,2026-10-23,Data Engineering AWS Capacitador Sr 2396,1456000.0,MXN,no,,remoto,Mexico
+adzuna267,https://www.adzuna.com.mx/details/5936829537?utm_medium=api&utm_source=7fe752c9,adzuna,2026-10-23,Desarrollador Jr. de Software e IA,300000.0,MXN,si,"inteligencia artificial, ia",presencial,Mexico
+adzuna268,https://www.adzuna.com.mx/details/5869185475?utm_medium=api&utm_source=7fe752c9,adzuna,2026-10-23,Desarrollador Java APIs - Microservicios,334800.0,MXN,no,,presencial,Mexico
+adzuna269,https://www.adzuna.com.mx/details/5936828623?utm_medium=api&utm_source=7fe752c9,adzuna,2026-10-23,Desarrollador Jr IA Generativa,240000.0,MXN,si,"ia generativa, ia",remoto,Mexico
+adzuna270,https://www.adzuna.com.mx/details/5869165802?utm_medium=api&utm_source=7fe752c9,adzuna,2026-10-23,Diseñador Multimedia & AI Content Creator,180000.0,MXN,si,"prompts, ia, ai",presencial,Mexico
+adzuna271,https://www.adzuna.com.mx/details/5898265321?utm_medium=api&utm_source=7fe752c9,adzuna,2026-10-23,Sr. Lead Infrastructure - Core Platforms,36000.0,MXN,no,,presencial,Mexico
+adzuna272,https://www.adzuna.com.mx/details/5910246368?utm_medium=api&utm_source=7fe752c9,adzuna,2026-10-23,Analista de reclutamiento y selección,168000.0,MXN,no,,presencial,Mexico
+adzuna273,https://www.adzuna.com.mx/details/5594180282?utm_medium=api&utm_source=7fe752c9,adzuna,2026-10-23,Documentation Agent,120256.0,MXN,no,,presencial,Mexico
+adzuna274,https://www.adzuna.com.mx/details/5830615280?utm_medium=api&utm_source=7fe752c9,adzuna,2026-10-23,"Project Lead, Data Creators (CDMX)",420000.0,MXN,si,"ia, ai",presencial,Mexico
+adzuna275,https://www.adzuna.com.mx/details/5835736768?utm_medium=api&utm_source=7fe752c9,adzuna,2026-10-23,Desarrollador Java - APIs,339600.0,MXN,no,,presencial,Mexico
+adzuna276,https://www.adzuna.com.mx/details/5933458939?utm_medium=api&utm_source=7fe752c9,adzuna,2026-10-23,Fulah Language Specialist - Freelance AI Trainer Project,75920.0,MXN,si,"artificial intelligence, ai",remoto,Mexico
+adzuna277,https://www.adzuna.com.mx/details/5835739270?utm_medium=api&utm_source=7fe752c9,adzuna,2026-10-23,Gerente de Proyectos de Implementación - Sector Tecnología (software),468000.0,MXN,no,,presencial,Mexico
+adzuna278,https://www.adzuna.com.mx/details/5938134026?utm_medium=api&utm_source=7fe752c9,adzuna,2026-10-23,Especialista N2 Redes y Voz Contact Center,330000.0,MXN,no,,presencial,Mexico
+adzuna279,https://www.adzuna.com.mx/details/5521987766?utm_medium=api&utm_source=7fe752c9,adzuna,2026-10-23,FrontEnd B,396000.0,MXN,no,,presencial,Mexico
+adzuna280,https://www.adzuna.com.mx/details/5897043761?utm_medium=api&utm_source=7fe752c9,adzuna,2026-10-23,Desarrollador Web Junior,216000.0,MXN,no,,presencial,Mexico
+adzuna281,https://www.adzuna.com.mx/details/5904042651?utm_medium=api&utm_source=7fe752c9,adzuna,2026-10-23,Java Developer,600000.0,MXN,no,,presencial,Mexico
+adzuna282,https://www.adzuna.com.mx/details/5633748283?utm_medium=api&utm_source=7fe752c9,adzuna,2026-10-23,FBS Platform Governance Engineer,1.0,MXN,no,,presencial,Mexico
+adzuna283,https://www.adzuna.com.mx/details/5834745466?utm_medium=api&utm_source=7fe752c9,adzuna,2026-10-23,Analista SEO con conocimiento en IA,258000.0,MXN,si,ia,presencial,Mexico
+adzuna284,https://www.adzuna.com.mx/details/5910236448?utm_medium=api&utm_source=7fe752c9,adzuna,2026-10-23,Senior Technical Support Analyst,240.0,MXN,no,,presencial,Mexico
+adzuna285,https://www.adzuna.com.mx/details/5936821795?utm_medium=api&utm_source=7fe752c9,adzuna,2026-10-23,Data Scientist - Remoto - 2896,630000.0,MXN,si,"machine learning, ciencia de datos, scikit-learn, xgboost",remoto,Mexico
+adzuna286,https://www.adzuna.com.mx/details/5936843276?utm_medium=api&utm_source=7fe752c9,adzuna,2026-10-23,Analista Soporte Implementación SASE SSE,348000.0,MXN,no,,remoto,Mexico
+adzuna287,https://www.adzuna.com.mx/details/5927725846?utm_medium=api&utm_source=7fe752c9,adzuna,2026-10-23,Soporte técnico en campo,132000.0,MXN,no,,remoto,Mexico
+adzuna288,https://www.adzuna.com.mx/details/5898469549?utm_medium=api&utm_source=7fe752c9,adzuna,2026-10-23,Analista de Mantenimiento e Infraestructura Logística,252000.0,MXN,no,,presencial,Mexico
+adzuna289,https://www.adzuna.com.mx/details/5835742414?utm_medium=api&utm_source=7fe752c9,adzuna,2026-10-23,Desarrollador de APIS,396000.0,MXN,no,,presencial,Mexico
+adzuna290,https://www.adzuna.com.mx/details/5929222748?utm_medium=api&utm_source=7fe752c9,adzuna,2026-10-23,Analista de Nóminas,162000.0,MXN,no,,presencial,Mexico
+adzuna291,https://www.adzuna.com.mx/details/5252369541?utm_medium=api&utm_source=7fe752c9,adzuna,2026-10-23,Mathematics Specialist (Fluent in Spanish - Latin America) - Freelance AI Trainer Project,12480.0,MXN,si,ai,presencial,Mexico
+adzuna292,https://www.adzuna.com.mx/details/5848353053?utm_medium=api&utm_source=7fe752c9,adzuna,2026-10-23,Software Engineer II (Contract),734500.0,MXN,no,,presencial,Mexico
+adzuna293,https://www.adzuna.com.mx/details/5934359300?utm_medium=api&utm_source=7fe752c9,adzuna,2026-10-23,Consultor Funcional Oracle ERP PPM Bilingüe,990000.0,MXN,no,,remoto,Mexico
+adzuna294,https://www.adzuna.com.mx/details/5878627766?utm_medium=api&utm_source=7fe752c9,adzuna,2026-10-23,Analista de Inteligencia de Mercado y Planeación Estratégica - (Inglés avanzado),288000.0,MXN,no,,presencial,Mexico
+adzuna295,https://www.adzuna.com.mx/details/5878637086?utm_medium=api&utm_source=7fe752c9,adzuna,2026-10-23,Programador Jr Movil Iphone y Android CDMX Presencial,165000.0,MXN,no,,presencial,Mexico
+adzuna296,https://www.adzuna.com.mx/details/5638600157?utm_medium=api&utm_source=7fe752c9,adzuna,2026-10-23,Backend developer,12.0,MXN,no,,presencial,Mexico
+adzuna297,https://www.adzuna.com.mx/details/5936230734?utm_medium=api&utm_source=7fe752c9,adzuna,2026-10-23,Senior Data Platform Engineer,69600.0,MXN,no,,presencial,Mexico
+adzuna298,https://www.adzuna.com.mx/details/4941365265?utm_medium=api&utm_source=7fe752c9,adzuna,2026-10-23,Project Manager TI (Fabrica de Software Presencial CDMX),522000.0,MXN,no,,presencial,Mexico
+adzuna299,https://www.adzuna.com.mx/details/4989776425?utm_medium=api&utm_source=7fe752c9,adzuna,2026-10-23,Desarrollador Backend - 3 meses,372000.0,MXN,no,,presencial,Mexico
+adzuna300,https://www.adzuna.com.mx/details/4862451591?utm_medium=api&utm_source=7fe752c9,adzuna,2026-10-23,Ingeniero NOC - Presencial,396000.0,MXN,no,,presencial,Mexico
+adzuna301,https://www.adzuna.com.mx/details/5908326085?utm_medium=api&utm_source=7fe752c9,adzuna,2026-10-23,"Data Specialist, Operations Services",265000.0,MXN,si,ai,presencial,Mexico
+adzuna302,https://www.adzuna.com.mx/details/5934360285?utm_medium=api&utm_source=7fe752c9,adzuna,2026-10-23,Soporte Jr Ciberseguridad WAF Radware o Imperva,372000.0,MXN,no,,presencial,Mexico
+adzuna303,https://www.adzuna.com.mx/details/5872101278?utm_medium=api&utm_source=7fe752c9,adzuna,2026-10-23,Paramédico / Técnico en Atención Médica Prehospitalaria,54000.0,MXN,no,,presencial,Mexico
+adzuna304,https://www.adzuna.com.mx/details/5553347565?utm_medium=api&utm_source=7fe752c9,adzuna,2026-10-23,Ingeniero Indusgtrial de Procesos,204000.0,MXN,no,,presencial,Mexico
+adzuna305,https://www.adzuna.com.mx/details/5872110064?utm_medium=api&utm_source=7fe752c9,adzuna,2026-10-23,Se Solicita Técnico En Inhaloterapia O Terapia Respiratoria,126000.0,MXN,no,,presencial,Mexico
+adzuna306,https://www.adzuna.com.mx/details/5929503340?utm_medium=api&utm_source=7fe752c9,adzuna,2026-10-23,Practicante de ingeniería de datos,126000.0,MXN,no,,presencial,Mexico
+adzuna307,https://www.adzuna.com.mx/details/5878684773?utm_medium=api&utm_source=7fe752c9,adzuna,2026-10-23,Java Developer Sr. - Kubernetes,659994.0,MXN,no,,presencial,Mexico
+adzuna308,https://www.adzuna.com.mx/details/5936231992?utm_medium=api&utm_source=7fe752c9,adzuna,2026-10-23,AEP Engineering Team Lead / Engineer – Adobe Experience Platform,90000.0,MXN,no,,presencial,Mexico
+adzuna309,https://www.adzuna.com.mx/details/5938157683?utm_medium=api&utm_source=7fe752c9,adzuna,2026-10-23,WordPress Developer,21000.0,MXN,no,,remoto,Mexico
+adzuna310,https://www.adzuna.com.mx/details/5936822409?utm_medium=api&utm_source=7fe752c9,adzuna,2026-10-23,Tech lead Voz y Contact Center Genesys Avaya,630000.0,MXN,no,,presencial,Mexico
+adzuna311,https://www.adzuna.com.mx/details/5936229203?utm_medium=api&utm_source=7fe752c9,adzuna,2026-10-23,Sr Mobile Developer (Flutter),540000.0,MXN,no,,presencial,Mexico
+adzuna312,https://www.adzuna.com.mx/details/5919340785?utm_medium=api&utm_source=7fe752c9,adzuna,2026-10-23,Recruiter IT Senior con Inglés Avanzado Contrato por Proyecto,300000.0,MXN,no,,remoto,Mexico
+adzuna313,https://www.adzuna.com.mx/details/5384834325?utm_medium=api&utm_source=7fe752c9,adzuna,2026-10-23,Desarrollador Java / Presencial,432000.0,MXN,no,,presencial,Mexico
+adzuna314,https://www.adzuna.com.mx/details/5938136396?utm_medium=api&utm_source=7fe752c9,adzuna,2026-10-23,ingeniero N2 Contact Center Avaya o Genesys,360000.0,MXN,no,,presencial,Mexico
+adzuna315,https://www.adzuna.com.mx/details/5656065979?utm_medium=api&utm_source=7fe752c9,adzuna,2026-10-23,Software Engineer - Fully Remote - Mexico Only,65000.0,MXN,no,,remoto,Mexico
+adzuna316,https://www.adzuna.com.mx/details/5936823605?utm_medium=api&utm_source=7fe752c9,adzuna,2026-10-23,Ingeniero Jr IA Generativa remoto,240000.0,MXN,si,"ia generativa, ia",remoto,Mexico
+adzuna317,https://www.adzuna.com.mx/details/5936842573?utm_medium=api&utm_source=7fe752c9,adzuna,2026-10-23,Analista N2 Contact Center Genesys o Avaya,420000.0,MXN,no,,presencial,Mexico
+adzuna318,https://www.adzuna.com.mx/details/5938157779?utm_medium=api&utm_source=7fe752c9,adzuna,2026-10-23,Analista N2 Redes y Voz Contact Center,330000.0,MXN,no,,presencial,Mexico
+adzuna319,https://www.adzuna.com.mx/details/5929181452?utm_medium=api&utm_source=7fe752c9,adzuna,2026-10-23,Especialista en Despliegue y Operaciones de Software Full Stack,840000.0,MXN,no,,presencial,Mexico
+adzuna320,https://www.adzuna.com.mx/details/5930891478?utm_medium=api&utm_source=7fe752c9,adzuna,2026-10-23,Senior SAP EWM Consultant,98800.0,MXN,no,,remoto,Mexico
+adzuna321,https://www.adzuna.com.mx/details/5934355963?utm_medium=api&utm_source=7fe752c9,adzuna,2026-10-23,Soporte SOC N3 Microsoft Intune EndPoint Bilingue,660000.0,MXN,no,,presencial,Mexico
+adzuna322,https://www.adzuna.com.mx/details/5905907562?utm_medium=api&utm_source=7fe752c9,adzuna,2026-10-23,"Director, Enterprise Data and AI",12480.0,MXN,si,ai,remoto,Mexico
+adzuna323,https://www.adzuna.com.mx/details/5930840515?utm_medium=api&utm_source=7fe752c9,adzuna,2026-10-23,Senior SAP PP Lead,98800.0,MXN,no,,presencial,Mexico
+adzuna324,https://www.adzuna.com.mx/details/5887938576?utm_medium=api&utm_source=7fe752c9,adzuna,2026-10-23,Ingeniero/Técnico de Soporte TI,240000.0,MXN,no,,presencial,Mexico
+adzuna325,https://www.adzuna.com.mx/details/5904047538?utm_medium=api&utm_source=7fe752c9,adzuna,2026-10-23,SME Application Developer - 2882,600000.0,MXN,no,,presencial,Mexico
+adzuna326,https://www.adzuna.com.mx/details/5922404965?utm_medium=api&utm_source=7fe752c9,adzuna,2026-10-23,Analista de seguridad e higiene - Seguridad e higiene,174000.0,MXN,no,,presencial,Mexico
+adzuna327,https://www.adzuna.com.mx/details/5796078138?utm_medium=api&utm_source=7fe752c9,adzuna,2026-10-23,Ingeniero/a de Inteligencia Artificial y Machine Learning,870000.0,MXN,si,"inteligencia artificial, machine learning, rag, ai, llms",presencial,Mexico
+adzuna328,https://www.adzuna.com.mx/details/5667941249?utm_medium=api&utm_source=7fe752c9,adzuna,2026-10-23,Consultor de Implementación de Software Jr.,228000.0,MXN,no,,presencial,Mexico
+adzuna329,https://www.adzuna.com.mx/details/4934413413?utm_medium=api&utm_source=7fe752c9,adzuna,2026-10-23,Frontend Angular - Presencial,378000.0,MXN,no,,presencial,Mexico
+adzuna330,https://www.adzuna.com.mx/details/5936230823?utm_medium=api&utm_source=7fe752c9,adzuna,2026-10-23,Senior Full Stack Engineer (Go  HTMX),51000.0,MXN,si,ai,presencial,Mexico
+adzuna331,https://www.adzuna.com.mx/details/5910215345?utm_medium=api&utm_source=7fe752c9,adzuna,2026-10-23,Senior to Staff Software Engineer,60000.0,MXN,si,ai,presencial,Mexico
+adzuna332,https://www.adzuna.com.mx/details/5749364888?utm_medium=api&utm_source=7fe752c9,adzuna,2026-10-23,Soporte a Usuarios TI en Sitio,137500.0,MXN,no,,presencial,Mexico
+adzuna333,https://www.adzuna.com.mx/details/5194205229?utm_medium=api&utm_source=7fe752c9,adzuna,2026-10-23,Desarrollador de APIS - Por 3 meses,624000.0,MXN,no,,presencial,Mexico
+adzuna334,https://www.adzuna.com.mx/details/5872097289?utm_medium=api&utm_source=7fe752c9,adzuna,2026-10-23,Coordinador de Seguridad,60000.0,MXN,no,,presencial,Mexico
+adzuna335,https://www.adzuna.com.mx/details/5920984889?utm_medium=api&utm_source=7fe752c9,adzuna,2026-10-23,Middleware Developer,780000.0,MXN,no,,presencial,Mexico
+adzuna336,https://www.adzuna.com.mx/details/5934356888?utm_medium=api&utm_source=7fe752c9,adzuna,2026-10-23,Python PHP Full Stack Developer,384000.0,MXN,si,ia,presencial,Mexico
+adzuna337,https://www.adzuna.com.mx/details/5923472041?utm_medium=api&utm_source=7fe752c9,adzuna,2026-10-23,Desarrollador de APIS - Java,462000.0,MXN,no,,presencial,Mexico
+adzuna338,https://www.adzuna.com.mx/details/5869155186?utm_medium=api&utm_source=7fe752c9,adzuna,2026-10-23,Tecnico De Refrigeracion,216480.0,MXN,no,,presencial,Mexico
+adzuna339,https://www.adzuna.com.mx/details/5936844525?utm_medium=api&utm_source=7fe752c9,adzuna,2026-10-23,"RESPONSABLE DE INFRAESTRUCTURA IT, HARDWARE e IoT",750000.0,MXN,si,inteligencia artificial,presencial,Mexico
+adzuna340,https://www.adzuna.com.mx/details/5869159109?utm_medium=api&utm_source=7fe752c9,adzuna,2026-10-23,Analista de RH (TI ),183600.0,MXN,no,,presencial,Mexico
+adzuna341,https://www.adzuna.com.mx/details/5910238606?utm_medium=api&utm_source=7fe752c9,adzuna,2026-10-23,Junior Software Engineer,60000.0,MXN,si,ai,presencial,Mexico
+adzuna342,https://www.adzuna.com.mx/details/5903037619?utm_medium=api&utm_source=7fe752c9,adzuna,2026-10-23,FBS AI Engineer (Remote),1.0,MXN,si,ai,remoto,Mexico
+adzuna343,https://www.adzuna.com.mx/details/5129995048?utm_medium=api&utm_source=7fe752c9,adzuna,2026-10-23,SU - Front-End Developer,48000.0,MXN,no,,remoto,Mexico
+adzuna344,https://www.adzuna.com.mx/details/5820160683?utm_medium=api&utm_source=7fe752c9,adzuna,2026-10-23,FBS Domain Architect,1.0,MXN,no,,presencial,Mexico
+adzuna345,https://www.adzuna.com.mx/details/4857674147?utm_medium=api&utm_source=7fe752c9,adzuna,2026-10-23,Frontend React S - Remoto y por proyecto,372000.0,MXN,no,,remoto,Mexico
+adzuna346,https://www.adzuna.com.mx/details/5930843874?utm_medium=api&utm_source=7fe752c9,adzuna,2026-10-23,Senior Software Engineer I/II,137000.0,MXN,no,,presencial,Mexico
+adzuna347,https://www.adzuna.com.mx/details/5930841385?utm_medium=api&utm_source=7fe752c9,adzuna,2026-10-23,B2B Sales Executive - Enterprise IT Solutions,330000.0,MXN,no,,remoto,Mexico
+adzuna348,https://www.adzuna.com.mx/details/5934354966?utm_medium=api&utm_source=7fe752c9,adzuna,2026-10-23,Especialista SharePoint Online Server Bilingue,720000.0,MXN,no,,presencial,Mexico
+adzuna349,https://www.adzuna.com.mx/details/5938148131?utm_medium=api&utm_source=7fe752c9,adzuna,2026-10-23,Desarrollador Android,720000.0,MXN,no,,presencial,Mexico
+adzuna350,https://www.adzuna.com.mx/details/5883745919?utm_medium=api&utm_source=7fe752c9,adzuna,2026-10-23,Senior AI Engineer – Python / FastAPI / GenAI,1080000.0,MXN,si,"inteligencia artificial, genai, ia generativa, ia, ai",presencial,Mexico
+adzuna351,https://www.adzuna.com.mx/details/5718165074?utm_medium=api&utm_source=7fe752c9,adzuna,2026-10-23,Machine Learning,480000.0,MXN,si,"machine learning, redes neuronales, data science, nlp",presencial,Mexico
+adzuna352,https://www.adzuna.com.mx/details/5908383884?utm_medium=api&utm_source=7fe752c9,adzuna,2026-10-23,ServiceNow ITOM Event Management Developer,1200000.0,MXN,no,,presencial,Mexico
+adzuna353,https://www.adzuna.com.mx/details/5355297970?utm_medium=api&utm_source=7fe752c9,adzuna,2026-10-23,Q'eqchi' (Mayan) Language Expert - Freelance AI Trainer Project,16640.0,MXN,si,ai,presencial,Mexico
+adzuna354,https://www.adzuna.com.mx/details/5811391249?utm_medium=api&utm_source=7fe752c9,adzuna,2026-10-23,Ingeniero de soporte e implementación ERP,174000.0,MXN,no,,presencial,Mexico
+adzuna355,https://www.adzuna.com.mx/details/5858386050?utm_medium=api&utm_source=7fe752c9,adzuna,2026-10-23,Fullstack Developer (React),462000.0,MXN,no,,presencial,Mexico
+adzuna356,https://www.adzuna.com.mx/details/5789392189?utm_medium=api&utm_source=7fe752c9,adzuna,2026-10-23,Especialista en Soporte Cisco Webex CPaaS,990000.0,MXN,no,,presencial,Mexico
+adzuna357,https://www.adzuna.com.mx/details/5116725745?utm_medium=api&utm_source=7fe752c9,adzuna,2026-10-23,Desarrollador Frontend - 3 meses inicial,372000.0,MXN,no,,presencial,Mexico
+adzuna358,https://www.adzuna.com.mx/details/5936840130?utm_medium=api&utm_source=7fe752c9,adzuna,2026-10-23,Desarrollador API Middleware Sr,438000.0,MXN,no,,presencial,Mexico
+adzuna359,https://www.adzuna.com.mx/details/5936235227?utm_medium=api&utm_source=7fe752c9,adzuna,2026-10-23,Senior Java  MuleSoft Engineer,56448.0,MXN,no,,presencial,Mexico
+adzuna360,https://www.adzuna.com.mx/details/5934360482?utm_medium=api&utm_source=7fe752c9,adzuna,2026-10-23,Analista Sr SharePoint Online Server Bilingue,720000.0,MXN,no,,presencial,Mexico
+adzuna361,https://www.adzuna.com.mx/details/5897039128?utm_medium=api&utm_source=7fe752c9,adzuna,2026-10-23,Dev Sec Ops Engineer,960000.0,MXN,si,ai,presencial,Mexico
