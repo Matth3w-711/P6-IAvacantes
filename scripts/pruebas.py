@@ -1,1 +1,1 @@
-# este script se usó para realizar pruebas u operaciones de distinto tipo. Actualmente permanece vacío y no se utiliza en el flujo de ETL. Se conserva por si se requiere en el futuro.
+# este script se usó para realizar pruebas u operaciones de distinto tipo. Actualmente permanece vacío y no se utiliza en ningún lugar. Se conserva por si se requiere en el futuro.

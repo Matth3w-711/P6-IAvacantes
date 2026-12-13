@@ -130,17 +130,30 @@ def consolidar_datasets():
     print(f"\n[OK] main_dataset.csv generado exitosamente ({len(df_main)} filas)")
     print(f"     Ubicación: {main_path}")
 
-    # H. Generar aux_dataset.csv (Secuencia oficial: id_general, rol, puesto, ia_terms)
+    # H. Generar aux_dataset.csv (Secuencia oficial: id_general, rol, puesto, ia_terms - Desanidado: 1 término por fila)
     cols_aux_existentes = [c for c in AUX_COLUMNS if c in df_final_clean.columns]
     df_aux = df_final_clean[cols_aux_existentes].copy()
 
-    # Conservar únicamente registros con términos de IA no vacíos
+    vacantes_unicas_ia = 0
+    filas_desanidadas = 0
+
     if "ia_terms" in df_aux.columns:
-        df_aux = df_aux[df_aux["ia_terms"].notna() & (df_aux["ia_terms"].astype(str).str.strip() != "")]
+        # Filtrar únicamente registros con términos de IA no vacíos
+        df_aux = df_aux[df_aux["ia_terms"].notna() & (df_aux["ia_terms"].astype(str).str.strip() != "")].copy()
+        vacantes_unicas_ia = len(df_aux)
+
+        # Desanidar términos (separar por comas y expandir a 1 fila por término)
+        df_aux["ia_terms"] = df_aux["ia_terms"].astype(str).str.split(",")
+        df_aux = df_aux.explode("ia_terms")
+        df_aux["ia_terms"] = df_aux["ia_terms"].str.strip()
+        df_aux = df_aux[df_aux["ia_terms"] != ""]
+        filas_desanidadas = len(df_aux)
 
     aux_path = os.path.join(FINAL_DIR, "aux_dataset.csv")
     df_aux.to_csv(aux_path, index=False, encoding="utf-8-sig")
-    print(f"[OK] aux_dataset.csv generado exitosamente ({len(df_aux)} filas con términos de IA)")
+    print(f"\n[OK] aux_dataset.csv generado exitosamente (Desanidado / 1 término por fila)")
+    print(f"     • Vacantes únicas con IA (filas base)     : {vacantes_unicas_ia:>6}")
+    print(f"     • Términos individuales (filas divididas) : {filas_desanidadas:>6}")
     print(f"     Ubicación: {aux_path}")
     print("=" * 65)
 
