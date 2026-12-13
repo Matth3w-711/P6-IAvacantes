@@ -11,48 +11,65 @@ load_dotenv()
 APP_ID = os.getenv("ADZUNA_APP_ID")
 APP_KEY = os.getenv("ADZUNA_APP_KEY")
 
-# Determinar el directorio raíz del proyecto (P6-IAvacantes)
-SCRIPT_DIR = os.path.dirname(os.path.abspath(__file__))
-BASE_DIR = os.path.dirname(os.path.dirname(SCRIPT_DIR))
+# ==============================================================================
+# RESOLUCIÓN DINÁMICA DE RUTAS Y CONFIGURACIÓN DEL PROYECTO
+# ==============================================================================
+CURRENT_DIR = os.path.dirname(os.path.abspath(__file__))
 
-# Determinar rutas relativas al proyecto de forma dinámica
+# Buscar dinámicamente el directorio raíz del proyecto (P6-IAvacantes) fuera de 'scripts'
+if "scripts" in CURRENT_DIR:
+    dir_check = CURRENT_DIR
+    BASE_DIR = CURRENT_DIR
+    while dir_check != os.path.dirname(dir_check):
+        if os.path.basename(dir_check) == "scripts":
+            BASE_DIR = os.path.dirname(dir_check)
+            break
+        dir_check = os.path.dirname(dir_check)
+else:
+    BASE_DIR = CURRENT_DIR
+
+# Ruta exacta del archivo raw en la carpeta oficial del proyecto
 RAW_PATH = os.path.join(BASE_DIR, "datos", "crudos", "raw_adzuna.json")
-if not os.path.exists(os.path.dirname(RAW_PATH)):
-    RAW_PATH = os.path.join("datos", "crudos", "raw_adzuna.json")
+
 
 def extract_adzuna(max_pages=50, sleep_sec=0.5):
     """
-    Extrae masivamente todas las vacantes disponibles de la categoría 'it-jobs'
-    en Adzuna México navegando dinámicamente página por página.
-    Conserva los datos acumulados y evita duplicados por 'id_vacante'.
+    Extrae masivamente las vacantes disponibles de la categoría 'it-jobs'
+    en Adzuna México navegando página por página.
+    Conserva los datos acumulados en datos/crudos/raw_adzuna.json y evita duplicados por 'id_vacante'.
     """
     if not APP_ID or not APP_KEY:
-        print("Error: No se encontraron las credenciales ADZUNA_APP_ID / ADZUNA_APP_KEY en .env")
+        print("[ERROR] No se encontraron las credenciales ADZUNA_APP_ID / ADZUNA_APP_KEY en el archivo .env")
         return
 
+    # Asegurar que el directorio datos/crudos/ exista en la raíz del proyecto
     os.makedirs(os.path.dirname(RAW_PATH), exist_ok=True)
 
     existing_data = []
     existing_ids = set()
 
+    # Lectura del acumulado previo en datos/crudos/raw_adzuna.json
     if os.path.exists(RAW_PATH):
         try:
             with open(RAW_PATH, "r", encoding="utf-8") as f:
                 existing_data = json.load(f)
                 for item in existing_data:
-                    if "id_vacante" in item:
-                        existing_ids.add(str(item["id_vacante"]))
-                    elif "id" in item:
-                        existing_ids.add(str(item["id"]))
+                    jid = str(item.get("id_vacante") or item.get("id") or "")
+                    if jid:
+                        existing_ids.add(jid)
         except Exception as e:
-            print(f"Advertencia al leer el archivo de datos crudos existente: {e}")
+            print(f"[ADVERTENCIA] Error al leer {RAW_PATH}: {e}")
             existing_data = []
 
     new_records = []
     today_str = datetime.now().strftime("%Y-%m-%d")
     page = 1
 
-    print(f"Iniciando extracción masiva de Adzuna (it-jobs)... Registros previos en disco: {len(existing_data)}")
+    print("=" * 65)
+    print("      INICIANDO EXTRACCIÓN DE ADZUNA API (e_adzuna.py)")
+    print("=" * 65)
+    print(f"- Ruta de destino oficial: {RAW_PATH}")
+    print(f"- Registros previos en disco: {len(existing_data)}")
 
     while page <= max_pages:
         url = f"https://api.adzuna.com/v1/api/jobs/mx/search/{page}"
@@ -66,7 +83,7 @@ def extract_adzuna(max_pages=50, sleep_sec=0.5):
         try:
             response = requests.get(url, params=params, timeout=15)
             if response.status_code == 429:
-                print("Límite de peticiones alcanzado (HTTP 429). Deteniendo bucle por cortesía.")
+                print("Límite de peticiones alcanzado (HTTP 429). Deteniendo extracción por cortesía.")
                 break
             if response.status_code != 200:
                 print(f"HTTP {response.status_code} en página {page}. Deteniendo extracción.")
@@ -76,13 +93,13 @@ def extract_adzuna(max_pages=50, sleep_sec=0.5):
             results = data.get("results", [])
 
             if not results:
-                print(f"No hay más resultados disponibles en la página {page}. Fin de la búsqueda.")
+                print(f"Fin del catálogo alcanzado (página {page} devolvió 0 vacantes).")
                 break
 
             page_new_count = 0
             for job in results:
-                job_id = str(job.get("id"))
-                if job_id in existing_ids:
+                job_id = str(job.get("id", ""))
+                if not job_id or job_id in existing_ids:
                     continue
 
                 # Omitir campos no requeridos explícitamente
@@ -96,7 +113,7 @@ def extract_adzuna(max_pages=50, sleep_sec=0.5):
                 job["location"] = "Mexico"
 
                 txt = (str(job.get("title", "")) + " " + str(job.get("description", ""))).lower()
-                if "remot" in txt or "teletrabajo" in txt or "home office" in txt:
+                if any(w in txt for w in ["remot", "teletrabajo", "home office"]):
                     job["modalidad"] = "remoto"
                 else:
                     job["modalidad"] = "presencial"
@@ -107,23 +124,27 @@ def extract_adzuna(max_pages=50, sleep_sec=0.5):
                 new_records.append(job)
                 page_new_count += 1
 
-            print(f"Página {page}: {len(results)} vacantes encontradas ({page_new_count} nuevas).")
+            print(f"  Página {page}: {len(results)} vacantes recibidas (+{page_new_count} nuevas agregadas).")
 
             page += 1
             time.sleep(sleep_sec)
 
         except Exception as e:
-            print(f"Error en la petición en página {page}: {e}")
+            print(f"[ERROR] En consulta de página {page}: {e}")
             break
 
+    # Consolidar datos acumulados sin sobrescribir ni borrar los anteriores
     all_data = existing_data + new_records
 
     with open(RAW_PATH, "w", encoding="utf-8") as f:
         json.dump(all_data, f, ensure_ascii=False, indent=2)
 
-    print(f"\nExtracción masiva finalizada.")
-    print(f"- Registros nuevos agregados hoy: {len(new_records)}")
+    print("--------------------------------------------------")
+    print("Extracción de Adzuna API finalizada exitosamente.")
+    print(f"- Nuevas vacantes agregadas hoy: {len(new_records)}")
     print(f"- Total acumulado en {RAW_PATH}: {len(all_data)}")
+    print("--------------------------------------------------")
+
 
 if __name__ == "__main__":
     extract_adzuna()

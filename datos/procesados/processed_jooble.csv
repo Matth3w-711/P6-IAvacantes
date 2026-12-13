@@ -1,0 +1,719 @@
+﻿id_general,url_vacante,source,extraction_date,titulo,rol,puesto,exclusividad,annual_salary,salary_currency,ia_status,ia_terms,modalidad,location
+jooble1,https://mx.jooble.org/away/-4797697412788867376,jooble,2026-12-11,Ingeniero de operaciones en la nube Aws,Nube,Ingeniero Cloud,no,276000.0,MXN,no,,presencial,mexico
+jooble2,https://mx.jooble.org/jdp/-1346893668617784075,jooble,2026-12-11,QA Automation Engineer - AI & Agentic Testing - México Only,Software,Ingeniero de Pruebas y QA,no,420000.0,MXN,sí,ai,presencial,mexico
+jooble3,https://mx.jooble.org/jdp/4866293402722748593,jooble,2026-12-11,Automation Engineer,Software,Ingeniero de Pruebas y QA,no,232532.0,MXN,no,,presencial,mexico
+jooble4,https://mx.jooble.org/jdp/6644719954518664734,jooble,2026-12-11,Automation Engineer,Software,Ingeniero de Pruebas y QA,no,216000.0,MXN,no,,presencial,mexico
+jooble5,https://mx.jooble.org/jdp/-1544082815282334566,jooble,2026-12-11,Ab Initio Production Support Engineer,Software,Desarrollador Backend,no,507685.0,MXN,no,,presencial,mexico
+jooble6,https://mx.jooble.org/away/7077883602904704795,jooble,2026-12-11,Ingeniero de Servicios MSP,Nube,Administrador de Sistemas,no,240000.0,MXN,no,,presencial,mexico
+jooble7,https://mx.jooble.org/jdp/8216982444011107589,jooble,2026-12-11,Global Controls & Automation Engineer,Software,Ingeniero de Software,no,60000.0,MXN,no,,presencial,mexico
+jooble8,https://mx.jooble.org/jdp/8410343985613588030,jooble,2026-12-11,Integration & Automation Engineer,Software,Ingeniero de Pruebas y QA,no,480000.0,MXN,no,,presencial,mexico
+jooble9,https://mx.jooble.org/jdp/3162756135045316765,jooble,2026-12-11,Ingeniero Senior de Soluciones TI y Preventa,Software,Arquitecto de Software,no,225696.0,MXN,no,,presencial,mexico
+jooble10,https://mx.jooble.org/jdp/-863080967893305783,jooble,2026-12-11,Workato Enterprise Automation & Integration Engineer,Software,Desarrollador Backend,no,600000.0,MXN,no,,presencial,mexico
+jooble11,https://mx.jooble.org/jdp/-2175499929244454382,jooble,2026-12-11,Remote AI Agentic QA Automation Engineer,Software,Ingeniero de Pruebas y QA,no,420000.0,MXN,sí,ai,remoto,mexico
+jooble12,https://mx.jooble.org/jdp/894357897482470180,jooble,2026-12-11,Ingeniero En Automatizaciones + Ai,Software,Ingeniero de Pruebas y QA,no,156000.0,MXN,sí,"ia, ai",presencial,mexico
+jooble13,https://mx.jooble.org/jdp/5587048689125258118,jooble,2026-12-11,Ingeniero de Sistemas Zona Santa Fe,Nube,Administrador de Sistemas,no,225000.0,MXN,no,,presencial,mexico
+jooble14,https://mx.jooble.org/jdp/9010402074413891212,jooble,2026-12-11,Test Engineer,Software,Ingeniero de Pruebas y QA,no,233294.0,MXN,no,,presencial,mexico
+jooble15,https://mx.jooble.org/jdp/-3211675788961984258,jooble,2026-12-11,Test Engineer ( FUNCTIONAL TEST),Software,Ingeniero de Pruebas y QA,no,235340.0,MXN,no,,presencial,mexico
+jooble16,https://mx.jooble.org/jdp/-7472986351583277063,jooble,2026-12-11,Test Engineer,Software,Ingeniero de Pruebas y QA,no,232555.0,MXN,no,,presencial,mexico
+jooble17,https://mx.jooble.org/jdp/116608124706597543,jooble,2026-12-11,Test Engineer Advanced - Chihuahua Based,Software,Ingeniero de Pruebas y QA,no,1220592.0,MXN,no,,presencial,mexico
+jooble18,https://mx.jooble.org/jdp/2637725843826041650,jooble,2026-12-11,Remote Staff Back-End Architect | Modernization & AWS,Datos,Administrador de Bases de Datos,no,225696.0,MXN,no,,remoto,mexico
+jooble19,https://mx.jooble.org/jdp/2086638936945320197,jooble,2026-12-11,"AI Engineer - Python LLM Architect, RAG & LangSmith Maestro",Software,Ingeniero NLP y LLM,si,1711840.0,MXN,sí,"rag, ai, llm, pinecone",presencial,mexico
+jooble20,https://mx.jooble.org/jdp/-5007400550526520972,jooble,2026-12-11,Senior Cloud-Native Software Engineer & Tech Mentor,Software,Ingeniero de Software,no,225696.0,MXN,no,,presencial,mexico
+jooble21,https://mx.jooble.org/jdp/-3180278505181673511,jooble,2026-12-11,Architect Solution,Software,Arquitecto de Software,no,90000.0,MXN,no,,presencial,mexico
+jooble22,https://mx.jooble.org/jdp/618870473815518293,jooble,2026-12-11,Senior Platform Engineer | Remote in Mexico,Software,Ingeniero de Software,no,100000.0,MXN,no,,remoto,mexico
+jooble23,https://mx.jooble.org/jdp/-6058636394483333907,jooble,2026-12-11,Tier 3 Support Engineer,Software,Arquitecto de Software,no,225696.0,MXN,no,,presencial,mexico
+jooble24,https://mx.jooble.org/jdp/-4192523746290398097,jooble,2026-12-11,"Full Stack Software Engineer - Java, Spring Boot & Aws (Backend-Heavy)",Software,Desarrollador Backend,no,660000.0,MXN,no,,remoto,mexico
+jooble25,https://mx.jooble.org/away/-3947865145811242410,jooble,2026-12-11,Desarrollador Nodejs,Software,Ingeniero de Software,no,480000.0,MXN,no,,presencial,mexico
+jooble26,https://mx.jooble.org/away/-7521704315195286091,jooble,2026-12-11,GenAI Engineer Agentes e IA Generativa,Software,Arquitecto de Software,no,216000.0,MXN,sí,"genai, ia generativa, ia",presencial,mexico
+jooble27,https://mx.jooble.org/away/7950159442966991668,jooble,2026-12-11,Desarrollador Java AWS IA Temporal,Software,Desarrollador Backend,no,540000.0,MXN,sí,ia,presencial,mexico
+jooble28,https://mx.jooble.org/jdp/-3287848345323748198,jooble,2026-12-11,Presales Architect,Software,Arquitecto de Software,no,1510080.0,MXN,no,,presencial,mexico
+jooble29,https://mx.jooble.org/jdp/-1448202674983174085,jooble,2026-12-11,Senior AI Architect,Nube,Arquitecto de IA,si,150984.0,MXN,sí,ai,remoto,mexico
+jooble30,https://mx.jooble.org/jdp/6119156084765198367,jooble,2026-12-11,DevSecOps Engineer: AI-Driven Security Automation,Nube,Ingeniero DevOps,no,225696.0,MXN,sí,ai,presencial,mexico
+jooble31,https://mx.jooble.org/jdp/8783065495383651849,jooble,2026-12-11,Líder de IA | Arquitecto de Soluciones Generativas,Software,Arquitecto de Software,no,225696.0,MXN,sí,ia,presencial,mexico
+jooble32,https://mx.jooble.org/jdp/7007330228852949136,jooble,2026-12-11,Cloud AI & Automation Engineering Lead,Software,Ingeniero NLP y LLM,si,225696.0,MXN,sí,"ia generativa, rag, ia, ai",presencial,mexico
+jooble33,https://mx.jooble.org/jdp/-8205487965281209400,jooble,2026-12-11,RPA DevOps Engineer: Remote & IaC Deployment,Nube,Ingeniero DevOps,no,225696.0,MXN,no,,remoto,mexico
+jooble34,https://mx.jooble.org/jdp/-5370040584793561365,jooble,2026-12-11,Arquitecto Databricks,Datos,Ingeniero de Datos,no,75000.0,MXN,no,,presencial,mexico
+jooble35,https://mx.jooble.org/jdp/-6828355897864869700,jooble,2026-12-11,Network Security Engineer - AWS & On-Prem Segmentation,Seguridad,Analista de Ciberseguridad,no,324012.0,MXN,no,,presencial,mexico
+jooble36,https://mx.jooble.org/jdp/4134280305126898520,jooble,2026-12-11,Arquitecto de Inteligencia Artificial,Nube,Arquitecto de IA,si,70000.0,MXN,sí,"inteligencia artificial, ia",presencial,mexico
+jooble37,https://mx.jooble.org/away/4994083719591736346,jooble,2026-12-11,El Analista Soluciones IA,Software,Ingeniero de Software,no,420000.0,MXN,sí,"ia, llm",presencial,mexico
+jooble38,https://mx.jooble.org/jdp/-3939194696446478378,jooble,2026-12-11,Identity Security Engineer - AI & Multi-Cloud IAM Innovator,Seguridad,Analista de Ciberseguridad,no,225696.0,MXN,sí,ai,presencial,mexico
+jooble39,https://mx.jooble.org/jdp/-8258013421676254352,jooble,2026-12-11,Cloud Operations Engineer,Nube,Ingeniero Cloud,no,521300.0,MXN,no,,presencial,mexico
+jooble40,https://mx.jooble.org/jdp/-5165179349681550468,jooble,2026-12-11,"Líder de Infraestructura Cloud, Redes y Transformación TI",Redes,Ingeniero de Redes,no,759200.0,MXN,no,,presencial,mexico
+jooble41,https://mx.jooble.org/jdp/-1422253764994356797,jooble,2026-12-11,Senior ML Engineer - Hybrid (Mexico City),Datos,Ingeniero de Machine Learning,no,225696.0,MXN,no,,presencial,mexico
+jooble42,https://mx.jooble.org/jdp/-2044692434440606046,jooble,2026-12-11,"Desarrollador Java Cloud AWS | Hasta $47,000 MXN",Software,Desarrollador Backend,no,564000.0,MXN,no,,presencial,mexico
+jooble43,https://mx.jooble.org/jdp/-5118600181963057200,jooble,2026-12-11,Ingeniero/a de Ciberseguridad Junior - Remoto/Híbrido,Seguridad,Analista de Ciberseguridad,no,324012.0,MXN,sí,ia,remoto,mexico
+jooble44,https://mx.jooble.org/jdp/-5838861825519230792,jooble,2026-12-11,DevOps Engineer - OpenShift & Kubernetes | CI/CD Expert,Nube,Ingeniero Cloud,no,225696.0,MXN,no,,presencial,mexico
+jooble45,https://mx.jooble.org/jdp/-1235970428153547667,jooble,2026-12-11,Remote Cloud & Kubernetes Platform Engineer,Software,Ingeniero de Software,no,225696.0,MXN,no,,remoto,mexico
+jooble46,https://mx.jooble.org/jdp/4811086946033913251,jooble,2026-12-11,Senior Okta IAM Developer - Architect - remoto,Software,Ingeniero de Software,no,810000.0,MXN,no,,remoto,mexico
+jooble47,https://mx.jooble.org/jdp/-3190862247790797608,jooble,2026-12-11,"Tech Lead de Soluciones Remoto - IA, Nube y Arquitectura",Software,Arquitecto de Software,no,225696.0,MXN,sí,"ia generativa, ia",remoto,mexico
+jooble48,https://mx.jooble.org/jdp/-7075867606955258249,jooble,2026-12-11,"Lead Software Engineer - Scalable Backend (Hybrid, Equity)",Software,Desarrollador Backend,no,225696.0,MXN,no,,presencial,mexico
+jooble49,https://mx.jooble.org/jdp/-8168400886375169989,jooble,2026-12-11,"Senior Java Tech Lead - Spring Boot, Microservices, Cloud",Software,Arquitecto de Software,no,225696.0,MXN,no,,presencial,mexico
+jooble50,https://mx.jooble.org/away/-3268745087858517980,jooble,2026-12-11,Desarrollador Java 3 años de experiencia,Software,Desarrollador Backend,no,348000.0,MXN,sí,ia,presencial,mexico
+jooble51,https://mx.jooble.org/jdp/-6278684085803032965,jooble,2026-12-11,Senior IT Engineer: Cloud & AI-Driven IT Ops (Remote),Nube,Arquitecto Cloud,no,225696.0,MXN,sí,ai,remoto,mexico
+jooble52,https://mx.jooble.org/jdp/9150324223610397348,jooble,2026-12-11,Desarrollador Java AWS - Temporal,Software,Desarrollador Backend,no,552000.0,MXN,no,,presencial,mexico
+jooble53,https://mx.jooble.org/jdp/-182279701490027876,jooble,2026-12-11,Senior DevOps Engineer: Azure CI/CD & Cloud IaC Expert,Nube,Ingeniero DevOps,no,225696.0,MXN,no,,presencial,mexico
+jooble54,https://mx.jooble.org/jdp/-9007969553104805036,jooble,2026-12-11,Desarrollador de PL/SQL,Software,Ingeniero de Software,no,225696.0,MXN,no,,presencial,mexico
+jooble55,https://mx.jooble.org/jdp/1746075944728748757,jooble,2026-12-11,"Senior Software Engineer LATAM - Go/React, AI-Driven",Software,Ingeniero de Software,no,225696.0,MXN,sí,ai,presencial,mexico
+jooble56,https://mx.jooble.org/jdp/3250190580238074188,jooble,2026-12-11,Senior Backend Engineer - Lead Architecture & Scale,Software,Desarrollador Backend,no,225696.0,MXN,sí,ai,presencial,mexico
+jooble57,https://mx.jooble.org/jdp/-2565672905095343,jooble,2026-12-11,Senior Cloud Systems Engineer - AWS & Automation,Nube,Administrador de Sistemas,no,225696.0,MXN,no,,presencial,mexico
+jooble58,https://mx.jooble.org/jdp/-490032126924433907,jooble,2026-12-11,DevSecOps Engineer | Secure CI/CD & AWS Automation,Nube,Ingeniero DevOps,no,225696.0,MXN,no,,presencial,mexico
+jooble59,https://mx.jooble.org/jdp/-679357867846720840,jooble,2026-12-11,Senior Software Engineer - AI-Driven Cloud Solutions,Software,Ingeniero de Software,no,225696.0,MXN,sí,ai,presencial,mexico
+jooble60,https://mx.jooble.org/jdp/-8559476225355076507,jooble,2026-12-11,Remote Data Engineer - Build Scalable Pipelines & Cloud,Datos,Ingeniero de Datos,no,225696.0,MXN,no,,remoto,mexico
+jooble61,https://mx.jooble.org/jdp/8232368932020991901,jooble,2026-12-11,Desarrollador Java Backend | Microservicios e IA,Software,Desarrollador Backend,no,225696.0,MXN,sí,ia,presencial,mexico
+jooble62,https://mx.jooble.org/jdp/2804581089305861830,jooble,2026-12-11,Desarrollador(a) Python (AWS + Azure),Software,Ingeniero de Software,no,360000.0,MXN,no,,presencial,mexico
+jooble63,https://mx.jooble.org/jdp/3179558966143721111,jooble,2026-12-11,"Senior Backend Engineer, AWS & Digital Experiences",Software,Desarrollador Backend,no,225696.0,MXN,no,,presencial,mexico
+jooble64,https://mx.jooble.org/jdp/-382292218341501853,jooble,2026-12-11,Cloud Data Engineer - AWS & Big Data Pipelines,Datos,Ingeniero de Datos,no,225696.0,MXN,no,,presencial,mexico
+jooble65,https://mx.jooble.org/jdp/-7324182395687455541,jooble,2026-12-11,Remote Senior Laravel & React Engineer | AWS Impact,Software,Desarrollador Full Stack,no,225696.0,MXN,no,,remoto,mexico
+jooble66,https://mx.jooble.org/jdp/-3473037342328087093,jooble,2026-12-11,Líder Estratégico de Infraestructura Cloud y Telecomunicaciones,Redes,Ingeniero de Redes,no,759200.0,MXN,no,,presencial,mexico
+jooble67,https://mx.jooble.org/jdp/8270075725630939851,jooble,2026-12-11,Full Stack Developer Python-AWS,Software,Desarrollador Backend,no,348000.0,MXN,no,,presencial,mexico
+jooble68,https://mx.jooble.org/jdp/4401895026188679427,jooble,2026-12-11,Ingeniero de Datos SAP | Integración y Migración,Datos,Ingeniero de Datos,no,225696.0,MXN,no,,presencial,mexico
+jooble69,https://mx.jooble.org/jdp/-3159076749275392681,jooble,2026-12-11,Vcf Lead Architect - Vmware Cloud Foundation Expert,Software,Arquitecto de Software,no,495040.0,MXN,no,,remoto,mexico
+jooble70,https://mx.jooble.org/jdp/6260089060402476439,jooble,2026-12-11,"AWS Data Engineer - Data Quality, AI & Observability",Datos,Ingeniero de Datos,no,225696.0,MXN,sí,"ia, ai",presencial,mexico
+jooble71,https://mx.jooble.org/jdp/4962295164685908344,jooble,2026-12-11,Remote Senior Laravel & React Full-Stack Engineer,Software,Desarrollador Frontend,no,225696.0,MXN,no,,remoto,mexico
+jooble72,https://mx.jooble.org/jdp/-3667173909820037341,jooble,2026-12-11,Remote Full-Stack Innovator: JS & Laravel,Software,Desarrollador Backend,no,225696.0,MXN,no,,remoto,mexico
+jooble73,https://mx.jooble.org/jdp/2820864848543972038,jooble,2026-12-11,Cloud Infrastructure Engineer - Trading Systems & Automation,Nube,Administrador de Sistemas,no,225696.0,MXN,no,,presencial,mexico
+jooble74,https://mx.jooble.org/jdp/-4935614556308129159,jooble,2026-12-11,Senior Solutions Architect | Oracle Analytics & FDI,Software,Arquitecto de Software,no,345720.0,MXN,sí,ai,presencial,mexico
+jooble75,https://mx.jooble.org/jdp/8769228072267497276,jooble,2026-12-11,Solution Architect,Software,Arquitecto de Software,no,366661.0,MXN,sí,ai,presencial,mexico
+jooble76,https://mx.jooble.org/jdp/-2172456388165115584,jooble,2026-12-11,Enterprise Cybersecurity Solutions Architect,Software,Arquitecto de Software,no,225696.0,MXN,no,,presencial,mexico
+jooble77,https://mx.jooble.org/jdp/-4837656145819124573,jooble,2026-12-11,Cloud Solution Architect,Software,Arquitecto de Software,no,608774.0,MXN,no,,presencial,mexico
+jooble78,https://mx.jooble.org/jdp/1599168631446953620,jooble,2026-12-11,Senior Solutions Architect,Software,Arquitecto de Software,no,207500.0,MXN,no,,presencial,mexico
+jooble79,https://mx.jooble.org/jdp/6745930811517057562,jooble,2026-12-11,Application Production Support Analyst,Nube,Administrador de Sistemas,no,800000.0,MXN,sí,ai,presencial,mexico
+jooble80,https://mx.jooble.org/away/-6636083667809090726,jooble,2026-12-11,Analista de Sistemas,Nube,Administrador de Sistemas,no,248400.0,MXN,no,,presencial,mexico
+jooble81,https://mx.jooble.org/jdp/-6755651562604648208,jooble,2026-12-11,Analista De Implementación De Sistemas,Nube,Administrador de Sistemas,no,240000.0,MXN,no,,presencial,mexico
+jooble82,https://mx.jooble.org/jdp/6204885312533323472,jooble,2026-12-11,Analista de sistemas - WMS ERP,Nube,Administrador de Sistemas,no,228000.0,MXN,no,,presencial,mexico
+jooble83,https://mx.jooble.org/jdp/351342943159609599,jooble,2026-12-11,Analista de soporte a aplicaciones bilingüe,Nube,Administrador de Sistemas,no,456000.0,MXN,no,,presencial,mexico
+jooble84,https://mx.jooble.org/away/2907616969329850498,jooble,2026-12-11,Analista programador Jr.,Software,Ingeniero de Software,no,216000.0,MXN,no,,presencial,mexico
+jooble85,https://mx.jooble.org/jdp/-3541024630891849201,jooble,2026-12-11,Analista programador,Software,Ingeniero de Software,no,300000.0,MXN,no,,presencial,mexico
+jooble86,https://mx.jooble.org/jdp/-2979030956559236050,jooble,2026-12-11,Analista de Sistemas,Nube,Administrador de Sistemas,no,169224.0,MXN,no,,presencial,mexico
+jooble87,https://mx.jooble.org/away/-5009018970229615444,jooble,2026-12-11,Analista de Integraciones de Sistemas,Nube,Administrador de Sistemas,no,180000.0,MXN,no,,presencial,mexico
+jooble88,https://mx.jooble.org/away/-1232791639956625396,jooble,2026-12-11,Analista en sistemas bilingue,Nube,Administrador de Sistemas,no,384000.0,MXN,no,,presencial,mexico
+jooble89,https://mx.jooble.org/away/4388413508976223482,jooble,2026-12-11,Analista TI sistemas,Nube,Administrador de Sistemas,no,168000.0,MXN,no,,presencial,mexico
+jooble90,https://mx.jooble.org/away/7754019240812317247,jooble,2026-12-11,Analista de sistemas Desarrollo Java,Nube,Administrador de Sistemas,no,270000.0,MXN,no,,presencial,mexico
+jooble91,https://mx.jooble.org/away/7697250851262275350,jooble,2026-12-11,Analista de Sistemas Senior,Nube,Administrador de Sistemas,no,240000.0,MXN,no,,presencial,mexico
+jooble92,https://mx.jooble.org/jdp/-2543831896755580738,jooble,2026-12-11,Arquitecto de Soluciones Tecnológicas en Toluca,Software,Arquitecto de Software,no,300000.0,MXN,no,,presencial,mexico
+jooble93,https://mx.jooble.org/jdp/-4353976912352387393,jooble,2026-12-11,Arquitecto de soluciones- Ciberseguridad,Software,Arquitecto de Software,no,336000.0,MXN,no,,presencial,mexico
+jooble94,https://mx.jooble.org/jdp/5009688334601542880,jooble,2026-12-11,Arquitecto de soluciones,Software,Arquitecto de Software,no,300000.0,MXN,no,,presencial,mexico
+jooble95,https://mx.jooble.org/jdp/-4471504479155863188,jooble,2026-12-11,Java Solution Architect - Insurance and BFSI,Software,Arquitecto de Software,no,125000.0,MXN,no,,presencial,mexico
+jooble96,https://mx.jooble.org/away/68836084580208155,jooble,2026-12-11,Analista de Soporte de Aplicaciones Inglés Avanzado C1,Nube,Administrador de Sistemas,no,420000.0,MXN,no,,remoto,mexico
+jooble97,https://mx.jooble.org/jdp/-3282623314113584309,jooble,2026-12-11,"Analista de Sistemas y Soporte: C++/MySQL, Presencial CDMX",Nube,Administrador de Sistemas,no,204000.0,MXN,no,,presencial,mexico
+jooble98,https://mx.jooble.org/jdp/7372534663287149080,jooble,2026-12-11,Analista de Sistemas y Soporte para Operaciones Logísticas,Nube,Administrador de Sistemas,no,169224.0,MXN,no,,presencial,mexico
+jooble99,https://mx.jooble.org/jdp/8936878657236731957,jooble,2026-12-11,Analista de Sistemas y Soporte con exp en C++ y MySQL,Nube,Administrador de Sistemas,no,204000.0,MXN,no,,presencial,mexico
+jooble100,https://mx.jooble.org/jdp/-6513719533140274486,jooble,2026-12-11,Arquitecto de Soluciones de Software | CDMX Presencial,Software,Arquitecto de Software,no,402000.0,MXN,sí,cv,presencial,mexico
+jooble101,https://mx.jooble.org/jdp/-9192646345826524145,jooble,2026-12-11,"Senior Java Backend Engineer | Hybrid, GCP & Microservices",Datos,Administrador de Bases de Datos,no,655500.0,MXN,no,,presencial,mexico
+jooble102,https://mx.jooble.org/jdp/-5483341818650717044,jooble,2026-12-11,Administrador de bases de datos (DBA) senior,Datos,Administrador de Bases de Datos,no,600000.0,MXN,no,,presencial,mexico
+jooble103,https://mx.jooble.org/jdp/3613807645674160286,jooble,2026-12-11,DBA Cloud,Datos,Administrador de Bases de Datos,no,492000.0,MXN,no,,presencial,mexico
+jooble104,https://mx.jooble.org/jdp/8430001931981140887,jooble,2026-12-11,Administrador de Bases de Datos Cloud,Datos,Administrador de Bases de Datos,no,492000.0,MXN,no,,presencial,mexico
+jooble105,https://mx.jooble.org/jdp/-2644071239840781604,jooble,2026-12-11,Backend Software Engineer - Python/Postgres,Software,Desarrollador Backend,no,145000.0,MXN,no,,remoto,mexico
+jooble106,https://mx.jooble.org/jdp/8387088703821056804,jooble,2026-12-11,Administrador de Bases de Datos SQL Server,Datos,Administrador de Bases de Datos,no,372000.0,MXN,no,,presencial,mexico
+jooble107,https://mx.jooble.org/jdp/3961440835714050741,jooble,2026-12-11,Consultor Java & Oracle: Implementa Soluciones Empresariales,Software,Desarrollador Backend,no,378000.0,MXN,no,,presencial,mexico
+jooble108,https://mx.jooble.org/jdp/-2133114981321666459,jooble,2026-12-11,Consultor de Implementación Java - Oracle,Software,Desarrollador Backend,no,378000.0,MXN,no,,presencial,mexico
+jooble109,https://mx.jooble.org/jdp/-3620906321715958299,jooble,2026-12-11,Administrador(a) de Bases de Datos Junior,Datos,Administrador de Bases de Datos,no,456000.0,MXN,no,,presencial,mexico
+jooble110,https://mx.jooble.org/away/-4582236802209109334,jooble,2026-12-11,Administrador de bases de datos DBA senior,Datos,Administrador de Bases de Datos,no,599988.0,MXN,no,,presencial,mexico
+jooble111,https://mx.jooble.org/jdp/1006897153109561128,jooble,2026-12-11,Desarrollador APX Backend Semi Senior,Software,Desarrollador Backend,no,1295592.0,MXN,no,,presencial,mexico
+jooble112,https://mx.jooble.org/jdp/-7340084606187309836,jooble,2026-12-11,Desarrollador Backend Senior,Software,Desarrollador Backend,no,1312956.0,MXN,no,,presencial,mexico
+jooble113,https://mx.jooble.org/jdp/-9016775091423328865,jooble,2026-12-11,Desarrollador Backend,Software,Desarrollador Backend,no,336000.0,MXN,no,,presencial,mexico
+jooble114,https://mx.jooble.org/jdp/1952121243874128638,jooble,2026-12-11,Administrador de Bases de Datos DBA Oracle / SQL Server / DB2,Datos,Administrador de Bases de Datos,no,480000.0,MXN,no,,presencial,mexico
+jooble115,https://mx.jooble.org/jdp/3133515534687584166,jooble,2026-12-11,Desarrollador Backend .NET Senior | Carrera y Crecimiento,Software,Desarrollador Backend,no,372000.0,MXN,sí,cv,presencial,mexico
+jooble116,https://mx.jooble.org/jdp/5702059037593130869,jooble,2026-12-11,Desarrollador Backend - Cloud SR,Software,Desarrollador Backend,no,450000.0,MXN,no,,presencial,mexico
+jooble117,https://mx.jooble.org/jdp/1050338961066282261,jooble,2026-12-11,Arquitecto de Base de Datos (DBA),Datos,Administrador de Bases de Datos,no,510000.0,MXN,no,,presencial,mexico
+jooble118,https://mx.jooble.org/jdp/7041547211668539668,jooble,2026-12-11,Desarrollador Backend NET Senior,Software,Desarrollador Backend,no,372000.0,MXN,sí,cv,presencial,mexico
+jooble119,https://mx.jooble.org/away/1268909810042458230,jooble,2026-12-11,Desarrollador Web Backend Full Stack PHP IA Desarrollador Web Backend Full Stack PHP IA,Software,Desarrollador Backend,no,240000.0,MXN,sí,"prompt engineering, ia, chatgpt, claude",presencial,mexico
+jooble120,https://mx.jooble.org/jdp/-2117414480069750285,jooble,2026-12-11,Desarrollador Java Backend | Servicios y Soluciones,Software,Desarrollador Backend,no,480000.0,MXN,no,,presencial,mexico
+jooble121,https://mx.jooble.org/jdp/-9115538562055273483,jooble,2026-12-11,Backend developer Java,Software,Desarrollador Backend,no,360000.0,MXN,no,,presencial,mexico
+jooble122,https://mx.jooble.org/jdp/-669781474484846378,jooble,2026-12-11,Desarrollador Backend Java | Construye Servicios Clave,Software,Desarrollador Backend,no,360000.0,MXN,no,,presencial,mexico
+jooble123,https://mx.jooble.org/away/5024982850837912058,jooble,2026-12-11,DBA Oracle SQL,Datos,Administrador de Bases de Datos,no,480000.0,MXN,no,,presencial,mexico
+jooble124,https://mx.jooble.org/away/5565415504922086416,jooble,2026-12-11,Desarrollador Backend Senior,Datos,Administrador de Bases de Datos,no,420000.0,MXN,no,,presencial,mexico
+jooble125,https://mx.jooble.org/away/-1987047715778143533,jooble,2026-12-11,Desarrollador Backend Senior,Datos,Administrador de Bases de Datos,no,420000.0,MXN,no,,presencial,mexico
+jooble126,https://mx.jooble.org/away/-7392525298110661249,jooble,2026-12-11,Desarrollador Backend,Software,Desarrollador Backend,no,336000.0,MXN,no,,presencial,mexico
+jooble127,https://mx.jooble.org/away/6898023472342818907,jooble,2026-12-11,Programador Backend,Software,Desarrollador Backend,no,216000.0,MXN,sí,ia,presencial,mexico
+jooble128,https://mx.jooble.org/jdp/1264963154515005244,jooble,2026-12-11,"Desarrollador Fullstack Presencial | $30,000 Mensuales",Software,Desarrollador Backend,no,360000.0,MXN,no,,presencial,mexico
+jooble129,https://mx.jooble.org/jdp/-9201991061166583072,jooble,2026-12-11,Desarrollador(a) de software full stack,Software,Desarrollador Backend,no,420000.0,MXN,no,,presencial,mexico
+jooble130,https://mx.jooble.org/jdp/5664881353049829972,jooble,2026-12-11,FullStack Developer & AI Engineer,Software,Desarrollador Backend,no,225696.0,MXN,sí,ai,presencial,mexico
+jooble131,https://mx.jooble.org/jdp/293494956420780962,jooble,2026-12-11,"Especialista DBA Multiplataforma: Oracle, SQL Server y DB2",Datos,Administrador de Bases de Datos,no,480000.0,MXN,no,,presencial,mexico
+jooble132,https://mx.jooble.org/jdp/-6705589368256945025,jooble,2026-12-11,Desarrollador Full Stack Mid-Senior | CDMX,Software,Desarrollador Backend,no,234000.0,MXN,no,,presencial,mexico
+jooble133,https://mx.jooble.org/jdp/4324659206667097920,jooble,2026-12-11,Desarrollador FullStack Senior,Software,Desarrollador Full Stack,no,528000.0,MXN,no,,presencial,mexico
+jooble134,https://mx.jooble.org/jdp/1505459351953781069,jooble,2026-12-11,Senior Full-Stack Engineer - AI-Driven Health Platform,Software,Desarrollador Full Stack,no,225696.0,MXN,sí,"ai, claude",presencial,mexico
+jooble135,https://mx.jooble.org/jdp/-4592403265110549452,jooble,2026-12-11,Fullstack Developer,Software,Desarrollador Full Stack,no,942648.0,MXN,no,,presencial,mexico
+jooble136,https://mx.jooble.org/jdp/-5754154787028476918,jooble,2026-12-11,Desarrollador/a Full Stack,Software,Desarrollador Backend,no,348000.0,MXN,no,,presencial,mexico
+jooble137,https://mx.jooble.org/jdp/5841570340970904071,jooble,2026-12-11,ABL- Full Stack Developer,Software,Desarrollador Backend,no,596018.0,MXN,no,,presencial,mexico
+jooble138,https://mx.jooble.org/jdp/-2413961689131562284,jooble,2026-12-11,Jr Full Stack Developer (Exp. En Integraciones Api & Ia),Software,Desarrollador Backend,no,300000.0,MXN,sí,"ia, llms",presencial,mexico
+jooble139,https://mx.jooble.org/jdp/249138901917895222,jooble,2026-12-11,Senior Full-Stack Engineer - Spring/Angular,Software,Desarrollador Backend,no,225696.0,MXN,no,,presencial,mexico
+jooble140,https://mx.jooble.org/away/5613915813880559440,jooble,2026-12-11,Desarrollador Java Backend,Software,Desarrollador Backend,no,300000.0,MXN,no,,presencial,mexico
+jooble141,https://mx.jooble.org/away/6324347031151467190,jooble,2026-12-11,Desarrollador Java Backend APIs y Microservicios Backend Developer Java,Software,Desarrollador Backend,no,360000.0,MXN,no,,presencial,mexico
+jooble142,https://mx.jooble.org/away/7854643916466944785,jooble,2026-12-11,Desarrollador Java Backend APX Senior,Software,Desarrollador Backend,no,1872000.0,MXN,no,,presencial,mexico
+jooble143,https://mx.jooble.org/away/1771357315553399964,jooble,2026-12-11,Desarrollador API Desarrollador de APIS Java Backend,Software,Desarrollador Backend,no,480000.0,MXN,no,,remoto,mexico
+jooble144,https://mx.jooble.org/away/-5763754017153557927,jooble,2026-12-11,Desarrollador Java Backend Spring Framework Back end Developer Java,Software,Desarrollador Backend,no,360000.0,MXN,no,,presencial,mexico
+jooble145,https://mx.jooble.org/away/4498362703754804274,jooble,2026-12-11,Desarrollador Java Backend Java Back end,Software,Desarrollador Backend,no,360000.0,MXN,no,,presencial,mexico
+jooble146,https://mx.jooble.org/away/5292697457204200121,jooble,2026-12-11,Desarrollador Java Backend Microservicios Dominio Apache Kafka,Software,Desarrollador Backend,no,1872000.0,MXN,no,,presencial,mexico
+jooble147,https://mx.jooble.org/jdp/408347758286058907,jooble,2026-12-11,Full Stack Developer (.Net & Angular) - Remote,Software,Desarrollador Full Stack,no,570786.0,MXN,no,,remoto,mexico
+jooble148,https://mx.jooble.org/jdp/7787833861524045017,jooble,2026-12-11,Desarrollador Fullstack Java SENIOR - Presencial,Software,Desarrollador Backend,no,480000.0,MXN,no,,presencial,mexico
+jooble149,https://mx.jooble.org/jdp/-2202810620827684680,jooble,2026-12-11,Desarrollador Full Stack Senior de Aplicaciones Web,Software,Desarrollador Full Stack,no,528000.0,MXN,sí,cv,presencial,mexico
+jooble150,https://mx.jooble.org/jdp/4737377880068506923,jooble,2026-12-11,Desarrollador Frontend React | Crea Experiencias Web,Software,Desarrollador Frontend,no,312000.0,MXN,no,,presencial,mexico
+jooble151,https://mx.jooble.org/away/-4773276244763558927,jooble,2026-12-11,Desarrollador Frontend,Software,Desarrollador Frontend,no,360000.0,MXN,no,,presencial,mexico
+jooble152,https://mx.jooble.org/jdp/-4331483895297309270,jooble,2026-12-11,Senior Frontend Developer - Crafting Pixel-Perfect Experiences! | Mexico,Software,Desarrollador Frontend,no,1678560.0,MXN,no,,remoto,mexico
+jooble153,https://mx.jooble.org/jdp/-5160123769388794390,jooble,2026-12-11,"VLSI Frontend CAD Applications Engineer Tijuana, Baja California, Mexico ASICS Engineering",Software,Desarrollador Frontend,no,3091209.0,MXN,no,,presencial,mexico
+jooble154,https://mx.jooble.org/away/-8830017637135799000,jooble,2026-12-11,Desarrollador Frontend,Software,Desarrollador Frontend,no,336000.0,MXN,no,,presencial,mexico
+jooble155,https://mx.jooble.org/jdp/-1232501994377543923,jooble,2026-12-11,"Founding Engineer, AI Retrieval & Escalation",Software,Desarrollador Frontend,no,225696.0,MXN,sí,ai,remoto,mexico
+jooble156,https://mx.jooble.org/jdp/-8731491411174901065,jooble,2026-12-11,Desarrollador React,Software,Desarrollador Frontend,no,312000.0,MXN,no,,presencial,mexico
+jooble157,https://mx.jooble.org/jdp/-4692995707318658126,jooble,2026-12-11,Desarrollador Fullstack Java + React | CDMX,Software,Desarrollador Backend,no,522000.0,MXN,no,,presencial,mexico
+jooble158,https://mx.jooble.org/jdp/6371328416193188670,jooble,2026-12-11,Fullstack Now Presencial,Software,Desarrollador Backend,no,360000.0,MXN,no,,presencial,mexico
+jooble159,https://mx.jooble.org/jdp/-2394080800354477062,jooble,2026-12-11,Fullstack developer JAVA + REACT,Software,Desarrollador Backend,no,522000.0,MXN,no,,presencial,mexico
+jooble160,https://mx.jooble.org/jdp/-3780045243234799568,jooble,2026-12-11,Senior Python/React Engineer (Remote) - Finance Analytics,Software,Desarrollador Backend,no,225696.0,MXN,no,,remoto,mexico
+jooble161,https://mx.jooble.org/jdp/-7656612045540885630,jooble,2026-12-11,Remote Full-Stack Python/React Engineer: Finance & Data Viz,Software,Desarrollador Backend,no,225696.0,MXN,no,,remoto,mexico
+jooble162,https://mx.jooble.org/jdp/491268843532592368,jooble,2026-12-11,Senior Digital Platforms Integration Engineer,Software,Desarrollador Backend,no,225696.0,MXN,no,,presencial,mexico
+jooble163,https://mx.jooble.org/jdp/-4920028176685872512,jooble,2026-12-11,Remote Senior Python/React Engineer - Full-Stack,Software,Desarrollador Full Stack,no,225696.0,MXN,no,,remoto,mexico
+jooble164,https://mx.jooble.org/jdp/-7369942529906791426,jooble,2026-12-11,Senior Java Cloud Architect | Remote Azure Project,Software,Desarrollador Backend,no,225696.0,MXN,no,,remoto,mexico
+jooble165,https://mx.jooble.org/jdp/2340265371248737188,jooble,2026-12-11,"TypeScript Engineer, JS Agent",Software,Desarrollador Frontend,no,155000.0,MXN,no,,presencial,mexico
+jooble166,https://mx.jooble.org/away/2778626693147384458,jooble,2026-12-11,Full Stack developer,Software,Desarrollador Backend,no,240000.0,MXN,no,,presencial,mexico
+jooble167,https://mx.jooble.org/jdp/2246536437504228177,jooble,2026-12-11,"Senior Security Engineer, Network & Zero Trust",Software,Desarrollador Frontend,no,87000.0,MXN,sí,ai,presencial,mexico
+jooble168,https://mx.jooble.org/jdp/7512585461685922364,jooble,2026-12-11,Desarrollador(A) Junior - Vibecoding + Diseño,Software,Desarrollador Backend,no,229979.28,MXN,sí,claude,presencial,mexico
+jooble169,https://mx.jooble.org/away/-6731447379933913188,jooble,2026-12-11,Desarrollador Next JS y Drupal,Software,Desarrollador Frontend,no,599976.0,MXN,no,,presencial,mexico
+jooble170,https://mx.jooble.org/jdp/-6520161231750144385,jooble,2026-12-11,Senior Software Engineer (LATAM),Software,Desarrollador Frontend,no,87000.0,MXN,no,,presencial,mexico
+jooble171,https://mx.jooble.org/jdp/-3279267855002676893,jooble,2026-12-11,Ingeniero Full-Stack Laravel/Vue,Software,Desarrollador Backend,no,72500.0,MXN,no,,presencial,mexico
+jooble172,https://mx.jooble.org/away/-3759563848621666930,jooble,2026-12-11,Programador de soluciones IA,Software,Desarrollador Backend,no,276000.0,MXN,sí,ia,presencial,mexico
+jooble173,https://mx.jooble.org/jdp/-7756642655616086982,jooble,2026-12-11,Fullstack Developer (SaaS Fintech),Software,Desarrollador Backend,no,60000.0,MXN,no,,presencial,mexico
+jooble174,https://mx.jooble.org/jdp/-8820222664512666227,jooble,2026-12-11,Fullstack Developer Jr. (AI/ML Team),Software,Desarrollador Backend,no,360000.0,MXN,sí,ai,presencial,mexico
+jooble175,https://mx.jooble.org/jdp/-6721309308242645352,jooble,2026-12-11,2033 Software Quality & Issue Convergence,Software,Ingeniero de Pruebas y QA,no,989000.0,MXN,no,,presencial,mexico
+jooble176,https://mx.jooble.org/away/5308959009471689259,jooble,2026-12-11,Desarrollador Fullstack,Software,Desarrollador Backend,no,540000.0,MXN,no,,presencial,mexico
+jooble177,https://mx.jooble.org/away/5212193230106432814,jooble,2026-12-11,desarrollador pl sql oracle,Datos,Administrador de Bases de Datos,no,456000.0,MXN,no,,presencial,mexico
+jooble178,https://mx.jooble.org/away/-2102756419154709445,jooble,2026-12-11,Desarrollador PL SQL de Oracle Sr,Datos,Administrador de Bases de Datos,no,540000.0,MXN,no,,presencial,mexico
+jooble179,https://mx.jooble.org/away/-1828040119926361321,jooble,2026-12-11,Desarrollador PL SQL,Datos,Administrador de Bases de Datos,no,492000.0,MXN,no,,presencial,mexico
+jooble180,https://mx.jooble.org/away/-3542652850014721934,jooble,2026-12-11,Desarrollador PL SQL Presencial CDMX,Datos,Administrador de Bases de Datos,no,540000.0,MXN,no,,presencial,mexico
+jooble181,https://mx.jooble.org/away/-5876916011309123099,jooble,2026-12-11,Desarrollador .NET y SQL Server,Software,Desarrollador Backend,no,192000.0,MXN,no,,presencial,mexico
+jooble182,https://mx.jooble.org/jdp/-8568372935859795417,jooble,2026-12-11,SQL Developer,Datos,Ingeniero de Datos,no,1646220.0,MXN,no,,presencial,mexico
+jooble183,https://mx.jooble.org/jdp/-4002914944779805339,jooble,2026-12-11,Desarrollador .NET / C# + SQL Server - Solo CDMX,Software,Desarrollador Backend,no,330000.0,MXN,no,,presencial,mexico
+jooble184,https://mx.jooble.org/jdp/-2485625471795835691,jooble,2026-12-11,Desarrollador Oracle PL/SQL | Toluca,Datos,Administrador de Bases de Datos,no,324000.0,MXN,sí,cv,presencial,mexico
+jooble185,https://mx.jooble.org/jdp/-7919246186502026301,jooble,2026-12-11,Desarrollador Sr. PL/SQL de Oracle,Datos,Administrador de Bases de Datos,no,558000.0,MXN,no,,presencial,mexico
+jooble186,https://mx.jooble.org/jdp/5084531921560363494,jooble,2026-12-11,"Oracle OIC Developer Ralliant Remote, Mexico Posted 6 hours ago",Software,Ingeniero de Software,no,124032.0,MXN,sí,ai,remoto,mexico
+jooble187,https://mx.jooble.org/jdp/-8096346465873245590,jooble,2026-12-11,Desarrollador .NET / C# + SQL Server - Solo CDMX,Software,Desarrollador Backend,no,330000.0,MXN,no,,presencial,mexico
+jooble188,https://mx.jooble.org/jdp/-8869608597359470592,jooble,2026-12-11,desarrollador pl/sql oracle,Datos,Administrador de Bases de Datos,no,480000.0,MXN,no,,presencial,mexico
+jooble189,https://mx.jooble.org/jdp/5665831044504911401,jooble,2026-12-11,Software Engineer - Full Stack,Software,Desarrollador Full Stack,no,1164012.0,MXN,no,,presencial,mexico
+jooble190,https://mx.jooble.org/jdp/-4334386949696154929,jooble,2026-12-11,Jr Embedded Engineer (AUTOSAR) - Remote,Software,Desarrollador de Sistemas Embebidos,no,580066.0,MXN,no,,remoto,mexico
+jooble191,https://mx.jooble.org/jdp/-6551608830105801942,jooble,2026-12-11,"Senior Computer Engineer, Layout Tlaquepaque, Jalisco, Mexico",Software,Ingeniero de Software,no,1370556.0,MXN,no,,presencial,mexico
+jooble192,https://mx.jooble.org/jdp/-415840268298940993,jooble,2026-12-11,"Silicon Test Engineer (Digital) Tijuana, Baja California, Mexico Hardware Engineering",Software,Ingeniero de Pruebas y QA,no,3087494.0,MXN,no,,presencial,mexico
+jooble193,https://mx.jooble.org/jdp/8849747279405578367,jooble,2026-12-11,"Desarrollador de Software | $20,000-$25,000 MXN",Software,Ingeniero de Software,no,270000.0,MXN,no,,presencial,mexico
+jooble194,https://mx.jooble.org/jdp/1155038768406997393,jooble,2026-12-11,Software Engineer,Software,Desarrollador Backend,no,243000.0,MXN,no,,presencial,mexico
+jooble195,https://mx.jooble.org/jdp/-6796018700114301471,jooble,2026-12-11,Desarrollador Senior .NET | Crea Software de Alto Impacto,Software,Desarrollador Backend,no,390000.0,MXN,no,,presencial,mexico
+jooble196,https://mx.jooble.org/jdp/-6057132244034177695,jooble,2026-12-11,Contact Center Senior Software Engineer,Software,Ingeniero de Software,no,48000.0,MXN,sí,ia,presencial,mexico
+jooble197,https://mx.jooble.org/jdp/-8217501873863137427,jooble,2026-12-11,Senior Software Engineer (Mexico),Software,Ingeniero de Software,no,87000.0,MXN,no,,presencial,mexico
+jooble198,https://mx.jooble.org/jdp/-8075230708195863488,jooble,2026-12-11,Desarrollador de Software | CDMX Presencial,Software,Ingeniero de Software,no,282000.0,MXN,sí,cv,presencial,mexico
+jooble199,https://mx.jooble.org/jdp/1843512675808391851,jooble,2026-12-11,Senior Software Engineer,Software,Ingeniero de Software,no,30000.0,MXN,no,,presencial,mexico
+jooble200,https://mx.jooble.org/jdp/-7689208586923493828,jooble,2026-12-11,Desarrollador Senior de Software | Prestaciones Superiores,Software,Ingeniero de Software,no,450000.0,MXN,no,,presencial,mexico
+jooble201,https://mx.jooble.org/jdp/-8135857463440217416,jooble,2026-12-11,Remote AI Software Engineer | Flexible Python Projects,Software,Ingeniero de Software,no,225696.0,MXN,sí,ai,remoto,mexico
+jooble202,https://mx.jooble.org/jdp/-3754876383295554267,jooble,2026-12-11,Tech Lead Sr,Software,Arquitecto de Software,no,418080.0,MXN,no,,presencial,mexico
+jooble203,https://mx.jooble.org/jdp/-6975937244513709198,jooble,2026-12-11,Desarrollador Java | Plan de Carrera y Crecimiento,Software,Desarrollador Backend,no,300000.0,MXN,no,,presencial,mexico
+jooble204,https://mx.jooble.org/jdp/-6156309166287203168,jooble,2026-12-11,Android Automotive Developer,Software,Ingeniero de Software,no,225696.0,MXN,no,,presencial,mexico
+jooble205,https://mx.jooble.org/jdp/-4625410656773349153,jooble,2026-12-11,Staff Software Engineer AI,Software,Ingeniero de Software,no,1584000.0,MXN,sí,ai,remoto,mexico
+jooble206,https://mx.jooble.org/jdp/1249446598653660744,jooble,2026-12-11,Desarrollador Java de Microservicios | Crece en tu Carrera,Software,Desarrollador Backend,no,342000.0,MXN,no,,presencial,mexico
+jooble207,https://mx.jooble.org/jdp/-692249597658596494,jooble,2026-12-11,Programador AS400 Cobol,Software,Ingeniero de Software,no,414000.0,MXN,no,,presencial,mexico
+jooble208,https://mx.jooble.org/jdp/2059716571092076982,jooble,2026-12-11,Programador Java (ALVARO OBREGON),Software,Ingeniero de Software,no,300000.0,MXN,no,,presencial,mexico
+jooble209,https://mx.jooble.org/jdp/2968784544872808434,jooble,2026-12-11,Desarrollador Java Spring | Crea Soluciones en CDMX,Software,Desarrollador Backend,no,342000.0,MXN,no,,presencial,mexico
+jooble210,https://mx.jooble.org/jdp/5930132240475230127,jooble,2026-12-11,Golang Developer,Software,Desarrollador Backend,no,156675.0,MXN,no,,presencial,mexico
+jooble211,https://mx.jooble.org/jdp/4905997374703227778,jooble,2026-12-11,Desarrollador Java Microservicios,Software,Desarrollador Backend,no,342000.0,MXN,no,,presencial,mexico
+jooble212,https://mx.jooble.org/jdp/1208875601544803715,jooble,2026-12-11,Fullstack Engineer Sr,Software,Desarrollador Full Stack,no,840000.0,MXN,no,,presencial,mexico
+jooble213,https://mx.jooble.org/jdp/-2458604565755652490,jooble,2026-12-11,Desarrollador Java Senior | Crea Software de Alto Impacto,Software,Desarrollador Backend,no,540000.0,MXN,no,,presencial,mexico
+jooble214,https://mx.jooble.org/jdp/-3910069032058768660,jooble,2026-12-11,Ios developer Hibrida,Software,Desarrollador Móvil,no,390000.0,MXN,no,,presencial,mexico
+jooble215,https://mx.jooble.org/jdp/1559930063951785764,jooble,2026-12-11,Python Developer,Software,Desarrollador Backend,no,517548.0,MXN,no,,presencial,mexico
+jooble216,https://mx.jooble.org/jdp/6537205604484767787,jooble,2026-12-11,Desarrollador Java Sr,Software,Desarrollador Backend,no,540000.0,MXN,no,,presencial,mexico
+jooble217,https://mx.jooble.org/jdp/6200701212052572479,jooble,2026-12-11,Android developer Híbrida,Software,Desarrollador Móvil,no,390000.0,MXN,no,,presencial,mexico
+jooble218,https://mx.jooble.org/jdp/9217523412395510301,jooble,2026-12-11,Desarrollador Java Spring,Software,Desarrollador Backend,no,342000.0,MXN,no,,presencial,mexico
+jooble219,https://mx.jooble.org/jdp/8096281401483680674,jooble,2026-12-11,Quant Developer | Python & Quantitative Finance,Software,Ingeniero de Software,no,190000.0,MXN,no,,presencial,mexico
+jooble220,https://mx.jooble.org/jdp/-638826975733393852,jooble,2026-12-11,Técnica / Técnico de Redes,Redes,Ingeniero de Redes,no,216000.0,MXN,no,,presencial,mexico
+jooble221,https://mx.jooble.org/away/-6126146245522564964,jooble,2026-12-11,Tecnico de Sistemas Criticos,Nube,Administrador de Sistemas,no,180000.0,MXN,no,,presencial,mexico
+jooble222,https://mx.jooble.org/jdp/4214484281706819959,jooble,2026-12-11,Analista de Operaciones de TI (Network Operations Analyst I),Redes,Ingeniero de Redes,no,408000.0,MXN,no,,presencial,mexico
+jooble223,https://mx.jooble.org/jdp/7636635114407108348,jooble,2026-12-11,Tecnico de Redes,Redes,Ingeniero de Redes,no,216000.0,MXN,no,,presencial,mexico
+jooble224,https://mx.jooble.org/away/-6874864724414770677,jooble,2026-12-11,Ingeniero en Sistemas Satelital,Nube,Administrador de Sistemas,no,167040.0,MXN,no,,presencial,mexico
+jooble225,https://mx.jooble.org/away/1591716628606240686,jooble,2026-12-11,Ingeniero en Sistemas,Nube,Administrador de Sistemas,no,240000.0,MXN,no,,presencial,mexico
+jooble226,https://mx.jooble.org/jdp/-5677496275255144612,jooble,2026-12-11,Gerente de Ciberseguridad,Seguridad,Analista de Ciberseguridad,no,450000.0,MXN,no,,presencial,mexico
+jooble227,https://mx.jooble.org/jdp/668636269940093210,jooble,2026-12-11,Especialista en Sistemas y Operaciones de Datos (DataOps),Datos,Ingeniero de Datos,no,420000.0,MXN,no,,presencial,mexico
+jooble228,https://mx.jooble.org/away/352585906922277667,jooble,2026-12-11,"Auxiliar Tecnico en Sistema Computacionales, Cdmx",Nube,Administrador de Sistemas,no,132000.0,MXN,no,,presencial,mexico
+jooble229,https://mx.jooble.org/jdp/839828492268099708,jooble,2026-12-11,Ingeniero en Sistemas,Nube,Administrador de Sistemas,no,114989.64,MXN,no,,presencial,mexico
+jooble230,https://mx.jooble.org/away/-5425197094121737559,jooble,2026-12-11,Ingeniero en sistemas o informática Que sepa conducir,Nube,Administrador de Sistemas,no,144000.0,MXN,no,,presencial,mexico
+jooble231,https://mx.jooble.org/away/850897165875574452,jooble,2026-12-11,Técnico de Redes y Telecomunicaciones,Redes,Ingeniero de Redes,no,180000.0,MXN,no,,presencial,mexico
+jooble232,https://mx.jooble.org/jdp/7678883392588300485,jooble,2026-12-11,Técnico de Redes y Telecomunicaciones,Redes,Ingeniero de Redes,no,240000.0,MXN,no,,presencial,mexico
+jooble233,https://mx.jooble.org/away/-3319077439632133131,jooble,2026-12-11,Analista Sistemas Base de Datos,Datos,Administrador de Bases de Datos,no,240000.0,MXN,no,,presencial,mexico
+jooble234,https://mx.jooble.org/jdp/4864780679818977466,jooble,2026-12-11,Oficial de ciberseguridad,Seguridad,Analista de Ciberseguridad,no,324012.0,MXN,no,,presencial,mexico
+jooble235,https://mx.jooble.org/jdp/-3884966871877838283,jooble,2026-12-11,Enterprise Generative AI Architect (LLM/RAG),Nube,Arquitecto de IA,si,225696.0,MXN,sí,"generative ai, rag, ai, llm",presencial,mexico
+jooble236,https://mx.jooble.org/jdp/-2940549289946447531,jooble,2026-12-11,Remote SOC Analyst Consultant (MDR/Threat Hunting),Seguridad,Analista de Ciberseguridad,no,225696.0,MXN,no,,remoto,mexico
+jooble237,https://mx.jooble.org/jdp/3365100215226435633,jooble,2026-12-11,Cloud Engineer,Nube,Ingeniero Cloud,no,510000.0,MXN,no,,presencial,mexico
+jooble238,https://mx.jooble.org/jdp/5748990642939030302,jooble,2026-12-11,Senior Tier 3 AI Support Engineer - Graph Platform,Software,Ingeniero NLP y LLM,si,225696.0,MXN,sí,ai,presencial,mexico
+jooble239,https://mx.jooble.org/jdp/5606484266873718080,jooble,2026-12-11,Arquitecto Cloud Jr.,Nube,Arquitecto Cloud,no,360000.0,MXN,no,,presencial,mexico
+jooble240,https://mx.jooble.org/jdp/2624665958192350318,jooble,2026-12-11,Administrador de Nube Jr,Nube,Administrador de Sistemas,no,330000.0,MXN,no,,presencial,mexico
+jooble241,https://mx.jooble.org/jdp/-8292811925698885362,jooble,2026-12-11,AI Data Engineer: Modern Pipelines & AI Platforms,Datos,Ingeniero de Datos,no,225696.0,MXN,sí,ai,presencial,mexico
+jooble242,https://mx.jooble.org/jdp/-5380475375357299028,jooble,2026-12-11,Hybrid Technical PM for Security Assurance & GRC,Seguridad,Analista de Ciberseguridad,no,324012.0,MXN,no,,presencial,mexico
+jooble243,https://mx.jooble.org/jdp/-7703141186304768298,jooble,2026-12-11,"Head of SRE & Incident Management, Data & AI Platform",Nube,Ingeniero de Confiabilidad (SRE),no,225696.0,MXN,sí,ai,presencial,mexico
+jooble244,https://mx.jooble.org/jdp/-9155283855891691078,jooble,2026-12-11,Arquitecto Cloud Jr. | Diseña Soluciones en la Nube,Nube,Arquitecto Cloud,no,360000.0,MXN,no,,presencial,mexico
+jooble245,https://mx.jooble.org/jdp/-2778919950073566332,jooble,2026-12-11,Arquitecto de Datos Senior | GCP,Datos,Arquitecto de Datos,no,225696.0,MXN,no,,presencial,mexico
+jooble246,https://mx.jooble.org/jdp/3659993851957635263,jooble,2026-12-11,Cloud Infrastructure Engineer | Presencial en CDMX,Nube,Ingeniero Cloud,no,510000.0,MXN,no,,presencial,mexico
+jooble247,https://mx.jooble.org/jdp/-3075568804814684175,jooble,2026-12-11,Supervisor SysOps Cloud (Presencial),Nube,Arquitecto Cloud,no,498000.0,MXN,no,,presencial,mexico
+jooble248,https://mx.jooble.org/jdp/3081040518873708182,jooble,2026-12-11,Senior Data Scientist: End-to-End AI & Deployment,Datos,Científico de Datos,no,225696.0,MXN,sí,ai,presencial,mexico
+jooble249,https://mx.jooble.org/jdp/1988538588115518084,jooble,2026-12-11,Infrastructure & Security Lead - Cloud Migrations,Nube,Arquitecto Cloud,no,225696.0,MXN,no,,presencial,mexico
+jooble250,https://mx.jooble.org/away/-8757817092470143581,jooble,2026-12-11,Arquitecto de soluciones Ciberseguridad,Software,Arquitecto de Software,no,336000.0,MXN,no,,presencial,mexico
+jooble251,https://mx.jooble.org/jdp/-1521145183179241505,jooble,2026-12-11,SAP Datasphere Analytics Engineer,Datos,Ingeniero de Datos,no,225696.0,MXN,no,,presencial,mexico
+jooble252,https://mx.jooble.org/jdp/-85402212389064212,jooble,2026-12-11,Senior AI Security Agent Engineer | Work From Anywhere,Seguridad,Analista de Ciberseguridad,no,225696.0,MXN,sí,"ia, ai",presencial,mexico
+jooble253,https://mx.jooble.org/jdp/-5622423551486168620,jooble,2026-12-11,Especialista en Seguridad TI y Gestión de Parches | Esquema Flexible,Seguridad,Analista de Ciberseguridad,no,225696.0,MXN,no,,presencial,mexico
+jooble254,https://mx.jooble.org/jdp/-2498930506059453248,jooble,2026-12-11,Senior Informatica CAI Developer (IDMC) - Remote,Software,Ingeniero de Software,no,759200.0,MXN,no,,remoto,mexico
+jooble255,https://mx.jooble.org/jdp/2831232597865962302,jooble,2026-12-11,Senior Informatica CDI Developer - IDMC (Remote),Software,Ingeniero de Software,no,225696.0,MXN,no,,remoto,mexico
+jooble256,https://mx.jooble.org/jdp/-7716247221898003756,jooble,2026-12-11,DevSecOps Engineer - AI‐Driven Security & CI/CD,Nube,Ingeniero DevOps,no,225696.0,MXN,sí,"genai, ai",presencial,mexico
+jooble257,https://mx.jooble.org/jdp/8718752296524831373,jooble,2026-12-11,Administrador Cloud Jr. | Impulsa la Tecnología en la Nube,Nube,Ingeniero Cloud,no,225696.0,MXN,no,,presencial,mexico
+jooble258,https://mx.jooble.org/jdp/7904239699953804526,jooble,2026-12-11,Senior Network Support Engineer - Global Connectivity & SLA,Redes,Ingeniero de Redes,no,225696.0,MXN,no,,presencial,mexico
+jooble259,https://mx.jooble.org/jdp/-3897377409950489136,jooble,2026-12-11,Remote Web Automation Test Engineer (Playwright),Software,Ingeniero de Pruebas y QA,no,225696.0,MXN,no,,remoto,mexico
+jooble260,https://mx.jooble.org/jdp/8234375500229759076,jooble,2026-12-11,Principal Java Architect: Platform & Cloud Leader,Software,Arquitecto de Software,no,225696.0,MXN,no,,presencial,mexico
+jooble261,https://mx.jooble.org/jdp/8370132944249367551,jooble,2026-12-11,Senior SAP CPI & PI/PO Integrations Engineer,Software,Desarrollador Backend,no,225696.0,MXN,no,,presencial,mexico
+jooble262,https://mx.jooble.org/jdp/758643376041480073,jooble,2026-12-11,Arquitecto de Integraciones e IA Estratégica,Software,Desarrollador Backend,no,225696.0,MXN,sí,"ia generativa, ia",presencial,mexico
+jooble263,https://mx.jooble.org/jdp/-3576502173660767331,jooble,2026-12-11,"Senior Full-Stack Engineering Leader, Cloud & Innovation",Software,Desarrollador Full Stack,no,225696.0,MXN,no,,presencial,mexico
+jooble264,https://mx.jooble.org/jdp/9136493735725603559,jooble,2026-12-11,Founding Cloud Security Architect | Remote LATAM,Seguridad,Arquitecto de Ciberseguridad,no,759200.0,MXN,no,,remoto,mexico
+jooble265,https://mx.jooble.org/jdp/-4580874140818693889,jooble,2026-12-11,Ingeniero SRE de Plataformas Agénticas de IA,Nube,Ingeniero DevOps,no,225696.0,MXN,sí,ia,presencial,mexico
+jooble266,https://mx.jooble.org/jdp/-3098934256709968007,jooble,2026-12-11,Consultor de Analytics Cloud y Python | Plan de Carrera,Software,Desarrollador Backend,no,528000.0,MXN,no,,presencial,mexico
+jooble267,https://mx.jooble.org/jdp/-7906882910036641116,jooble,2026-12-11,AI Workflow Quality Engineer | GCP & BigQuery,Software,Ingeniero de Pruebas y QA,no,225696.0,MXN,sí,ai,presencial,mexico
+jooble268,https://mx.jooble.org/jdp/-7682511486852856474,jooble,2026-12-11,Remote CyberArk Conjur Engineer for PAM & Secrets,Nube,Ingeniero DevOps,no,225696.0,MXN,no,,remoto,mexico
+jooble269,https://mx.jooble.org/jdp/4936459820841196803,jooble,2026-12-11,Senior Fullstack Engineer - AI Agentic Systems Lead,Software,Desarrollador Full Stack,no,225696.0,MXN,sí,ai,presencial,mexico
+jooble270,https://mx.jooble.org/jdp/-2563292043262419315,jooble,2026-12-11,Ingeniero de APIs REST Seguras en Google Cloud,Software,Desarrollador Backend,no,225696.0,MXN,no,,presencial,mexico
+jooble271,https://mx.jooble.org/jdp/6478529651895363034,jooble,2026-12-11,Especialista Junior en Seguridad de Infraestructura Windows y Linux,Seguridad,Analista de Ciberseguridad,no,225696.0,MXN,no,,presencial,mexico
+jooble272,https://mx.jooble.org/jdp/-1242213721591431549,jooble,2026-12-11,"Senior Cloud Security QA Engineer, PAM & CI/CD",Software,Ingeniero de Pruebas y QA,no,225696.0,MXN,no,,presencial,mexico
+jooble273,https://mx.jooble.org/jdp/-8800772391638185674,jooble,2026-12-11,Senior Product Enablement Analyst AI-Driven Training,Software,Ingeniero de Pruebas y QA,no,225696.0,MXN,sí,"ai, claude",presencial,mexico
+jooble274,https://mx.jooble.org/jdp/-8039855546029864615,jooble,2026-12-11,Remote Agentic AI Infrastructure & MLOps Engineer,Nube,Ingeniero DevOps,no,225696.0,MXN,sí,"ia, ai",remoto,mexico
+jooble275,https://mx.jooble.org/jdp/-1037847264284201522,jooble,2026-12-11,"Remote Ui/Ux Designer - Research, Wireframes & Prototypes",Software,Diseñador UX/UI,no,80000.0,MXN,no,,remoto,mexico
+jooble276,https://mx.jooble.org/jdp/-6778693727646188390,jooble,2026-12-11,Diseñador UX/UI de Productos Digitales y Web,Software,Diseñador UX/UI,no,360000.0,MXN,no,,presencial,mexico
+jooble277,https://mx.jooble.org/away/5416252000056464768,jooble,2026-12-11,UX CX Researcher Junior,Software,Diseñador UX/UI,no,252000.0,MXN,no,,presencial,mexico
+jooble278,https://mx.jooble.org/jdp/-7427958572767831620,jooble,2026-12-11,"FBS Sr Data Engineer (SQL, Informatica)",Datos,Ingeniero de Datos,no,436452.0,MXN,no,,presencial,mexico
+jooble279,https://mx.jooble.org/jdp/-4598263523991504173,jooble,2026-12-11,Data Engineer,Datos,Ingeniero de Datos,no,330000.0,MXN,no,,presencial,mexico
+jooble280,https://mx.jooble.org/jdp/-2911743557558268610,jooble,2026-12-11,IT Support Analyst,Nube,Administrador de Sistemas,no,540000.0,MXN,no,,presencial,mexico
+jooble281,https://mx.jooble.org/jdp/-4897379318740000845,jooble,2026-12-11,PLM Developer,Software,Ingeniero de Software,no,1162944.0,MXN,no,,presencial,mexico
+jooble282,https://mx.jooble.org/jdp/5814392513816407722,jooble,2026-12-11,Senior Web Developer,Software,Desarrollador Web,no,120000.0,MXN,no,,presencial,mexico
+jooble283,https://mx.jooble.org/jdp/-8034830931481328998,jooble,2026-12-11,IT Data & Analytics Engineering,Datos,Ingeniero de Datos,no,162000.0,MXN,no,,presencial,mexico
+jooble284,https://mx.jooble.org/jdp/-1491333774516871863,jooble,2026-12-11,Arquitecto de soluciones,Software,Arquitecto de Software,no,1314252.0,MXN,no,,remoto,mexico
+jooble285,https://mx.jooble.org/away/-3013782645092539513,jooble,2026-12-11,IT Support Specialist,Nube,Administrador de Sistemas,no,204000.0,MXN,no,,remoto,mexico
+jooble286,https://mx.jooble.org/jdp/5842819553646349302,jooble,2026-12-11,Técnico Instalador Soporte Redes en sitio,Redes,Ingeniero de Redes,no,186000.0,MXN,no,,presencial,mexico
+jooble287,https://mx.jooble.org/jdp/-8880601380817157075,jooble,2026-12-11,Analista - Desarrollador .NET,Software,Desarrollador Backend,no,120000.0,MXN,no,,presencial,mexico
+jooble288,https://mx.jooble.org/jdp/8337221455948800360,jooble,2026-12-11,"Senior IT Specialist, Blue Yonder/ Discrete Support",Nube,Administrador de Sistemas,no,1558632.0,MXN,no,,presencial,mexico
+jooble289,https://mx.jooble.org/jdp/-1642061891758156402,jooble,2026-12-11,Java Developer with GCP,Software,Desarrollador Backend,no,624000.0,MXN,no,,presencial,mexico
+jooble290,https://mx.jooble.org/jdp/8927025935833934029,jooble,2026-12-11,Senior Data Scientist I,Datos,Científico de Datos,no,153850.0,MXN,no,,presencial,mexico
+jooble291,https://mx.jooble.org/jdp/1241335579508337191,jooble,2026-12-11,Server Infrastructure Administrator,Nube,Administrador de Sistemas,no,420000.0,MXN,no,,presencial,mexico
+jooble292,https://mx.jooble.org/away/-7078831560151189556,jooble,2026-12-11,Desarrollador Fullstack Java,Software,Desarrollador Full Stack,no,420000.0,MXN,no,,presencial,mexico
+jooble293,https://mx.jooble.org/jdp/-6834280262974752698,jooble,2026-12-11,"Técnico It $12,000 Mensuales",Nube,Administrador de Sistemas,no,144000.0,MXN,no,,remoto,mexico
+jooble294,https://mx.jooble.org/jdp/-826291707829287292,jooble,2026-12-11,Software Development Engineer in Test (SDET),Software,Ingeniero de Pruebas y QA,no,48000.0,MXN,no,,presencial,mexico
+jooble295,https://mx.jooble.org/jdp/-6582271400311436589,jooble,2026-12-11,"Fullstack Engineer - React, Node.js & Agentic Development - México Only",Software,Desarrollador Full Stack,no,450000.0,MXN,no,,presencial,mexico
+jooble296,https://mx.jooble.org/jdp/7841444908544719757,jooble,2026-12-11,"IT Specialist,SAP S/4HANA SD (OTC) Consultant",Software,Desarrollador Backend,no,1449648.0,MXN,no,,presencial,mexico
+jooble297,https://mx.jooble.org/jdp/-4715344976169593737,jooble,2026-12-11,FBS SAP Informatica Power Center Data Engineer,Datos,Ingeniero de Datos,no,436164.0,MXN,no,,presencial,mexico
+jooble298,https://mx.jooble.org/jdp/95342996855812361,jooble,2026-12-11,"Data Engineer II, Credit Reporting",Datos,Ingeniero de Datos,no,43800.0,MXN,no,,remoto,mexico
+jooble299,https://mx.jooble.org/away/5632549699653585630,jooble,2026-12-11,Ingeniero de Soporte,Nube,Administrador de Sistemas,no,7740000.0,MXN,no,,presencial,mexico
+jooble300,https://mx.jooble.org/jdp/5626034543587320275,jooble,2026-12-11,Microsoft 365 Level 3 Support Engineer,Nube,Administrador de Sistemas,no,1182228.0,MXN,no,,remoto,mexico
+jooble301,https://mx.jooble.org/jdp/3938599426421951862,jooble,2026-12-11,Senior ServiceNow Developer,Software,Ingeniero de Software,no,480000.0,MXN,no,,presencial,mexico
+jooble302,https://mx.jooble.org/jdp/-5372272157523908320,jooble,2026-12-11,Senior IT Support Specialist | VIP & Microsoft Technologies,Nube,Administrador de Sistemas,no,759200.0,MXN,sí,cv,presencial,mexico
+jooble303,https://mx.jooble.org/jdp/113146162028812576,jooble,2026-12-11,CIENTIFICO DE DATOS JR,Datos,Científico de Datos,no,1471068.0,MXN,sí,inteligencia artificial,presencial,mexico
+jooble304,https://mx.jooble.org/jdp/8378835077455834074,jooble,2026-12-11,Video Game Tester - Mexico City (Hybrid Role),Software,Ingeniero de Pruebas y QA,no,163800.0,MXN,no,,presencial,mexico
+jooble305,https://mx.jooble.org/jdp/-5129783674457334204,jooble,2026-12-11,IT Integration Engineer,Software,Desarrollador Backend,no,600000.0,MXN,no,,presencial,mexico
+jooble306,https://mx.jooble.org/jdp/8859598006996843005,jooble,2026-12-11,Desarrollador HOST Senior,Software,Ingeniero de Software,no,1316388.0,MXN,no,,presencial,mexico
+jooble307,https://mx.jooble.org/jdp/-3872080054510692270,jooble,2026-12-11,Desarrollador Especialista AS400 y COBOL,Software,Ingeniero de Software,no,414000.0,MXN,no,,presencial,mexico
+jooble308,https://mx.jooble.org/jdp/3696222380777785684,jooble,2026-12-11,Especialista en Datos y Machine Learning Financiero,Datos,Analista de Datos,no,245880.0,MXN,sí,machine learning,presencial,mexico
+jooble309,https://mx.jooble.org/jdp/2797343065188503834,jooble,2026-12-11,"IT Developer & Integration Engineer (Polanco, CDMX - Esquema Híbrido)",Software,Ingeniero de Software,no,42000.0,MXN,no,,presencial,mexico
+jooble310,https://mx.jooble.org/jdp/-5211864108339227006,jooble,2026-12-11,IT Support Specialist Bilingual (APIs & SQL),Nube,Administrador de Sistemas,no,342000.0,MXN,no,,presencial,mexico
+jooble311,https://mx.jooble.org/jdp/4938764291269578625,jooble,2026-12-11,Data Engineer (Databricks + Fabric),Datos,Ingeniero de Datos,no,225696.0,MXN,no,,presencial,mexico
+jooble312,https://mx.jooble.org/jdp/167074141472911249,jooble,2026-12-11,IT Support Specialist | Remote Desktop & Customer Experience,Nube,Administrador de Sistemas,no,225696.0,MXN,no,,remoto,mexico
+jooble313,https://mx.jooble.org/jdp/4318302183207032181,jooble,2026-12-11,IT Senior Support Specialist,Nube,Administrador de Sistemas,no,759200.0,MXN,no,,presencial,mexico
+jooble314,https://mx.jooble.org/jdp/-6285697123845191121,jooble,2026-12-11,Especialista en protección de datos (ciberseguridad),Seguridad,Analista de Ciberseguridad,no,360000.0,MXN,no,,presencial,mexico
+jooble315,https://mx.jooble.org/jdp/-695899372671217279,jooble,2026-12-11,Desarrollador Jr. de Inteligencia Artificial y Machine Learning,Software,Ingeniero de Software,no,300000.0,MXN,sí,"inteligencia artificial, machine learning",presencial,mexico
+jooble316,https://mx.jooble.org/jdp/-5614659601672521381,jooble,2026-12-11,Desarrollador Jr. de IA y Machine Learning con Prestaciones Superiores,Software,Ingeniero de Software,no,300000.0,MXN,sí,"inteligencia artificial, machine learning, ia",presencial,mexico
+jooble317,https://mx.jooble.org/jdp/3511623209630454127,jooble,2026-12-11,Desarrollador ReactJS de Aplicaciones Web | $70K-$80K MXN,Software,Ingeniero de Software,no,75000.0,MXN,no,,presencial,mexico
+jooble318,https://mx.jooble.org/jdp/8947245795849862897,jooble,2026-12-11,Power Platform Developer,Software,Ingeniero de Software,no,155154.0,MXN,no,,presencial,mexico
+jooble319,https://mx.jooble.org/jdp/-7486603211882126761,jooble,2026-12-11,"Learning Experience Developer, Enablement",Software,Ingeniero de Software,no,960000.0,MXN,no,,remoto,mexico
+jooble320,https://mx.jooble.org/jdp/-8515892827367839212,jooble,2026-12-11,ABL - Pega Developer,Software,Ingeniero de Software,no,592355.0,MXN,no,,presencial,mexico
+jooble321,https://mx.jooble.org/jdp/2045312886876081908,jooble,2026-12-11,ABL - Developer Backend,Software,Desarrollador Backend,no,555328.0,MXN,no,,presencial,mexico
+jooble322,https://mx.jooble.org/jdp/248929960294683879,jooble,2026-12-11,Senior Informatica CDI Developer (IDMC),Software,Ingeniero de Software,no,192000.0,MXN,no,,presencial,mexico
+jooble323,https://mx.jooble.org/jdp/-1290322329260704739,jooble,2026-12-11,ABL - Developer iOS,Software,Ingeniero de Software,no,595270.0,MXN,no,,presencial,mexico
+jooble324,https://mx.jooble.org/jdp/6609648853841727364,jooble,2026-12-11,"Power Platform Developer: Apps, Automations & BI Insights",Software,Ingeniero de Software,no,759200.0,MXN,sí,ai,presencial,mexico
+jooble325,https://mx.jooble.org/jdp/-1582328737749616197,jooble,2026-12-11,Cells Developer Semi Senior,Software,Ingeniero de Software,no,1309152.0,MXN,no,,presencial,mexico
+jooble326,https://mx.jooble.org/jdp/6569399841408822873,jooble,2026-12-11,Senior Developer - Salesforce,Software,Ingeniero de Software,no,155649.0,MXN,no,,presencial,mexico
+jooble327,https://mx.jooble.org/jdp/-7938097543839885070,jooble,2026-12-11,Senior SnapLogic Developer,Software,Ingeniero de Software,no,798000.0,MXN,no,,presencial,mexico
+jooble328,https://mx.jooble.org/away/8760350617078458218,jooble,2026-12-11,RPA Developer Sr.,Software,Ingeniero de Software,no,240000.0,MXN,no,,presencial,mexico
+jooble329,https://mx.jooble.org/jdp/7623424928096224696,jooble,2026-12-11,9025/Power Platform Developer,Software,Ingeniero de Software,no,759200.0,MXN,no,,presencial,mexico
+jooble330,https://mx.jooble.org/jdp/1890958607932734246,jooble,2026-12-11,Desarrollador PEGA,Software,Ingeniero de Software,no,608793.0,MXN,no,,presencial,mexico
+jooble331,https://mx.jooble.org/jdp/-2624484484725633931,jooble,2026-12-11,DESARROLLADOR SR.,Software,Ingeniero de Software,no,450000.0,MXN,no,,presencial,mexico
+jooble332,https://mx.jooble.org/jdp/7948060191950062979,jooble,2026-12-11,Desarrollador móvil,Software,Desarrollador Móvil,no,420000.0,MXN,no,,presencial,mexico
+jooble333,https://mx.jooble.org/jdp/682689590514892599,jooble,2026-12-11,Desarrollador,Software,Ingeniero de Software,no,270000.0,MXN,no,,presencial,mexico
+jooble334,https://mx.jooble.org/jdp/-5340456541439804102,jooble,2026-12-11,Desarrollador NET Sr,Software,Ingeniero de Software,no,390000.0,MXN,no,,presencial,mexico
+jooble335,https://mx.jooble.org/jdp/1770388135658102960,jooble,2026-12-11,Desarrollador Cobol,Software,Ingeniero de Software,no,402000.0,MXN,no,,presencial,mexico
+jooble336,https://mx.jooble.org/jdp/-8487552190629905852,jooble,2026-12-11,Desarrollador Tandem/COBOL | Híbrido en CDMX,Software,Ingeniero de Software,no,408000.0,MXN,no,,presencial,mexico
+jooble337,https://mx.jooble.org/jdp/8994563211072582679,jooble,2026-12-11,Desarrollador .NET Junior | Crea y Prueba Aplicaciones,Software,Desarrollador Backend,no,228000.0,MXN,no,,presencial,mexico
+jooble338,https://mx.jooble.org/jdp/3492077632049164269,jooble,2026-12-11,Senior Java Backend Developer,Software,Desarrollador Backend,no,655500.0,MXN,no,,remoto,mexico
+jooble339,https://mx.jooble.org/jdp/-877159652214935104,jooble,2026-12-11,Desarrollador AS400 RPG,Software,Ingeniero de Software,no,324000.0,MXN,no,,presencial,mexico
+jooble340,https://mx.jooble.org/jdp/-8541158152717485883,jooble,2026-12-11,Desarrollador Senior RPA A360 | Modalidad Híbrida,Software,Ingeniero de Software,no,748800.0,MXN,no,,presencial,mexico
+jooble341,https://mx.jooble.org/jdp/8025049300914810961,jooble,2026-12-11,Desarrollador back end,Software,Ingeniero de Software,no,660000.0,MXN,no,,presencial,mexico
+jooble342,https://mx.jooble.org/away/-5426098154812110850,jooble,2026-12-11,Desarrollador Java APX,Software,Desarrollador Backend,no,336000.0,MXN,no,,presencial,mexico
+jooble343,https://mx.jooble.org/away/3478770899858461374,jooble,2026-12-11,Desarrollador Java,Software,Desarrollador Backend,no,408000.0,MXN,no,,presencial,mexico
+jooble344,https://mx.jooble.org/away/-6118763836005765247,jooble,2026-12-11,Desarrollador Java,Software,Desarrollador Backend,no,300000.0,MXN,no,,presencial,mexico
+jooble345,https://mx.jooble.org/away/-8558869334064278086,jooble,2026-12-11,Desarrollador Java APIs,Software,Desarrollador Backend,no,336000.0,MXN,no,,presencial,mexico
+jooble346,https://mx.jooble.org/away/6602265328886557460,jooble,2026-12-11,Desarrollador Java Jr,Software,Desarrollador Backend,no,252000.0,MXN,no,,presencial,mexico
+jooble347,https://mx.jooble.org/jdp/-8663477528661922808,jooble,2026-12-11,Java Developer,Software,Desarrollador Backend,no,65000.0,MXN,no,,presencial,mexico
+jooble348,https://mx.jooble.org/away/-6159156720792553620,jooble,2026-12-11,Desarrollador Java Microservicios,Software,Desarrollador Backend,no,300000.0,MXN,no,,presencial,mexico
+jooble349,https://mx.jooble.org/away/-558478532458709407,jooble,2026-12-11,Desarrollador Java GCP,Software,Desarrollador Backend,no,336000.0,MXN,no,,presencial,mexico
+jooble350,https://mx.jooble.org/away/1201232762321481312,jooble,2026-12-11,Java developer Presencial CDMX,Software,Desarrollador Backend,no,300000.0,MXN,no,,presencial,mexico
+jooble351,https://mx.jooble.org/away/-5895543354972791174,jooble,2026-12-11,Desarrollador Java GCP,Software,Desarrollador Backend,no,408000.0,MXN,no,,presencial,mexico
+jooble352,https://mx.jooble.org/away/6383492628600952993,jooble,2026-12-11,Desarrollador Java de microservicios y APIs,Software,Desarrollador Backend,no,420000.0,MXN,no,,presencial,mexico
+jooble353,https://mx.jooble.org/away/3467954793294389593,jooble,2026-12-11,Desarrollador Java APIs,Software,Desarrollador Backend,no,372000.0,MXN,no,,presencial,mexico
+jooble354,https://mx.jooble.org/jdp/-9214482163617014875,jooble,2026-12-11,Desarrollador Android (Java y Kotlin),Software,Desarrollador Móvil,no,468000.0,MXN,no,,presencial,mexico
+jooble355,https://mx.jooble.org/jdp/1525324161419724180,jooble,2026-12-11,Desarrollador(A) Jr.,Software,Ingeniero de Software,no,192000.0,MXN,sí,ia,presencial,mexico
+jooble356,https://mx.jooble.org/away/4200584841460341559,jooble,2026-12-11,Desarrollador,Software,Ingeniero de Software,no,327588.0,MXN,no,,presencial,mexico
+jooble357,https://mx.jooble.org/away/4315158190560860771,jooble,2026-12-11,Desarrollador de Negocios,Software,Ingeniero de Software,no,264000.0,MXN,no,,presencial,mexico
+jooble358,https://mx.jooble.org/jdp/7764476389242203057,jooble,2026-12-11,Desarrollador Backed,Software,Desarrollador Backend,no,210000.0,MXN,no,,presencial,mexico
+jooble359,https://mx.jooble.org/jdp/-1623459413094755100,jooble,2026-12-11,Desarrollador .NET Junior Tester,Software,Desarrollador Backend,no,228000.0,MXN,no,,presencial,mexico
+jooble360,https://mx.jooble.org/jdp/-6275970869294741273,jooble,2026-12-11,Desarrollador web,Software,Desarrollador Web,no,420000.0,MXN,no,,presencial,mexico
+jooble361,https://mx.jooble.org/jdp/-7617588653886203638,jooble,2026-12-11,Desarrollador Especialista IBM i (AS/400),Software,Ingeniero de Software,no,330000.0,MXN,no,,presencial,mexico
+jooble362,https://mx.jooble.org/jdp/7553963643102284158,jooble,2026-12-11,Especialista en sistemas (Desarrollador AS/400),Software,Ingeniero de Software,no,330000.0,MXN,no,,presencial,mexico
+jooble363,https://mx.jooble.org/away/1862288830714858969,jooble,2026-12-11,Desarrollador .Net,Software,Desarrollador Backend,no,240000.0,MXN,no,,presencial,mexico
+jooble364,https://mx.jooble.org/away/8856393685550919150,jooble,2026-12-11,Desarrollador .NET Sr,Software,Desarrollador Backend,no,9029742.0,MXN,no,,presencial,mexico
+jooble365,https://mx.jooble.org/jdp/-4679583007149368292,jooble,2026-12-11,Desarrollador y administrador de base de datos,Datos,Administrador de Bases de Datos,no,456000.0,MXN,no,,presencial,mexico
+jooble366,https://mx.jooble.org/jdp/-9218981516435543785,jooble,2026-12-11,Remote Storage Engineer - Open-Source & Dev Tools,Software,Ingeniero de Software,no,225696.0,MXN,no,,remoto,mexico
+jooble367,https://mx.jooble.org/away/-1507287262639906351,jooble,2026-12-11,Sales Developer Representative,Software,Ingeniero de Software,no,264000.0,MXN,sí,cv,presencial,mexico
+jooble368,https://mx.jooble.org/away/7966013622153057351,jooble,2026-12-11,Desarrollador Java Senior,Software,Desarrollador Backend,no,480000.0,MXN,no,,presencial,mexico
+jooble369,https://mx.jooble.org/away/-9055967564827291285,jooble,2026-12-11,Desarrollador Java Jboss WebSphere WebLogic Tomcat,Software,Desarrollador Backend,no,7740000.0,MXN,no,,presencial,mexico
+jooble370,https://mx.jooble.org/jdp/-3321734328108795620,jooble,2026-12-11,Desarrollador ETL Jr. | Modalidad Híbrida,Datos,Ingeniero de Datos,no,156000.0,MXN,no,,presencial,mexico
+jooble371,https://mx.jooble.org/away/8416529677667751934,jooble,2026-12-11,Desarrollador de Mercado,Software,Ingeniero de Software,no,240000.0,MXN,no,,presencial,mexico
+jooble372,https://mx.jooble.org/away/-2219562212163849871,jooble,2026-12-11,Desarrollador cobol Con alojamiento,Software,Ingeniero de Software,no,2808000.0,MXN,no,,presencial,mexico
+jooble373,https://mx.jooble.org/away/-2753878397109447040,jooble,2026-12-11,Desarrollador de Talento Hyundai Iztapalapa,Software,Ingeniero de Software,no,192000.0,MXN,no,,presencial,mexico
+jooble374,https://mx.jooble.org/away/-1107232160368312277,jooble,2026-12-11,Desarrollador Cobol,Software,Ingeniero de Software,no,300000.0,MXN,no,,presencial,mexico
+jooble375,https://mx.jooble.org/jdp/-287348328121181314,jooble,2026-12-11,Desarrollador de datos Jr.,Datos,Ingeniero de Datos,no,156000.0,MXN,no,,presencial,mexico
+jooble376,https://mx.jooble.org/jdp/5887443682968464594,jooble,2026-12-11,Desarrollador Etl Jr,Datos,Ingeniero de Datos,no,156000.0,MXN,no,,presencial,mexico
+jooble377,https://mx.jooble.org/jdp/-4779810567989547483,jooble,2026-12-11,Desarrollador ETL Jr. | Impulsa Proyectos de Datos,Datos,Ingeniero de Datos,no,156000.0,MXN,no,,presencial,mexico
+jooble378,https://mx.jooble.org/away/-2327954623766992434,jooble,2026-12-11,Desarrollador Tandem,Software,Ingeniero de Software,no,240000.0,MXN,no,,presencial,mexico
+jooble379,https://mx.jooble.org/away/-732051320068638856,jooble,2026-12-11,Desarrollador ETL AB Initio Jr Soporte,Datos,Ingeniero de Datos,no,408000.0,MXN,no,,presencial,mexico
+jooble380,https://mx.jooble.org/away/7117996465926195151,jooble,2026-12-11,Desarrollador Cobol,Software,Ingeniero de Software,no,240000.0,MXN,no,,presencial,mexico
+jooble381,https://mx.jooble.org/jdp/-8240539032851995537,jooble,2026-12-11,Becario Desarrollador Desktop,Software,Ingeniero de Software,no,96000.0,MXN,sí,inteligencia artificial,presencial,mexico
+jooble382,https://mx.jooble.org/jdp/-7504746181427708529,jooble,2026-12-11,Inpatient Facility Coder - Remote,Software,Ingeniero de Software,no,104000.0,MXN,sí,ai,remoto,mexico
+jooble383,https://mx.jooble.org/jdp/-274694957784257674,jooble,2026-12-11,Remote Inpatient Coding & DRG Validation Specialist,Software,Ingeniero de Software,no,104000.0,MXN,sí,ai,remoto,mexico
+jooble384,https://mx.jooble.org/jdp/3805902542898596439,jooble,2026-12-11,Data Engineer,Datos,Ingeniero de Datos,no,225696.0,MXN,no,,presencial,mexico
+jooble385,https://mx.jooble.org/jdp/-1687961862772148172,jooble,2026-12-11,Senior Quality Engineer,Software,Ingeniero de Software,no,70000.0,MXN,sí,ai,presencial,mexico
+jooble386,https://mx.jooble.org/away/-3115291790743365964,jooble,2026-12-11,Becario de sistemas Sin experiencia,Datos,Administrador de Bases de Datos,no,144000.0,MXN,no,,presencial,mexico
+jooble387,https://mx.jooble.org/jdp/-607887759283798012,jooble,2026-12-11,"Senior Data Scientist, Experimentation & AI Measurement",Datos,Científico de Datos,no,225696.0,MXN,sí,ai,presencial,mexico
+jooble388,https://mx.jooble.org/jdp/-4194358000033762945,jooble,2026-12-11,Industrial AI Data Scientist | Customer Impact,Datos,Científico de Datos,no,144324.0,MXN,sí,ai,presencial,mexico
+jooble389,https://mx.jooble.org/jdp/4737732882163608679,jooble,2026-12-11,Senior Data Scientist I,Datos,Científico de Datos,no,153850.0,MXN,sí,ai,presencial,mexico
+jooble390,https://mx.jooble.org/jdp/8389815499038210404,jooble,2026-12-11,Senior Data Scientist Mexico ·,Datos,Científico de Datos,no,72000.0,MXN,sí,ai,presencial,mexico
+jooble391,https://mx.jooble.org/jdp/-3636422377387719797,jooble,2026-12-11,Data Scientist III,Datos,Científico de Datos,no,127050.0,MXN,sí,"machine learning, generative ai, ai, nlp",presencial,mexico
+jooble392,https://mx.jooble.org/jdp/1465998691299942414,jooble,2026-12-11,Científico de Datos,Datos,Científico de Datos,no,312000.0,MXN,sí,ciencia de datos,presencial,mexico
+jooble393,https://mx.jooble.org/jdp/-3515877335029593734,jooble,2026-12-11,Ciencia de Datos (Científicos de Datos),Datos,Científico de Datos,no,324000.0,MXN,sí,ciencia de datos,presencial,mexico
+jooble394,https://mx.jooble.org/jdp/6315158464710568047,jooble,2026-12-11,Ingeniero/a de Datos y Analytics Semi Senior Bilingüe,Datos,Ingeniero de Datos,no,390000.0,MXN,no,,presencial,mexico
+jooble395,https://mx.jooble.org/jdp/8616818413145030242,jooble,2026-12-11,Ingeniero de Datos - Plataforma con 80+ Fuentes para Crédito,Datos,Ingeniero de Datos,no,324012.0,MXN,no,,presencial,mexico
+jooble396,https://mx.jooble.org/jdp/-1990352029009656215,jooble,2026-12-11,Data Scientist,Datos,Científico de Datos,no,180000.0,MXN,no,,presencial,mexico
+jooble397,https://mx.jooble.org/jdp/-1552211335773169851,jooble,2026-12-11,Especialista Datos IBM I series AS 400 Bilingue,Datos,Analista de Datos,no,80000.0,MXN,sí,ia,presencial,mexico
+jooble398,https://mx.jooble.org/jdp/-5864255250779972018,jooble,2026-12-11,ReactJS Developer,Software,Ingeniero de Software,no,900000.0,MXN,no,,presencial,mexico
+jooble399,https://mx.jooble.org/jdp/-962947518531518089,jooble,2026-12-11,Web Master Informatica Sitios Web Basicos,Software,Desarrollador Backend,no,120000.0,MXN,no,,presencial,mexico
+jooble400,https://mx.jooble.org/away/-6308367079898061251,jooble,2026-12-11,Desarrollador web php INAH desarrollo y manejo de base de datos,Datos,Administrador de Bases de Datos,no,253392.0,MXN,no,,presencial,mexico
+jooble401,https://mx.jooble.org/jdp/385105271912597535,jooble,2026-12-11,Cloud Operations Engineer,Nube,Ingeniero Cloud,no,521300.0,MXN,no,,presencial,mexico
+jooble402,https://mx.jooble.org/away/-5173253653839014205,jooble,2026-12-11,Ingeniero computación,Nube,Administrador de Sistemas,no,134400.0,MXN,no,,remoto,mexico
+jooble403,https://mx.jooble.org/jdp/3618705881750808857,jooble,2026-12-11,Senior Integration Engineer,Software,Desarrollador Backend,no,38400.0,MXN,no,,presencial,mexico
+jooble404,https://mx.jooble.org/away/539215704901912157,jooble,2026-12-11,Ingeniero de operacion y soporte Guadalajara,Nube,Administrador de Sistemas,no,216000.0,MXN,no,,presencial,mexico
+jooble405,https://mx.jooble.org/away/3764154224572678133,jooble,2026-12-11,Ingeniero de soporte Sistemas,Nube,Administrador de Sistemas,no,216000.0,MXN,no,,presencial,mexico
+jooble406,https://mx.jooble.org/away/4709902701442782644,jooble,2026-12-11,Ingeniero en Sistemas Computacionales,Nube,Administrador de Sistemas,no,759200.0,MXN,no,,presencial,mexico
+jooble407,https://mx.jooble.org/away/7574767840248299335,jooble,2026-12-11,Ingeniero Coordinadora del área de Informática y Transformación Digital. Industrial,Nube,Administrador de Sistemas,no,318000.0,MXN,sí,cv,presencial,mexico
+jooble408,https://mx.jooble.org/jdp/2438679495570085816,jooble,2026-12-11,Field Service Engineer - Lead Projects & Innovate,Nube,Administrador de Sistemas,no,225696.0,MXN,no,,presencial,mexico
+jooble409,https://mx.jooble.org/jdp/-5064375499926431527,jooble,2026-12-11,"Ingeniero/a en Mantenimiento de Software, Hardware , Sistemas Computacionales e ingeniero en IA",Software,Ingeniero NLP y LLM,si,324012.0,MXN,sí,ia,presencial,mexico
+jooble410,https://mx.jooble.org/jdp/3176036071634983813,jooble,2026-12-11,Administrador AIX Senior -IBM Power Systems,Nube,Administrador de Sistemas,no,570000.0,MXN,no,,presencial,mexico
+jooble411,https://mx.jooble.org/jdp/1760904252457163308,jooble,2026-12-11,Administrador Azure - Hibrido CDMX,Nube,Administrador de Sistemas,no,600000.0,MXN,no,,presencial,mexico
+jooble412,https://mx.jooble.org/away/3921633478345351582,jooble,2026-12-11,Administrador de Sistemas Jr TI Sistemas,Nube,Administrador de Sistemas,no,300000.0,MXN,no,,presencial,mexico
+jooble413,https://mx.jooble.org/jdp/-2897682727474262446,jooble,2026-12-11,Administrador de Red Jr,Redes,Ingeniero de Redes,no,234000.0,MXN,no,,presencial,mexico
+jooble414,https://mx.jooble.org/away/-7918569419241886144,jooble,2026-12-11,Administrador de Base de Datos Trabajo Remoto,Datos,Administrador de Bases de Datos,no,192000.0,MXN,no,,remoto,mexico
+jooble415,https://mx.jooble.org/away/1451382490898505907,jooble,2026-12-11,Administrador de Base de Datos,Datos,Administrador de Bases de Datos,no,216000.0,MXN,no,,presencial,mexico
+jooble416,https://mx.jooble.org/jdp/7516023467922059535,jooble,2026-12-11,Especialista Servicios de TI en la Nube Sr,Nube,Arquitecto Cloud,no,574524.0,MXN,no,,presencial,mexico
+jooble417,https://mx.jooble.org/away/8207631868930288611,jooble,2026-12-11,Administrador de sistemas en Power Street,Nube,Administrador de Sistemas,no,120000.0,MXN,no,,presencial,mexico
+jooble418,https://mx.jooble.org/jdp/-3744405063949960389,jooble,2026-12-11,"Postgres Administration , MSSQL Server Admin",Datos,Administrador de Bases de Datos,no,154699.0,MXN,no,,presencial,mexico
+jooble419,https://mx.jooble.org/jdp/-4202944520721390040,jooble,2026-12-11,PAM & Secrets Engineer (CyberArk + Vault) - Divestiture Ready,Seguridad,Especialista IAM y PAM,no,225696.0,MXN,no,,presencial,mexico
+jooble420,https://mx.jooble.org/jdp/-2347083460639068851,jooble,2026-12-11,Ingeniero de Ciberseguridad IAM | CyberArk y Accesos Privilegiados,Seguridad,Analista de Ciberseguridad,no,225696.0,MXN,no,,presencial,mexico
+jooble421,https://mx.jooble.org/jdp/1630008469830548850,jooble,2026-12-11,PAM CYBERARK ENGINEER- SDS QRO,Seguridad,Especialista IAM y PAM,no,1575837.0,MXN,no,,presencial,mexico
+jooble422,https://mx.jooble.org/jdp/-4680289425374989390,jooble,2026-12-11,ABL - CyberArk Engineer,Seguridad,Analista de Ciberseguridad,no,591246.0,MXN,no,,presencial,mexico
+jooble423,https://mx.jooble.org/jdp/-3560610736562468870,jooble,2026-12-11,Ingeniero de Seguridad de Identidades y Accesos GNP,Seguridad,Analista de Ciberseguridad,no,214800.0,MXN,no,,presencial,mexico
+jooble424,https://mx.jooble.org/away/4224738541742910043,jooble,2026-12-11,Consultor Ciberseguridad Jr,Seguridad,Analista de Ciberseguridad,no,240000.0,MXN,no,,presencial,mexico
+jooble425,https://mx.jooble.org/away/8327185215736037965,jooble,2026-12-11,Application Support,Nube,Administrador de Sistemas,no,240000.0,MXN,no,,presencial,mexico
+jooble426,https://mx.jooble.org/jdp/2849154289809809368,jooble,2026-12-11,Practicante AI Engineer,Software,Ingeniero NLP y LLM,si,132000.0,MXN,sí,"ai, cv",presencial,mexico
+jooble427,https://mx.jooble.org/away/-8456721034431663303,jooble,2026-12-11,SAP Configuration Engineer Bilingual,Software,Desarrollador Backend,no,168012.0,MXN,sí,cv,presencial,mexico
+jooble428,https://mx.jooble.org/jdp/-7390259078979411748,jooble,2026-12-11,Java / .Net Developer,Software,Ingeniero de Software,no,58800.0,MXN,no,,presencial,mexico
+jooble429,https://mx.jooble.org/away/-9019139876135243781,jooble,2026-12-11,Senior Full Stack .NET Developer React,Software,Ingeniero de Software,no,360000.0,MXN,no,,presencial,mexico
+jooble430,https://mx.jooble.org/jdp/-8395534256910373939,jooble,2026-12-11,Desarrollador .NET / C# + SQL Server - Solo CDMX,Software,Desarrollador Backend,no,330000.0,MXN,no,,presencial,mexico
+jooble431,https://mx.jooble.org/jdp/-3019215472021172513,jooble,2026-12-11,Desarrollador .NET / C# + SQL Server - Solo CDMX,Software,Desarrollador Backend,no,330000.0,MXN,no,,presencial,mexico
+jooble432,https://mx.jooble.org/jdp/-7988408051615865004,jooble,2026-12-11,Fullstack Engineer Sr,Software,Desarrollador Full Stack,no,840000.0,MXN,no,,presencial,mexico
+jooble433,https://mx.jooble.org/jdp/487705988979015486,jooble,2026-12-11,"Data Insights Analyst - BI, Dashboards & Analytics",Datos,Analista de Datos,no,225696.0,MXN,no,,presencial,mexico
+jooble434,https://mx.jooble.org/jdp/5224949684440623135,jooble,2026-12-11,Partnerships Data Analyst - BI & Finance Modeling,Datos,Analista de Datos,no,225696.0,MXN,no,,presencial,mexico
+jooble435,https://mx.jooble.org/jdp/-3159735512114940024,jooble,2026-12-11,"Analista de Datos, Narvarte",Datos,Analista de Datos,no,360000.0,MXN,no,,presencial,mexico
+jooble436,https://mx.jooble.org/jdp/-5826714030840728137,jooble,2026-12-11,Data Analyst | SQL | AI | Databricks,Datos,Analista de Datos,no,1716000.0,MXN,sí,ai,remoto,mexico
+jooble437,https://mx.jooble.org/away/-732698029583149187,jooble,2026-12-11,Analista de Business Intelligence Tableau SQL,Datos,Analista de Datos,no,240000.0,MXN,no,,presencial,mexico
+jooble438,https://mx.jooble.org/away/8831115967654468702,jooble,2026-12-11,"Data Analyst,Excel,SQL,Tableau y Power BL Con experiencia",Datos,Analista de Datos,no,240000.0,MXN,no,,presencial,mexico
+jooble439,https://mx.jooble.org/jdp/-6276758632200407491,jooble,2026-12-11,Analista de Datos Remoto | Horario Flexible,Datos,Analista de Datos,no,225696.0,MXN,sí,ciencia de datos,remoto,mexico
+jooble440,https://mx.jooble.org/away/4388717113520138496,jooble,2026-12-11,"Analista de Datos Power BI, SQL y Excel Home office",Datos,Analista de Datos,no,540000.0,MXN,no,,remoto,mexico
+jooble441,https://mx.jooble.org/away/8714283623419320594,jooble,2026-12-11,Analista de base de datos programacion data manager,Datos,Administrador de Bases de Datos,no,540000.0,MXN,no,,presencial,mexico
+jooble442,https://mx.jooble.org/away/-1552149287428516904,jooble,2026-12-11,Analista de Data Senior Hibrido,Datos,Analista de Datos,no,540000.0,MXN,no,,presencial,mexico
+jooble443,https://mx.jooble.org/away/1936878266468820869,jooble,2026-12-11,Consultor De Base De Datos,Datos,Administrador de Bases de Datos,no,420000.0,MXN,no,,presencial,mexico
+jooble444,https://mx.jooble.org/away/-4737740833135383555,jooble,2026-12-11,Buscamos tu Talento Analista de Datos Zona Eje Central Management Information System,Datos,Analista de Datos,no,156000.0,MXN,no,,presencial,mexico
+jooble445,https://mx.jooble.org/jdp/4769802961684805778,jooble,2026-12-11,Especialista Martech y Data Analytics (GA4/GTM) - Remoto,Datos,Analista de Datos,no,225696.0,MXN,no,,remoto,mexico
+jooble446,https://mx.jooble.org/jdp/1814690106222927036,jooble,2026-12-11,Analista de APIS,Software,Desarrollador Backend,no,480000.0,MXN,no,,presencial,mexico
+jooble447,https://mx.jooble.org/jdp/-5046350469313915121,jooble,2026-12-11,Especialista de Datos BI,Datos,Analista de Datos,no,192000.0,MXN,no,,presencial,mexico
+jooble448,https://mx.jooble.org/jdp/-8214836424479865807,jooble,2026-12-11,Architectural Design Sr Analyst,Software,Arquitecto de Software,no,316579.0,MXN,no,,presencial,mexico
+jooble449,https://mx.jooble.org/jdp/7511539382387890909,jooble,2026-12-11,Analista de Datos Contables,Datos,Analista de Datos,no,450000.0,MXN,no,,presencial,mexico
+jooble450,https://mx.jooble.org/jdp/-7235063137827609768,jooble,2026-12-11,LÍDER DE GESTIÓN DE RIESGOS DE CIBERSEGURIDAD,Seguridad,Analista de Ciberseguridad,no,438000.0,MXN,no,,presencial,mexico
+jooble451,https://mx.jooble.org/jdp/-7418387512295597278,jooble,2026-12-11,Coordinador de proyectos de CCTV y redes,Redes,Ingeniero de Redes,no,318000.0,MXN,no,,presencial,mexico
+jooble452,https://mx.jooble.org/away/-6627240193886400691,jooble,2026-12-11,Gerente de Proyectos de Inteligencia Artificial,Nube,Administrador de Sistemas,no,564000.0,MXN,sí,inteligencia artificial,presencial,mexico
+jooble453,https://mx.jooble.org/jdp/-6827682069905512472,jooble,2026-12-11,Cloud Engineer Sr,Nube,Ingeniero Cloud,no,840000.0,MXN,no,,presencial,mexico
+jooble454,https://mx.jooble.org/jdp/-3614403132735635437,jooble,2026-12-11,"Jira, Confluence, Cloud Engineer",Nube,Ingeniero Cloud,no,155788.0,MXN,no,,presencial,mexico
+jooble455,https://mx.jooble.org/jdp/7177041034233879131,jooble,2026-12-11,Senior Cloud Engineer,Nube,Ingeniero Cloud,no,46800.0,MXN,no,,remoto,mexico
+jooble456,https://mx.jooble.org/jdp/-8058356411476647061,jooble,2026-12-11,Especialista en Azure Cloud | Híbrido en CDMX,Nube,Arquitecto Cloud,no,600000.0,MXN,no,,presencial,mexico
+jooble457,https://mx.jooble.org/away/8396869631937836015,jooble,2026-12-11,Ingeniero en Redes,Redes,Ingeniero de Redes,no,264000.0,MXN,no,,presencial,mexico
+jooble458,https://mx.jooble.org/jdp/-4259375202770422940,jooble,2026-12-11,Product Support Engineer - Cloud Security,Seguridad,Analista de Ciberseguridad,no,348370.0,MXN,no,,presencial,mexico
+jooble459,https://mx.jooble.org/jdp/2521668113995655478,jooble,2026-12-11,Senior Infrastructure Engineer,Nube,Administrador de Sistemas,no,192500.0,MXN,no,,presencial,mexico
+jooble460,https://mx.jooble.org/jdp/-366125084720897750,jooble,2026-12-11,Senior Infrastructure Engineer,Nube,Administrador de Sistemas,no,759200.0,MXN,no,,presencial,mexico
+jooble461,https://mx.jooble.org/jdp/-3519186035517820866,jooble,2026-12-11,Ingeniero de Redes IP | Ciudad de México,Redes,Ingeniero de Redes,no,360000.0,MXN,no,,presencial,mexico
+jooble462,https://mx.jooble.org/jdp/4923332052598288073,jooble,2026-12-11,Ingeniero Senior de Redes Seguras | Modalidad Híbrida,Redes,Ingeniero de Redes,no,324012.0,MXN,no,,presencial,mexico
+jooble463,https://mx.jooble.org/jdp/1198886444407716504,jooble,2026-12-11,Database Infrastructure Specialist,Datos,Administrador de Bases de Datos,no,270000.0,MXN,no,,presencial,mexico
+jooble464,https://mx.jooble.org/jdp/8072362755864197893,jooble,2026-12-11,Network engineer,Datos,Administrador de Bases de Datos,no,360000.0,MXN,no,,presencial,mexico
+jooble465,https://mx.jooble.org/jdp/810740021904855459,jooble,2026-12-11,Data Engineer Azure Databricks - ETL Automation Specialist,Datos,Ingeniero de Datos,no,432000.0,MXN,no,,presencial,mexico
+jooble466,https://mx.jooble.org/jdp/4745117628980227538,jooble,2026-12-11,Mid-Senior Full-Stack & Cloud Infrastructure Engineer,Datos,Administrador de Bases de Datos,no,225696.0,MXN,no,,presencial,mexico
+jooble467,https://mx.jooble.org/jdp/-3024639594443246091,jooble,2026-12-11,Global Payments Data Optimization Analyst,Datos,Analista de Datos,no,225696.0,MXN,no,,presencial,mexico
+jooble468,https://mx.jooble.org/jdp/-6795610935548929205,jooble,2026-12-11,Data Quality & Insights Analyst - Hybrid CDMX,Datos,Analista de Datos,no,225696.0,MXN,no,,presencial,mexico
+jooble469,https://mx.jooble.org/jdp/-6373592114967886935,jooble,2026-12-11,Remote Tech Consultant: Data & Automation Specialist,Software,Desarrollador Backend,no,225696.0,MXN,no,,remoto,mexico
+jooble470,https://mx.jooble.org/jdp/770870514859051257,jooble,2026-12-11,Data Analyst/BI and Database Administration / Analista de datos/BI,Datos,Analista de Datos,no,288000.0,MXN,no,,presencial,mexico
+jooble471,https://mx.jooble.org/away/2263035932964037328,jooble,2026-12-11,Analista BI,Datos,Analista de Datos,no,276000.0,MXN,no,,presencial,mexico
+jooble472,https://mx.jooble.org/away/4519477042073488027,jooble,2026-12-11,Analista Sr. De BI Home Office,Datos,Analista de Datos,no,240000.0,MXN,no,,remoto,mexico
+jooble473,https://mx.jooble.org/away/-5184697459867051040,jooble,2026-12-11,Analista de Datos People Analytics,Datos,Analista de Datos,no,2808000.0,MXN,no,,presencial,mexico
+jooble474,https://mx.jooble.org/jdp/8169843371746173625,jooble,2026-12-11,Credit & Collections Business Intelligence Analyst,Datos,Analista de Business Intelligence,no,225696.0,MXN,no,,presencial,mexico
+jooble475,https://mx.jooble.org/away/-627879422334522291,jooble,2026-12-11,Analista de Producto Digital UX App de salud,Software,Diseñador UX/UI,no,180000.0,MXN,no,,presencial,mexico
+jooble476,https://mx.jooble.org/jdp/-8385472561757138670,jooble,2026-12-11,Analista de Datos Senior,Datos,Analista de Datos,no,390000.0,MXN,no,,presencial,mexico
+jooble477,https://mx.jooble.org/jdp/4648369352150257265,jooble,2026-12-11,"Analista de Datos-Atizapán, Lago Esmeralda",Datos,Analista de Datos,no,240000.0,MXN,no,,presencial,mexico
+jooble478,https://mx.jooble.org/jdp/-127126546450727313,jooble,2026-12-11,GRC Analyst,Seguridad,Analista de Ciberseguridad,no,4212000.0,MXN,no,,presencial,mexico
+jooble479,https://mx.jooble.org/jdp/7059374623691741804,jooble,2026-12-11,Ingeniero de BI,Datos,Analista de Business Intelligence,no,420000.0,MXN,no,,presencial,mexico
+jooble480,https://mx.jooble.org/jdp/8555952730203199022,jooble,2026-12-11,Ingeniero de Analytics y Modelado de Datos,Datos,Ingeniero de Datos,no,225696.0,MXN,no,,presencial,mexico
+jooble481,https://mx.jooble.org/jdp/958248189482790532,jooble,2026-12-11,Analista Senior de Riesgo Operacional con IA/ML y BI,Datos,Científico de Datos,no,372000.0,MXN,sí,ia,presencial,mexico
+jooble482,https://mx.jooble.org/jdp/6153635665761708040,jooble,2026-12-11,"Especialista de Datos Post-Trade: Análisis, BI y Reportes",Datos,Analista de Datos,no,225696.0,MXN,no,,presencial,mexico
+jooble483,https://mx.jooble.org/jdp/4654922799256729659,jooble,2026-12-11,Analista Customer Insights,Datos,Analista de Datos,no,64060.0,MXN,no,,presencial,mexico
+jooble484,https://mx.jooble.org/away/7811883135066535918,jooble,2026-12-11,Webmaster Informatica Desarollador Web Conocimiento informática básicos,Software,Desarrollador Web,no,120000.0,MXN,no,,presencial,mexico
+jooble485,https://mx.jooble.org/jdp/-4930799763704452355,jooble,2026-12-11,AI-Native Web Platform Engineer - Edge & Agents,Nube,Ingeniero de Plataforma,no,600000.0,MXN,sí,ai,presencial,mexico
+jooble486,https://mx.jooble.org/jdp/164007677555189605,jooble,2026-12-11,Programador Web Junior,Software,Desarrollador Web,no,216000.0,MXN,no,,presencial,mexico
+jooble487,https://mx.jooble.org/away/-5334179460903016708,jooble,2026-12-11,Programador Web Experiencia en Inmobiliarias,Software,Desarrollador Frontend,no,192000.0,MXN,no,,presencial,mexico
+jooble488,https://mx.jooble.org/jdp/-8195684656403133531,jooble,2026-12-11,Desarrollador web en CRO E-commerce,Software,Desarrollador Web,no,660000.0,MXN,no,,presencial,mexico
+jooble489,https://mx.jooble.org/jdp/7870246462445901126,jooble,2026-12-11,DESARROLLADOR WEB NET JUNIOR TRAINEE,Datos,Administrador de Bases de Datos,no,144000.0,MXN,no,,presencial,mexico
+jooble490,https://mx.jooble.org/away/5506777447838748743,jooble,2026-12-11,Desarrollador Web Corporativo Cobama,Software,Desarrollador Backend,no,324000.0,MXN,no,,presencial,mexico
+jooble491,https://mx.jooble.org/away/3243562858261495484,jooble,2026-12-11,Desarrollador Web,Software,Desarrollador Web,no,420000.0,MXN,no,,presencial,mexico
+jooble492,https://mx.jooble.org/away/-1842040558857055721,jooble,2026-12-11,Desarrollador Web,Software,Desarrollador Web,no,192000.0,MXN,no,,presencial,mexico
+jooble493,https://mx.jooble.org/away/-5034957543561250795,jooble,2026-12-11,Analista Programador Sharepoint,Software,Ingeniero de Software,no,204000.0,MXN,no,,presencial,mexico
+jooble494,https://mx.jooble.org/jdp/3308005728719217957,jooble,2026-12-11,Database Engineer,Datos,Administrador de Bases de Datos,no,73000.0,MXN,no,,presencial,mexico
+jooble495,https://mx.jooble.org/away/-4565361727836714589,jooble,2026-12-11,FullStack .Net Presencial,Software,Desarrollador Backend,no,420000.0,MXN,no,,presencial,mexico
+jooble496,https://mx.jooble.org/away/4931442510300299265,jooble,2026-12-11,"Desarrollador Sr con Angular, .NET y Oracle",Software,Ingeniero de Software,no,648000.0,MXN,no,,presencial,mexico
+jooble497,https://mx.jooble.org/jdp/4170326997529570908,jooble,2026-12-11,Especialista de Soporte a Desarrollo .NET,Nube,Administrador de Sistemas,no,228000.0,MXN,no,,presencial,mexico
+jooble498,https://mx.jooble.org/jdp/-5757417976816616030,jooble,2026-12-11,Desarrollador(a) .NET Core (ASP.NET Core MVC + Telerik),Software,Desarrollador Backend,no,300000.0,MXN,no,,presencial,mexico
+jooble499,https://mx.jooble.org/jdp/7916989915620536556,jooble,2026-12-11,Full Stack Developer C NET,Software,Desarrollador Full Stack,no,378000.0,MXN,no,,remoto,mexico
+jooble500,https://mx.jooble.org/jdp/698025001841613021,jooble,2026-12-11,Microsoft Full Stack Engineer,Software,Desarrollador Backend,no,80000.0,MXN,no,,presencial,mexico
+jooble501,https://mx.jooble.org/away/-5467000689146421589,jooble,2026-12-11,Desarrollador Full Stack .NET,Software,Desarrollador Full Stack,no,300000.0,MXN,sí,inteligencia artificial,presencial,mexico
+jooble502,https://mx.jooble.org/jdp/5183752582879221125,jooble,2026-12-11,.NET / Cloud,Software,Desarrollador Backend,no,156171.0,MXN,no,,presencial,mexico
+jooble503,https://mx.jooble.org/jdp/7256973135559583275,jooble,2026-12-11,Remote AI Full-Stack Engineer for Azure‐Powered Apps,Software,Desarrollador Full Stack,no,216320.0,MXN,sí,ai,remoto,mexico
+jooble504,https://mx.jooble.org/jdp/7183021003161008725,jooble,2026-12-11,Prácticas Remotas en Desarrollo de Software Full Stack,Datos,Administrador de Bases de Datos,no,225696.0,MXN,no,,presencial,mexico
+jooble505,https://mx.jooble.org/jdp/-3368981366786777862,jooble,2026-12-11,DevOps / Reliability Engineer,Nube,Ingeniero DevOps,no,36000.0,MXN,no,,presencial,mexico
+jooble506,https://mx.jooble.org/jdp/3169842377843030778,jooble,2026-12-11,Analista de Pruebas,Software,Ingeniero de Pruebas y QA,no,306000.0,MXN,no,,presencial,mexico
+jooble507,https://mx.jooble.org/away/-4180814749328569940,jooble,2026-12-11,Qa Tester Beta,Software,Ingeniero de Pruebas y QA,no,48000.0,MXN,no,,presencial,mexico
+jooble508,https://mx.jooble.org/jdp/3055770732305249931,jooble,2026-12-11,Becario (a) Tester Aplicaciones Moviles,Software,Ingeniero de Pruebas y QA,no,96000.0,MXN,no,,presencial,mexico
+jooble509,https://mx.jooble.org/jdp/-2560071694319415968,jooble,2026-12-11,Tester Semisenior,Software,Ingeniero de Pruebas y QA,no,390000.0,MXN,no,,presencial,mexico
+jooble510,https://mx.jooble.org/jdp/3267351243725239106,jooble,2026-12-11,Tester Manual,Software,Ingeniero de Pruebas y QA,no,601918.0,MXN,no,,presencial,mexico
+jooble511,https://mx.jooble.org/away/-5571851605074883422,jooble,2026-12-11,Software tester Mid Presencial Santa Fe Cdmx,Software,Ingeniero de Pruebas y QA,no,336000.0,MXN,no,,presencial,mexico
+jooble512,https://mx.jooble.org/jdp/-3172815890659950081,jooble,2026-12-11,Tester QA Automatizado / Funcional,Software,Ingeniero de Pruebas y QA,no,480000.0,MXN,no,,presencial,mexico
+jooble513,https://mx.jooble.org/away/-297035018181200883,jooble,2026-12-11,Tester Jr,Software,Ingeniero de Pruebas y QA,no,180000.0,MXN,no,,presencial,mexico
+jooble514,https://mx.jooble.org/jdp/-1460483568305330,jooble,2026-12-11,Tester Jr. QA,Software,Ingeniero de Pruebas y QA,no,174000.0,MXN,no,,presencial,mexico
+jooble515,https://mx.jooble.org/away/-3085299441704701724,jooble,2026-12-11,Becario a Tester QA para WEB,Datos,Científico de Datos,no,96000.0,MXN,sí,"ciencia de datos, ia",presencial,mexico
+jooble516,https://mx.jooble.org/away/2120559583465305682,jooble,2026-12-11,Tester QA Vacante Hibrida,Software,Ingeniero de Pruebas y QA,no,264000.0,MXN,no,,presencial,mexico
+jooble517,https://mx.jooble.org/away/-1849108676886448995,jooble,2026-12-11,Analista tester,Software,Ingeniero de Pruebas y QA,no,180000.0,MXN,no,,presencial,mexico
+jooble518,https://mx.jooble.org/jdp/2580372678483838588,jooble,2026-12-11,Becario (a) QA Tester Backend,Software,Desarrollador Backend,no,96000.0,MXN,no,,presencial,mexico
+jooble519,https://mx.jooble.org/jdp/7027395609136657686,jooble,2026-12-11,Tester/MacStore,Software,Ingeniero de Pruebas y QA,no,312000.0,MXN,no,,presencial,mexico
+jooble520,https://mx.jooble.org/jdp/302124457299716058,jooble,2026-12-11,Becario (a) Tester Frontend / Turno Vespertino,Software,Desarrollador Frontend,no,96000.0,MXN,no,,presencial,mexico
+jooble521,https://mx.jooble.org/jdp/-7916368728188519236,jooble,2026-12-11,Becario Tester iOS,Software,Ingeniero de Pruebas y QA,no,96000.0,MXN,no,,presencial,mexico
+jooble522,https://mx.jooble.org/jdp/-7870664143756945957,jooble,2026-12-11,Becario (a) Tester IOS,Software,Ingeniero de Pruebas y QA,no,96000.0,MXN,no,,presencial,mexico
+jooble523,https://mx.jooble.org/jdp/3366756964178511360,jooble,2026-12-11,Sysadmin - DataOps,Datos,Ingeniero de Datos,no,420000.0,MXN,no,,presencial,mexico
+jooble524,https://mx.jooble.org/jdp/-4546484733807811363,jooble,2026-12-11,Sysadmin Linux,Nube,Administrador de Sistemas,no,540000.0,MXN,no,,presencial,mexico
+jooble525,https://mx.jooble.org/jdp/-6380973581529499210,jooble,2026-12-11,SysAdmin Microsoft,Nube,Administrador de Sistemas,no,450000.0,MXN,no,,presencial,mexico
+jooble526,https://mx.jooble.org/jdp/8401222685345484687,jooble,2026-12-11,Administrador de Redes IP Junior | CDMX,Redes,Ingeniero de Redes,no,234000.0,MXN,no,,presencial,mexico
+jooble527,https://mx.jooble.org/jdp/4548956397973278637,jooble,2026-12-11,Administrador de Servidores Linux | $45K-$70K MXN,Nube,Administrador de Sistemas,no,540000.0,MXN,no,,presencial,mexico
+jooble528,https://mx.jooble.org/away/-1051192444852485147,jooble,2026-12-11,Arquitecto de seguridad de redes Jr Ciberseguridad,Seguridad,Analista de Ciberseguridad,no,384000.0,MXN,no,,presencial,mexico
+jooble529,https://mx.jooble.org/away/2711939271630773857,jooble,2026-12-11,Administrador de Redes MacStore Corporativo,Redes,Ingeniero de Redes,no,282000.0,MXN,no,,presencial,mexico
+jooble530,https://mx.jooble.org/jdp/-5080985060685595223,jooble,2026-12-11,Systems Network Administrator,Redes,Ingeniero de Redes,no,504000.0,MXN,no,,presencial,mexico
+jooble531,https://mx.jooble.org/jdp/-5534895338162093434,jooble,2026-12-11,Especialista en campañas redes resultados comprobados,Redes,Ingeniero de Redes,no,180000.0,MXN,no,,presencial,mexico
+jooble532,https://mx.jooble.org/jdp/5780515713398773526,jooble,2026-12-11,Ingeniero Linux - Open Source Jr,Nube,Administrador de Sistemas,no,186000.0,MXN,no,,presencial,mexico
+jooble533,https://mx.jooble.org/away/-6583498426590382631,jooble,2026-12-11,Gestor de Redes Sociales,Redes,Ingeniero de Redes,no,120000.0,MXN,no,,presencial,mexico
+jooble534,https://mx.jooble.org/jdp/4785285576801609779,jooble,2026-12-11,Especialista redes seguridad NAC HPE Aruba ClearPass,Redes,Ingeniero de Redes,no,600000.0,MXN,no,,presencial,mexico
+jooble535,https://mx.jooble.org/jdp/-7352611588476133823,jooble,2026-12-11,IT Operations Lead: Systems Admin & Support,Nube,Administrador de Sistemas,no,225696.0,MXN,no,,presencial,mexico
+jooble536,https://mx.jooble.org/jdp/-3484262012767517646,jooble,2026-12-11,Ingeniero Linux Jr. | Especialista en Tecnologías Open Source,Nube,Administrador de Sistemas,no,186000.0,MXN,no,,presencial,mexico
+jooble537,https://mx.jooble.org/away/4400159787845448322,jooble,2026-12-11,"Editora de Fotos,videos y Gestora de Redes Sociales. con experiencia.",Redes,Ingeniero de Redes,no,132000.0,MXN,no,,presencial,mexico
+jooble538,https://mx.jooble.org/jdp/-9038530039737365094,jooble,2026-12-11,Administrador de Servidores Windows y Nube,Nube,Administrador de Sistemas,no,75000.0,MXN,no,,presencial,mexico
+jooble539,https://mx.jooble.org/jdp/-3491605189173016427,jooble,2026-12-11,Desarrollador de Apps iOS | Crea Experiencias Móviles,Software,Desarrollador Móvil,no,390000.0,MXN,no,,presencial,mexico
+jooble540,https://mx.jooble.org/jdp/-5367456395290560253,jooble,2026-12-11,Desarrollador Android Kotlin | Crea Apps Móviles,Software,Desarrollador Móvil,no,360000.0,MXN,no,,presencial,mexico
+jooble541,https://mx.jooble.org/away/1692249266197620326,jooble,2026-12-11,Ingeniero de Software Senior Bilinge,Software,Ingeniero de Software,no,660000.0,MXN,no,,presencial,mexico
+jooble542,https://mx.jooble.org/jdp/8134058542904805809,jooble,2026-12-11,Arquitecto de software,Software,Arquitecto de Software,no,402000.0,MXN,no,,presencial,mexico
+jooble543,https://mx.jooble.org/away/3776728447792904128,jooble,2026-12-11,Ingeniero de Desarrollo de Software Full Stack Tiempo completo,Software,Desarrollador Backend,no,120000.0,MXN,no,,presencial,mexico
+jooble544,https://mx.jooble.org/jdp/7866209420515150545,jooble,2026-12-11,Arquitecto de Software,Software,Arquitecto de Software,no,840000.0,MXN,no,,presencial,mexico
+jooble545,https://mx.jooble.org/jdp/5329137776892020690,jooble,2026-12-11,SPEI Software Lead _ Openbank México,Software,Desarrollador Backend,no,1636247.0,MXN,no,,presencial,mexico
+jooble546,https://mx.jooble.org/jdp/44398303904016686,jooble,2026-12-11,Application Support Specialist,Nube,Administrador de Sistemas,no,1579320.0,MXN,no,,presencial,mexico
+jooble547,https://mx.jooble.org/away/6760000027849939065,jooble,2026-12-11,Ingeniero a En Telecomunicaciones,Nube,Administrador de Sistemas,no,348000.0,MXN,no,,presencial,mexico
+jooble548,https://mx.jooble.org/away/-2638153054769683907,jooble,2026-12-11,Ingenieros Negociación con Proveedores Telecomunicaciones,Redes,Ingeniero de Telecomunicaciones,no,300000.0,MXN,no,,presencial,mexico
+jooble549,https://mx.jooble.org/away/6960025795418768040,jooble,2026-12-11,Ingeniero en telecomunicaciones. tiempo completo,Redes,Ingeniero de Redes,no,120000.0,MXN,no,,presencial,mexico
+jooble550,https://mx.jooble.org/jdp/4358269940837796411,jooble,2026-12-11,Ingeniero de Back Office (Telecomunicaciones),Redes,Ingeniero de Redes,no,318000.0,MXN,no,,presencial,mexico
+jooble551,https://mx.jooble.org/away/-2723764096593480553,jooble,2026-12-11,Empalmador de Fibra Óptica Fibra Óptica Telecomunicaciones,Redes,Ingeniero de Redes,no,132000.0,MXN,no,,presencial,mexico
+jooble552,https://mx.jooble.org/away/-6756715515252415849,jooble,2026-12-11,Técnico instalador Telecomunicaciones,Redes,Ingeniero de Telecomunicaciones,no,156000.0,MXN,no,,presencial,mexico
+jooble553,https://mx.jooble.org/away/-6559795636085117936,jooble,2026-12-11,Técnico Instalador Fibra Óptica izzi Telecom,Redes,Ingeniero de Telecomunicaciones,no,114000.0,MXN,no,,presencial,mexico
+jooble554,https://mx.jooble.org/jdp/-4662530317374302459,jooble,2026-12-11,Senior MLOps Engineer,Nube,Ingeniero MLOps,si,153850.0,MXN,sí,"machine learning, ai, nlp",presencial,mexico
+jooble555,https://mx.jooble.org/jdp/7407946351002910194,jooble,2026-12-11,Senior ML Engineer,Datos,Ingeniero de Machine Learning,no,374400.0,MXN,sí,machine learning,presencial,mexico
+jooble556,https://mx.jooble.org/jdp/7070525825399151413,jooble,2026-12-11,Senior ML Engineer: Scale & Govern AI Platforms (Remote),Datos,Ingeniero de Machine Learning,no,225696.0,MXN,sí,ai,remoto,mexico
+jooble557,https://mx.jooble.org/jdp/3777551329892924302,jooble,2026-12-11,AI Context Engineer,Software,Ingeniero NLP y LLM,si,50892.0,MXN,sí,ai,presencial,mexico
+jooble558,https://mx.jooble.org/jdp/1455611586231441198,jooble,2026-12-11,IA Engineer,Software,Ingeniero NLP y LLM,si,348000.0,MXN,sí,"inteligencia artificial, ia",presencial,mexico
+jooble559,https://mx.jooble.org/jdp/-7387126716510650110,jooble,2026-12-11,Senior Microsoft 365 & Copilot Engineer (AvePoint),Software,Ingeniero NLP y LLM,si,759200.0,MXN,sí,copilot,presencial,mexico
+jooble560,https://mx.jooble.org/jdp/6756785974887619714,jooble,2026-12-11,Identity Engineer Sr.,Seguridad,Analista de Ciberseguridad,no,840000.0,MXN,no,,presencial,mexico
+jooble561,https://mx.jooble.org/jdp/-4008028684414993895,jooble,2026-12-11,PAM CYBERARK ENGINEER- SDS QRO,Seguridad,Especialista IAM y PAM,no,1575837.0,MXN,no,,presencial,mexico
+jooble562,https://mx.jooble.org/jdp/-3679158171426761684,jooble,2026-12-11,Kafka Platform Engineer,Nube,Ingeniero de Plataforma,no,1701440.0,MXN,sí,ai,remoto,mexico
+jooble563,https://mx.jooble.org/jdp/-9050171767049321244,jooble,2026-12-11,Ingeniero/a de IA: Crea Soluciones Inteligentes,Software,Ingeniero NLP y LLM,si,348000.0,MXN,sí,"inteligencia artificial, ia",presencial,mexico
+jooble564,https://mx.jooble.org/jdp/-9004966474975446667,jooble,2026-12-11,"Wonderful - Forward Deployed Engineer (Monterrey, MX)",Software,Desarrollador Backend,no,486240.0,MXN,no,,remoto,mexico
+jooble565,https://mx.jooble.org/jdp/-5777404940756544444,jooble,2026-12-11,Llm - Gen Ai Engineers,Software,Ingeniero NLP y LLM,si,540000.0,MXN,sí,"inteligencia artificial, ia generativa, ia, ai, llm",presencial,mexico
+jooble566,https://mx.jooble.org/jdp/2742695542487387111,jooble,2026-12-11,Senior Payments Platform Engineer | RPG & ISO 8583,Software,Desarrollador Backend,no,102996.0,MXN,no,,presencial,mexico
+jooble567,https://mx.jooble.org/jdp/8815098966390445950,jooble,2026-12-11,Senior Observability Engineer,Nube,Arquitecto Cloud,no,534663.0,MXN,no,,presencial,mexico
+jooble568,https://mx.jooble.org/jdp/-5975918563517568579,jooble,2026-12-11,Senior Data Product Engineer - Remote & AI-Powered,Datos,Ingeniero de Datos,no,225696.0,MXN,sí,ai,remoto,mexico
+jooble569,https://mx.jooble.org/jdp/3683803862826331398,jooble,2026-12-11,Data Engineer/Data Analyst Semi Sr Bilingüe,Datos,Ingeniero de Datos,no,390000.0,MXN,no,,presencial,mexico
+jooble570,https://mx.jooble.org/jdp/6535397173930582672,jooble,2026-12-11,"Senior Product Engineer - Gpu Server Platforms (Ciudad Juarez, México)",Nube,Administrador de Sistemas,no,336733.0,MXN,sí,ai,presencial,mexico
+jooble571,https://mx.jooble.org/jdp/4973131949624681542,jooble,2026-12-11,INGENIERO DE APLICACIONES,Nube,Administrador de Sistemas,no,1486464.0,MXN,no,,presencial,mexico
+jooble572,https://mx.jooble.org/jdp/342318327370355411,jooble,2026-12-11,INGENIERO DE APLICACIONES,Nube,Administrador de Sistemas,no,1480800.0,MXN,no,,presencial,mexico
+jooble573,https://mx.jooble.org/jdp/3289343747279334124,jooble,2026-12-11,Quality Engineer ( Automotive experience ),Software,Ingeniero de Pruebas y QA,no,231566.0,MXN,no,,presencial,mexico
+jooble574,https://mx.jooble.org/jdp/4093630850894220423,jooble,2026-12-11,Supplier Quality Engineer,Software,Ingeniero de Pruebas y QA,no,1185996.0,MXN,no,,presencial,mexico
+jooble575,https://mx.jooble.org/jdp/1717225968528022704,jooble,2026-12-11,Quality Engineer: Drive QMS Excellence & Lean Solutions,Software,Ingeniero de Pruebas y QA,no,109200.0,MXN,no,,presencial,mexico
+jooble576,https://mx.jooble.org/jdp/8212519054011292714,jooble,2026-12-11,SENIOR QUALITY ENGINEER,Software,Ingeniero de Pruebas y QA,no,4214080.0,MXN,no,,presencial,mexico
+jooble577,https://mx.jooble.org/jdp/-1411648687145956921,jooble,2026-12-11,Ingeniero de Aplicaciones / Sales Support,Nube,Administrador de Sistemas,no,360000.0,MXN,no,,presencial,mexico
+jooble578,https://mx.jooble.org/jdp/-5966774149472663927,jooble,2026-12-11,QA Engineer Mid,Software,Desarrollador Backend,no,540000.0,MXN,sí,ia,presencial,mexico
+jooble579,https://mx.jooble.org/jdp/5726099107597276684,jooble,2026-12-11,Quality Engineer I: Drive Product and Process Quality,Software,Ingeniero de Pruebas y QA,no,108012.0,MXN,no,,presencial,mexico
+jooble580,https://mx.jooble.org/jdp/-717035777865851052,jooble,2026-12-11,Remote Browser Security & Device Intelligence Engineer,Software,Desarrollador Backend,no,225696.0,MXN,sí,"data science, ai",remoto,mexico
+jooble581,https://mx.jooble.org/jdp/7663688101345844217,jooble,2026-12-11,Security Engineer Sr.,Seguridad,Analista de Ciberseguridad,no,840000.0,MXN,no,,presencial,mexico
+jooble582,https://mx.jooble.org/away/1209068886177118593,jooble,2026-12-11,Analista o Ingeniero de Seguridad de la Información Presencial,Seguridad,Analista de Ciberseguridad,no,4643226.0,MXN,no,,presencial,mexico
+jooble583,https://mx.jooble.org/away/-8852108793459071416,jooble,2026-12-11,Ingeniero en Seguridad de Redes Sr,Redes,Ingeniero de Redes,no,420000.0,MXN,no,,presencial,mexico
+jooble584,https://mx.jooble.org/jdp/-868038894545252516,jooble,2026-12-11,"Manager, Application Security / DevSecOps Engineer",Nube,Ingeniero DevOps,no,1230000.0,MXN,no,,presencial,mexico
+jooble585,https://mx.jooble.org/jdp/7302140877463184939,jooble,2026-12-11,Ingeniero(a) de Seguridad (20014548),Seguridad,Analista de Ciberseguridad,no,2079729.6,MXN,no,,presencial,mexico
+jooble586,https://mx.jooble.org/jdp/5117967652127281621,jooble,2026-12-11,Remote Mexican Spanish Expert - AI Prompts & Review,Software,Desarrollador Backend,no,63440.0,MXN,sí,"prompts, ai",remoto,mexico
+jooble587,https://mx.jooble.org/jdp/-6287525440091683506,jooble,2026-12-11,Ingeniero de Soporte e Infraestructura de Redes,Nube,Administrador de Sistemas,no,225696.0,MXN,no,,presencial,mexico
+jooble588,https://mx.jooble.org/jdp/3519043287329283041,jooble,2026-12-11,Especialista en Soporte TI y Seguridad de Redes,Nube,Administrador de Sistemas,no,324012.0,MXN,no,,presencial,mexico
+jooble589,https://mx.jooble.org/jdp/6112773418198852162,jooble,2026-12-11,Consultor TI - REDES,Redes,Ingeniero de Redes,no,132000.0,MXN,no,,presencial,mexico
+jooble590,https://mx.jooble.org/jdp/-1566881674025726711,jooble,2026-12-11,Ingeniero de Redes Nivel 3,Redes,Ingeniero de Redes,no,63500.0,MXN,no,,remoto,mexico
+jooble591,https://mx.jooble.org/away/-6556704453250321562,jooble,2026-12-11,Gestor de Red,Redes,Ingeniero de Redes,no,113412.0,MXN,no,,presencial,mexico
+jooble592,https://mx.jooble.org/away/3979575718651687483,jooble,2026-12-11,Ejecutivo de atención a cliente digital Redes sociales I portal empresarial,Redes,Ingeniero de Redes,no,144000.0,MXN,no,,presencial,mexico
+jooble593,https://mx.jooble.org/jdp/4556596708541682144,jooble,2026-12-11,Ingeniero en soporte y redes,Nube,Administrador de Sistemas,no,162000.0,MXN,no,,presencial,mexico
+jooble594,https://mx.jooble.org/jdp/-6683490591141645520,jooble,2026-12-11,Consultor TI en Redes - Híbrido 60% presencial,Redes,Ingeniero de Redes,no,132000.0,MXN,no,,presencial,mexico
+jooble595,https://mx.jooble.org/away/-7806193128016968174,jooble,2026-12-11,"Creador de contenido gráfico y audiovisual para Redes sociales remoto, creativo que siga tendencia.",Redes,Ingeniero de Redes,no,168000.0,MXN,no,,remoto,mexico
+jooble596,https://mx.jooble.org/away/4779303229683533604,jooble,2026-12-11,Creadora de Contenido para Redes Sociales Community Manager,Redes,Ingeniero de Redes,no,192000.0,MXN,no,,presencial,mexico
+jooble597,https://mx.jooble.org/away/6615257887715174119,jooble,2026-12-11,Moderador de Redes Sociales Bilinge Vespertino,Redes,Ingeniero de Redes,no,138000.0,MXN,no,,presencial,mexico
+jooble598,https://mx.jooble.org/away/-6342361684180410368,jooble,2026-12-11,Manejo de redes sociales,Redes,Ingeniero de Redes,no,144000.0,MXN,no,,remoto,mexico
+jooble599,https://mx.jooble.org/away/-3792937737521914662,jooble,2026-12-11,Redes sociales completo,Redes,Ingeniero de Redes,no,132000.0,MXN,no,,presencial,mexico
+jooble600,https://mx.jooble.org/away/4701780665000878527,jooble,2026-12-11,Redes sociales MKT Ingresos inmediatos,Datos,Administrador de Bases de Datos,no,132000.0,MXN,no,,presencial,mexico
+jooble601,https://mx.jooble.org/away/2728501738198164176,jooble,2026-12-11,Coordinador de Infraestructura de Redes Sr AIFA conocimientos de redes avanzados,Redes,Ingeniero de Redes,no,396000.0,MXN,no,,remoto,mexico
+jooble602,https://mx.jooble.org/away/-7425052399786943120,jooble,2026-12-11,Community Manager redes sociales,Redes,Ingeniero de Redes,no,180000.0,MXN,no,,presencial,mexico
+jooble603,https://mx.jooble.org/away/2365153388076272775,jooble,2026-12-11,Ingeniero de Redes Senior Especialista en Extreme Networks,Redes,Ingeniero de Redes,no,239748.0,MXN,no,,presencial,mexico
+jooble604,https://mx.jooble.org/away/4764917609006458968,jooble,2026-12-11,Especialista de ATC en Redes sociales,Redes,Ingeniero de Redes,no,231576.0,MXN,no,,presencial,mexico
+jooble605,https://mx.jooble.org/away/-5941975526747944163,jooble,2026-12-11,ATC Telefónico para redes sociales Medio tiempo de 11 a 17hrs,Redes,Ingeniero de Redes,no,96000.0,MXN,no,,presencial,mexico
+jooble606,https://mx.jooble.org/away/-4968750333341642302,jooble,2026-12-11,Moderador de Contenido para Redes Sociales,Redes,Ingeniero de Redes,no,138000.0,MXN,no,,presencial,mexico
+jooble607,https://mx.jooble.org/away/8023356113559090238,jooble,2026-12-11,ATC redes sociales Pago semanal,Redes,Ingeniero de Redes,no,144000.0,MXN,no,,presencial,mexico
+jooble608,https://mx.jooble.org/away/6183828788155910267,jooble,2026-12-11,Coordinadora de Asuntos Regulatorios Farma Red Fría y Controlados Santa Fe,Redes,Ingeniero de Redes,no,360000.0,MXN,no,,presencial,mexico
+jooble609,https://mx.jooble.org/away/7362236691276050009,jooble,2026-12-11,Especialista de Contenido y Redes Sociales Bosques de Duraznos,Redes,Ingeniero de Redes,no,192000.0,MXN,no,,presencial,mexico
+jooble610,https://mx.jooble.org/away/-6513563122602242454,jooble,2026-12-11,"técnicos viajeros redes, voz, datos y fibra optica",Redes,Ingeniero de Redes,no,168000.0,MXN,no,,presencial,mexico
+jooble611,https://mx.jooble.org/away/6035602282531227729,jooble,2026-12-11,Técnico Instalador Cableado y Redes Con experiencia,Redes,Ingeniero de Redes,no,216000.0,MXN,no,,presencial,mexico
+jooble612,https://mx.jooble.org/away/-8950025021977698923,jooble,2026-12-11,Mtk Redes sociales Ingresos inmediatos,Datos,Administrador de Bases de Datos,no,132000.0,MXN,no,,presencial,mexico
+jooble613,https://mx.jooble.org/away/-8468353897295798386,jooble,2026-12-11,Ejecutivo de Atención a Clientes en Redes Sociales Ejecutivo Telefónico de Atención a Clientes,Redes,Ingeniero de Redes,no,120000.0,MXN,no,,presencial,mexico
+jooble614,https://mx.jooble.org/away/742715991990618695,jooble,2026-12-11,Supervisor de red,Redes,Ingeniero de Redes,no,240000.0,MXN,no,,presencial,mexico
+jooble615,https://mx.jooble.org/jdp/-3573649902340285275,jooble,2026-12-11,Técnico en Redes y Soporte en Campo,Redes,Ingeniero de Redes,no,132000.0,MXN,no,,presencial,mexico
+jooble616,https://mx.jooble.org/jdp/4013132120433100180,jooble,2026-12-11,"Técnico en Videovigilancia, Accesos y Redes",Redes,Ingeniero de Redes,no,240000.0,MXN,no,,presencial,mexico
+jooble617,https://mx.jooble.org/jdp/-3111788024480109733,jooble,2026-12-11,Becario (a) UX Redes Sociales / Turno Vespertino,Redes,Ingeniero de Redes,no,96000.0,MXN,no,,presencial,mexico
+jooble618,https://mx.jooble.org/jdp/3325996861718494213,jooble,2026-12-11,Diseñador Creativo para redes sociales,Redes,Ingeniero de Redes,no,210000.0,MXN,no,,presencial,mexico
+jooble619,https://mx.jooble.org/away/-7518132973563080064,jooble,2026-12-11,Auxiliar de instalaciones de redes y fibra óptica,Redes,Ingeniero de Redes,no,144000.0,MXN,no,,presencial,mexico
+jooble620,https://mx.jooble.org/away/725519414045464848,jooble,2026-12-11,Mercadólogo a Redes Sociales,Redes,Ingeniero de Redes,no,96000.0,MXN,no,,presencial,mexico
+jooble621,https://mx.jooble.org/away/4213358524780037291,jooble,2026-12-11,Becario de Sistemas,Nube,Administrador de Sistemas,no,38400.0,MXN,no,,presencial,mexico
+jooble622,https://mx.jooble.org/jdp/-1709514980451186499,jooble,2026-12-11,Supervisor de Operaciones de Data Center,Nube,Administrador de Sistemas,no,378000.0,MXN,no,,presencial,mexico
+jooble623,https://mx.jooble.org/jdp/3491712940334801337,jooble,2026-12-11,"Technical Coordinator, Data Creators (CDMX)",Datos,Analista de Datos,no,420000.0,MXN,no,,presencial,mexico
+jooble624,https://mx.jooble.org/jdp/7337532587346802189,jooble,2026-12-11,Líder de Operaciones e Infraestructura de Data Center,Nube,Administrador de Sistemas,no,378000.0,MXN,no,,presencial,mexico
+jooble625,https://mx.jooble.org/jdp/-5349217632833549741,jooble,2026-12-11,Ingeniero de Soporte en Videovigilancia e Infraestructura TI,Nube,Administrador de Sistemas,no,225696.0,MXN,no,,presencial,mexico
+jooble626,https://mx.jooble.org/jdp/-1017480787853175791,jooble,2026-12-11,Ingeniero de Soporte en Accesos e Infraestructura TI,Nube,Administrador de Sistemas,no,225696.0,MXN,no,,presencial,mexico
+jooble627,https://mx.jooble.org/jdp/-8591650224037774276,jooble,2026-12-11,Especialista de Soporte TI | Crecimiento y Prestaciones Superiores,Nube,Administrador de Sistemas,no,318000.0,MXN,no,,presencial,mexico
+jooble628,https://mx.jooble.org/jdp/3041409649951146474,jooble,2026-12-11,LiveOps (Machine Learning) Engineer,Software,Desarrollador Backend,no,155730.0,MXN,sí,"machine learning, data science",presencial,mexico
+jooble629,https://mx.jooble.org/jdp/-2077186090969993005,jooble,2026-12-11,Machine Learning / Ai Engineer,Datos,Científico de Datos,no,48000.0,MXN,sí,"machine learning, ciencia de datos, ia, ai, llm",presencial,mexico
+jooble630,https://mx.jooble.org/jdp/-5607552187184932364,jooble,2026-12-11,IT Integration Engineer,Software,Desarrollador Backend,no,600000.0,MXN,no,,presencial,mexico
+jooble631,https://mx.jooble.org/jdp/-1557680506545343947,jooble,2026-12-11,"Workato Integration Engineer, Enterprise Automation",Software,Desarrollador Backend,no,600000.0,MXN,no,,presencial,mexico
+jooble632,https://mx.jooble.org/jdp/-6555121751041025164,jooble,2026-12-11,"Enterprise Integration Engineer, Workato & AI Automation",Software,Desarrollador Backend,no,600000.0,MXN,sí,ai,presencial,mexico
+jooble633,https://mx.jooble.org/jdp/-6569660146913439946,jooble,2026-12-11,Ingeniero NOC,Nube,Administrador de Sistemas,no,228000.0,MXN,no,,presencial,mexico
+jooble634,https://mx.jooble.org/away/3924400138126732382,jooble,2026-12-11,Ingeniero TI Area Clinica,Nube,Administrador de Sistemas,no,264000.0,MXN,no,,presencial,mexico
+jooble635,https://mx.jooble.org/away/8483991438207892246,jooble,2026-12-11,Ingeniero IT Ingeniero It,Nube,Administrador de Sistemas,no,264000.0,MXN,sí,cv,presencial,mexico
+jooble636,https://mx.jooble.org/away/1807772074026789874,jooble,2026-12-11,Ingeniero de tecnología,Nube,Administrador de Sistemas,no,198000.0,MXN,no,,presencial,mexico
+jooble637,https://mx.jooble.org/away/-8644114216647564424,jooble,2026-12-11,"Ingeniero de Preventa Conectividad Turno completo, Disponibilidad de horario.",Software,Arquitecto de Software,no,216000.0,MXN,no,,presencial,mexico
+jooble638,https://mx.jooble.org/away/-2543787390248076860,jooble,2026-12-11,Ingeniero QA Verification Products,Software,Ingeniero de Pruebas y QA,no,60000.0,MXN,no,,presencial,mexico
+jooble639,https://mx.jooble.org/jdp/-9123647250591759451,jooble,2026-12-11,Python AI Automation & Azure Integration Engineer,Software,Desarrollador Backend,no,225696.0,MXN,sí,"ia, ai, llm",presencial,mexico
+jooble640,https://mx.jooble.org/jdp/1739134748131867297,jooble,2026-12-11,Soporte A Infraestructura It,Nube,Administrador de Sistemas,no,504000.0,MXN,no,,presencial,mexico
+jooble641,https://mx.jooble.org/jdp/7807304959137286818,jooble,2026-12-11,Administrador de Infraestructura de TI,Nube,Administrador de Sistemas,no,324000.0,MXN,sí,cv,presencial,mexico
+jooble642,https://mx.jooble.org/jdp/-2823480021045284167,jooble,2026-12-11,Ingeniero de Soporte TI,Nube,Administrador de Sistemas,no,294000.0,MXN,no,,presencial,mexico
+jooble643,https://mx.jooble.org/jdp/2562004373354863245,jooble,2026-12-11,Ingeniero de Soporte TI | Infraestructura y Soluciones,Nube,Administrador de Sistemas,no,294000.0,MXN,no,,presencial,mexico
+jooble644,https://mx.jooble.org/jdp/2088868710656243418,jooble,2026-12-11,Bilingual Cybersecurity Support Engineer (Hybrid),Seguridad,Analista de Ciberseguridad,no,225696.0,MXN,no,,presencial,mexico
+jooble645,https://mx.jooble.org/jdp/1028967053747026162,jooble,2026-12-11,Soporte Empresarial TI,Nube,Administrador de Sistemas,no,138000.0,MXN,no,,presencial,mexico
+jooble646,https://mx.jooble.org/jdp/-1814811359980245625,jooble,2026-12-11,Especialista en Soporte TI Empresarial,Nube,Administrador de Sistemas,no,138000.0,MXN,no,,presencial,mexico
+jooble647,https://mx.jooble.org/jdp/-8759018589612173592,jooble,2026-12-11,Senior Enterprise Security Services Consultant,Seguridad,Analista de Ciberseguridad,no,225696.0,MXN,no,,presencial,mexico
+jooble648,https://mx.jooble.org/jdp/6259793614578567603,jooble,2026-12-11,Hybrid Tech Support Engineer - Hardware & Software,Nube,Administrador de Sistemas,no,225696.0,MXN,no,,presencial,mexico
+jooble649,https://mx.jooble.org/jdp/7932645085316737483,jooble,2026-12-11,Auxiliar en Sistemas,Nube,Administrador de Sistemas,no,144000.0,MXN,no,,presencial,mexico
+jooble650,https://mx.jooble.org/away/3569737543635407436,jooble,2026-12-11,Analista SOC Tier 2,Seguridad,Analista de Ciberseguridad,no,180000.0,MXN,no,,presencial,mexico
+jooble651,https://mx.jooble.org/away/1990968839201584773,jooble,2026-12-11,Analista SOC N2,Seguridad,Analista de Ciberseguridad,no,240000.0,MXN,no,,presencial,mexico
+jooble652,https://mx.jooble.org/jdp/-477057212684624910,jooble,2026-12-11,Senior Security Analyst for Security Operations Center (SOC),Seguridad,Analista de Ciberseguridad,no,1456000.0,MXN,no,,presencial,mexico
+jooble653,https://mx.jooble.org/jdp/8273618303612546518,jooble,2026-12-11,Analista Sr. de Base de datos,Datos,Administrador de Bases de Datos,no,324012.0,MXN,no,,presencial,mexico
+jooble654,https://mx.jooble.org/away/3448713414182710998,jooble,2026-12-11,Analista de Bases de Datos,Datos,Administrador de Bases de Datos,no,156852.0,MXN,no,,presencial,mexico
+jooble655,https://mx.jooble.org/away/-5596312493794920656,jooble,2026-12-11,ANALISTA DE DATOS JR EXP EN PEOPLE ANALYTICS,Datos,Analista de Datos,no,216000.0,MXN,no,,presencial,mexico
+jooble656,https://mx.jooble.org/jdp/-8572472486237141946,jooble,2026-12-11,Ingeniero de Preventa de Ciberseguridad - Sector Gobierno,Software,Arquitecto de Software,no,480000.0,MXN,no,,presencial,mexico
+jooble657,https://mx.jooble.org/jdp/-464134187984088599,jooble,2026-12-11,Líder de Ciberseguridad y Protección de Datos,Seguridad,Analista de Ciberseguridad,no,225696.0,MXN,no,,presencial,mexico
+jooble658,https://mx.jooble.org/jdp/-6195172217416318321,jooble,2026-12-11,Ing. en Ciberseguridad,Seguridad,Analista de Ciberseguridad,no,228000.0,MXN,no,,presencial,mexico
+jooble659,https://mx.jooble.org/away/6638345539425199802,jooble,2026-12-11,Especialista en Ciberseguridad,Seguridad,Analista de Ciberseguridad,no,360000.0,MXN,no,,presencial,mexico
+jooble660,https://mx.jooble.org/away/-8253726257575763559,jooble,2026-12-11,Especialista en Respuesta a Incidentes de Ciberseguridad,Seguridad,Analista de Ciberseguridad,no,600000.0,MXN,no,,remoto,mexico
+jooble661,https://mx.jooble.org/jdp/-850275021522907333,jooble,2026-12-11,Seguridad de la información Jr,Seguridad,Analista de Ciberseguridad,no,138000.0,MXN,no,,presencial,mexico
+jooble662,https://mx.jooble.org/away/-1818208433121024578,jooble,2026-12-11,Analista Línea 1 Ciberseguridad 7x24,Seguridad,Analista de Ciberseguridad,no,192000.0,MXN,no,,presencial,mexico
+jooble663,https://mx.jooble.org/jdp/-4556239567194693435,jooble,2026-12-11,Especialista Jr. en Ciberseguridad y Accesos Privilegiados,Seguridad,Analista de Ciberseguridad,no,378000.0,MXN,no,,presencial,mexico
+jooble664,https://mx.jooble.org/jdp/-868855936945908460,jooble,2026-12-11,Ing. en ciberseguridad (Cibercorp),Seguridad,Analista de Ciberseguridad,no,216000.0,MXN,no,,presencial,mexico
+jooble665,https://mx.jooble.org/away/-7737297564940521387,jooble,2026-12-11,Auxiliar de Infraestructura y Ciberseguridad TI,Seguridad,Analista de Ciberseguridad,no,168000.0,MXN,no,,presencial,mexico
+jooble666,https://mx.jooble.org/jdp/5351344018147310032,jooble,2026-12-11,Líder de Entrega de Proyectos de Infraestructura TI,Nube,Administrador de Sistemas,no,225696.0,MXN,no,,presencial,mexico
+jooble667,https://mx.jooble.org/away/3917225392077264847,jooble,2026-12-11,Especialista de ciberseguridad Sistemas,Seguridad,Analista de Ciberseguridad,no,300000.0,MXN,no,,presencial,mexico
+jooble668,https://mx.jooble.org/jdp/4877973107787808627,jooble,2026-12-11,Especialista de Seguridad de Riesgos,Seguridad,Analista de Ciberseguridad,no,408000.0,MXN,no,,presencial,mexico
+jooble669,https://mx.jooble.org/away/-4613040666928015241,jooble,2026-12-11,Becario Ciberseguridad Soc Nivel 1 WTC México Benito Juárez,Seguridad,Analista de Ciberseguridad,no,96000.0,MXN,no,,presencial,mexico
+jooble670,https://mx.jooble.org/jdp/7590926311726749009,jooble,2026-12-11,Especialista Senior en Ciberseguridad Industrial OT,Seguridad,Analista de Ciberseguridad,no,62443.0,MXN,no,,presencial,mexico
+jooble671,https://mx.jooble.org/away/-4169703992219450256,jooble,2026-12-11,"Desarrolladores de Software y Especialistas en Nube, Seguridad y Datos",Software,Desarrollador Backend,no,240000.0,MXN,no,,presencial,mexico
+jooble672,https://mx.jooble.org/away/3282036105956979657,jooble,2026-12-11,Líder Académico de Ciberseguridad,Seguridad,Analista de Ciberseguridad,no,360000.0,MXN,no,,presencial,mexico
+jooble673,https://mx.jooble.org/away/-7627616417651789946,jooble,2026-12-11,Analista Jr de Ciberseguridad,Seguridad,Analista de Ciberseguridad,no,324000.0,MXN,no,,presencial,mexico
+jooble674,https://mx.jooble.org/away/2264962891850742475,jooble,2026-12-11,Arquitecto de Ciberseguridad e Infraestructura,Nube,Administrador de Sistemas,no,576000.0,MXN,no,,presencial,mexico
+jooble675,https://mx.jooble.org/jdp/1446899536749565644,jooble,2026-12-11,"Gerente de TI, Inteligencia Artificial y Transformación Digital",Nube,Administrador de Sistemas,no,600000.0,MXN,sí,inteligencia artificial,presencial,mexico
+jooble676,https://mx.jooble.org/jdp/4632322213833280801,jooble,2026-12-11,Cybersecurity Professional,Seguridad,Analista de Ciberseguridad,no,1719012.0,MXN,no,,remoto,mexico
+jooble677,https://mx.jooble.org/jdp/-5640344994635255839,jooble,2026-12-11,Especialista Arquitectura de Seguridad TI Sr,Seguridad,Analista de Ciberseguridad,no,558000.0,MXN,no,,presencial,mexico
+jooble678,https://mx.jooble.org/away/-5469101210185079608,jooble,2026-12-11,Ciberseguridad Pentester,Nube,Administrador de Sistemas,no,480000.0,MXN,no,,presencial,mexico
+jooble679,https://mx.jooble.org/jdp/-1166411747585569291,jooble,2026-12-11,Azure DevOps Engineer,Nube,Ingeniero DevOps,no,95000.0,MXN,no,,presencial,mexico
+jooble680,https://mx.jooble.org/jdp/-6884663589684619349,jooble,2026-12-11,Director TI,Datos,Administrador de Bases de Datos,no,140000.0,MXN,no,,presencial,mexico
+jooble681,https://mx.jooble.org/jdp/-7401031649486622766,jooble,2026-12-11,ANALISTA DE CIBERSEGURIDAD,Nube,Administrador de Sistemas,no,264000.0,MXN,no,,presencial,mexico
+jooble682,https://mx.jooble.org/jdp/-6167145267968248891,jooble,2026-12-11,Especialista de Ciberseguridad e Infraestructura,Seguridad,Analista de Ciberseguridad,no,324012.0,MXN,no,,presencial,mexico
+jooble683,https://mx.jooble.org/jdp/5269166335721872066,jooble,2026-12-11,Especialista de Incidentes de Ciberseguridad,Seguridad,Analista de Ciberseguridad,no,65000.0,MXN,no,,presencial,mexico
+jooble684,https://mx.jooble.org/jdp/111525261997501158,jooble,2026-12-11,Data analyst,Datos,Analista de Datos,no,330000.0,MXN,no,,presencial,mexico
+jooble685,https://mx.jooble.org/jdp/-939634305522040868,jooble,2026-12-11,Data Analyst - Unearthing Gems with AI-Powered Precision! | Mexico,Datos,Analista de Datos,no,1674400.0,MXN,sí,ai,remoto,mexico
+jooble686,https://mx.jooble.org/jdp/2850542981030575216,jooble,2026-12-11,Analista de Datos con Python | Impacto en Decisiones,Datos,Analista de Datos,no,330000.0,MXN,no,,presencial,mexico
+jooble687,https://mx.jooble.org/away/-8095009122398386178,jooble,2026-12-11,Analista de datos Jr.,Datos,Analista de Datos,no,180000.0,MXN,no,,presencial,mexico
+jooble688,https://mx.jooble.org/jdp/8477210756299851106,jooble,2026-12-11,Operations Data Management Analyst - Mexico City MX Posted 4 hours ago,Datos,Analista de Datos,no,282852.0,MXN,sí,ai,remoto,mexico
+jooble689,https://mx.jooble.org/away/2145532716425100995,jooble,2026-12-11,Analista de datos,Datos,Analista de Datos,no,120000.0,MXN,no,,presencial,mexico
+jooble690,https://mx.jooble.org/jdp/6308043742638495607,jooble,2026-12-11,Senior Data Analyst - 66502748463,Datos,Analista de Datos,no,9360000.0,MXN,no,,remoto,mexico
+jooble691,https://mx.jooble.org/away/-6901994859036638422,jooble,2026-12-11,Consultor ciencia de datos,Datos,Científico de Datos,no,607200.0,MXN,sí,ciencia de datos,presencial,mexico
+jooble692,https://mx.jooble.org/jdp/5938391841642335361,jooble,2026-12-11,Analista de Datos | ML,Datos,Analista de Datos,no,245880.0,MXN,sí,machine learning,presencial,mexico
+jooble693,https://mx.jooble.org/away/8039338350956346014,jooble,2026-12-11,Planner y Data Analyst,Datos,Analista de Datos,no,480000.0,MXN,no,,presencial,mexico
+jooble694,https://mx.jooble.org/jdp/3864311021895080184,jooble,2026-12-11,Analista de Datos,Datos,Analista de Datos,no,324000.0,MXN,no,,presencial,mexico
+jooble695,https://mx.jooble.org/away/-8098502915405368660,jooble,2026-12-11,Business Intelligence Specialist Data specialist,Datos,Analista de Datos,no,432000.0,MXN,no,,presencial,mexico
+jooble696,https://mx.jooble.org/jdp/8364774816616488622,jooble,2026-12-11,Hands-on AI Security Lead for Research Environments,Software,Ingeniero NLP y LLM,si,225696.0,MXN,sí,ai,presencial,mexico
+jooble697,https://mx.jooble.org/away/-1387507314076370303,jooble,2026-12-11,Analista de datos,Datos,Analista de Datos,no,138000.0,MXN,no,,presencial,mexico
+jooble698,https://mx.jooble.org/jdp/6945021864979746870,jooble,2026-12-11,"Especialista Backend Java | $40,000-$50,000 MXN",Software,Desarrollador Backend,no,540000.0,MXN,no,,presencial,mexico
+jooble699,https://mx.jooble.org/jdp/4856525543299207409,jooble,2026-12-11,Remote Kotlin Android Developer | Build Next-Gen Apps,Software,Desarrollador Backend,no,225696.0,MXN,no,,remoto,mexico
+jooble700,https://mx.jooble.org/jdp/616463590925460656,jooble,2026-12-11,Remote React Native & Node.js Fintech Engineer,Software,Desarrollador Backend,no,225696.0,MXN,no,,remoto,mexico
+jooble701,https://mx.jooble.org/jdp/6575045527120879543,jooble,2026-12-11,Especialista Backend,Software,Desarrollador Backend,no,540000.0,MXN,no,,presencial,mexico
+jooble702,https://mx.jooble.org/jdp/6279263500549939482,jooble,2026-12-11,Java Backend,Software,Desarrollador Backend,no,480000.0,MXN,no,,presencial,mexico
+jooble703,https://mx.jooble.org/jdp/1732599518684294571,jooble,2026-12-11,Backend,Software,Desarrollador Backend,no,450000.0,MXN,no,,presencial,mexico
+jooble704,https://mx.jooble.org/jdp/-5419967109225910171,jooble,2026-12-11,Senior Mobile Engineer (AI-Assisted),Software,Desarrollador Backend,no,225696.0,MXN,sí,"ai, copilot, github copilot",presencial,mexico
+jooble705,https://mx.jooble.org/away/-1710321518683294248,jooble,2026-12-11,BackEnd Java Presencial Proyecto,Software,Desarrollador Backend,no,396000.0,MXN,no,,presencial,mexico
+jooble706,https://mx.jooble.org/away/-3136333067493341724,jooble,2026-12-11,Java developer Presencial CDMX,Software,Desarrollador Backend,no,300000.0,MXN,no,,presencial,mexico
+jooble707,https://mx.jooble.org/jdp/-3707920273195765164,jooble,2026-12-11,Quality Analyst,Software,Ingeniero de Pruebas y QA,no,284004.0,MXN,no,,presencial,mexico
+jooble708,https://mx.jooble.org/away/8842055374359267615,jooble,2026-12-11,Ingeniero de proyectos programador hmi scada,Software,Ingeniero de Software,no,207480.0,MXN,no,,presencial,mexico
+jooble709,https://mx.jooble.org/away/6262818683052262994,jooble,2026-12-11,Analista de Riesgos y Vulnerabilidades TI,Seguridad,Analista de Ciberseguridad,no,216000.0,MXN,no,,presencial,mexico
+jooble710,https://mx.jooble.org/jdp/-2847591497271716029,jooble,2026-12-11,"ServiceNow Systems Analyst Mexico City, Distrito Federal, Mexico Systems Analysis Posted a day ago",Nube,Administrador de Sistemas,no,3099108.0,MXN,sí,ai,presencial,mexico
+jooble711,https://mx.jooble.org/jdp/-3257151907919370738,jooble,2026-12-11,Senior Systems Engineer (L3) - Remote MSP Expert,Nube,Administrador de Sistemas,no,759200.0,MXN,no,,remoto,mexico
+jooble712,https://mx.jooble.org/jdp/4312959041214526825,jooble,2026-12-11,"Senior Design Systems Architect - Remote, Latin America",Software,Arquitecto de Software,no,225696.0,MXN,no,,remoto,mexico
+jooble713,https://mx.jooble.org/jdp/-5058420349207998800,jooble,2026-12-11,Remote Senior Design Systems Architect - Figma & Tokens,Software,Arquitecto de Software,no,225696.0,MXN,no,,remoto,mexico
+jooble714,https://mx.jooble.org/jdp/-6805513763181754015,jooble,2026-12-11,Supply Chain Systems & Analytics Leader,Datos,Analista de Datos,no,225696.0,MXN,no,,presencial,mexico
+jooble715,https://mx.jooble.org/jdp/4320630600577046098,jooble,2026-12-11,Data Analysis and Systems Internship,Datos,Analista de Datos,no,3169469.0,MXN,no,,presencial,mexico
+jooble716,https://mx.jooble.org/away/-8057891906892302111,jooble,2026-12-11,business systems and automation technical specialist,Nube,Administrador de Sistemas,no,240000.0,MXN,no,,remoto,mexico
+jooble717,https://mx.jooble.org/jdp/7727267835741634398,jooble,2026-12-11,Systems Engineer,Nube,Administrador de Sistemas,no,31560.0,MXN,no,,remoto,mexico
+jooble718,https://mx.jooble.org/jdp/3014316818003886184,jooble,2026-12-11,"DevSecOps SRE: Build Reliable, Secure Systems (CDMX)",Nube,Ingeniero de Confiabilidad (SRE),no,510000.0,MXN,no,,presencial,mexico

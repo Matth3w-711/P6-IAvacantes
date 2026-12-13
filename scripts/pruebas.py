@@ -1,1 +1,1 @@
-# Este módulo sirve para hacer pruebas que quizás, o no, se integren al proyecto más adelante.
+# este script se usó para realizar pruebas u operaciones de distinto tipo. Actualmente permanece vacío y no se utiliza en el flujo de ETL. Se conserva por si se requiere en el futuro.

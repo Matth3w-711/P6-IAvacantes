@@ -1,0 +1,136 @@
+{
+  "datasets": {
+    "main": {
+      "description": "Dataset principal (main_dataset.csv). Fusiona las vacantes transformadas de distintas fuentes en un solo dataset. Permite categorizar y evaluar las vacantes por su Rol, Puesto, Modalidad, entre otros criterios.",
+      "fields": {
+        "id_general": {
+          "type": "Texto (String)",
+          "description": "Identificador único global compuesto por el nombre de la fuente y un número correlativo.",
+          "example": "adzuna1",
+          "rules": "Obligatorio, valor único por vacante."
+        },
+        "url_vacante": {
+          "type": "Texto (URL)",
+          "description": "Enlace directo a la publicación original de la vacante. Varias fuentes lo exigen en sus términos y condiciones.",
+          "example": "https://www.adzuna.com.mx/details/123456",
+          "rules": "Formato URL válido."
+        },
+        "source": {
+          "type": "Texto (String)",
+          "description": "Nombre de la plataforma o API de origen de donde se extrajo la vacante.",
+          "example": "adzuna",
+          "rules": "Debe coincidir con las fuentes de extracción implementadas. Se escribe en minúsculas."
+        },
+        "extraction_date": {
+          "type": "Fecha (YYYY-MM-DD)",
+          "description": "Fecha en la que se recopiló el registro crudo durante la fase de extracción.",
+          "example": "2026-11-25",
+          "rules": "Formato de fecha estándar ISO-8601."
+        },
+        "rol": {
+          "type": "Texto (Categoría)",
+          "description": "Clasificación propia (no oficial), que agrupa y categoriza los puestos en áreas técnicas. Se decidió usar una clasificación propia, en lugar de la oficial en México, por considerarla poco representativa.",
+          "example": "data",
+          "allowed_values": {
+            "data": "Abarca la extracción, limpieza, modelado y análisis de datos.",
+            "dev": "Incluye la programación, pruebas y mantenimiento de aplicaciones web, móviles y sistemas.",
+            "cloud": "Enfocado en la arquitectura en la nube, automatización y despliegue de infraestructura digital.",
+            "cybersec": "Dedicado a la protección de sistemas, redes y datos ante amenazas digitales.",
+            "telecom": "Centrado en el diseño, arquitectura y optimización de redes de comunicación. Omite oficios de instalación y mantenimiento físico de cableado, antenas o fibra óptica."
+          },
+          "rules": "Obligatorio. Se asigna el rol en base al puesto de la vacante. El rol al que pertenece cada puesto está definido en WHITELIST_KEYWORDS en keywords.py."
+        },
+        "puesto": {
+          "type": "Texto (String)",
+          "description": "Título estandarizado de la vacante asignado durante la transformación.",
+          "example": "Desarrollador Backend",
+          "rules": "Cadena limpia sin caracteres especiales ni emojis."
+        },
+        "exclusividad": {
+          "type": "Texto (Categoría)",
+          "description": "Indica si la oferta corresponde a un puesto creado exclusivamente por y para la IA ('si') o a un puesto tecnológico tradicional ('no').",
+          "example": "no",
+          "allowed_values": [
+            "si",
+            "no"
+          ],
+          "rules": "Evaluado mediante la sublista de puestos exclusivos de IA en keywords.py."
+        },
+        "annual_salary": {
+          "type": "Número (Float)",
+          "description": "Salario anual estimado u homologado en pesos mexicanos (MXN).",
+          "example": 480000.0,
+          "rules": "Calculado a base anual (12 meses o 2080 horas). Debe ser un valor numérico positivo."
+        },
+        "salary_currency": {
+          "type": "Texto (Código ISO)",
+          "description": "Moneda en la que se expresa el salario anualizado.",
+          "example": "MXN",
+          "rules": "Siempre estandarizado a 'MXN' tras la conversión de divisas."
+        },
+        "ia_status": {
+          "type": "Texto (Categoría)",
+          "description": "Indica si la vacante incluye o requiere competencias, herramientas o conceptos de Inteligencia Artificial.",
+          "example": "sí",
+          "allowed_values": [
+            "sí",
+            "no"
+          ],
+          "rules": "Evaluado analizando título y descripción con IA_KEYWORDS."
+        },
+        "modalidad": {
+          "type": "Texto (Categoría)",
+          "description": "Modalidad de trabajo ofrecida en la vacante. Una vacante remota fuera de México es admitida siempre y cuando se incluya explícitamente a México como ubicación válida de residencia/postulación, homologando el campo 'location' a 'mexico' y descartando vacantes internacionales que no mencionen a México de forma explícita.",
+          "example": "remoto",
+          "allowed_values": [
+            "presencial",
+            "remoto"
+          ],
+          "rules": "Estandarizado en la fase de transformación."
+        },
+        "location": {
+          "type": "Texto (String)",
+          "description": "Ubicación geográfica de la vacante. Se estandariza a 'mexico' para todas las vacantes que incluyan explícitamente a México como ubicación válida de residencia/postulación.",
+          "example": "mexico",
+          "rules": "Filtrado exclusivo para vacantes disponibles o ubicadas en México."
+        }
+      }
+    },
+    "aux": {
+      "description": "Dataset auxiliar (aux_dataset.csv). Enfocado en organizar, contabilizar y relacionar los términos IA con el rol y puesto.",
+      "fields": {
+        "id_general": {
+          "type": "Texto (String)",
+          "description": "Identificador de la vacante que vincula este registro con la fila correspondiente en main_dataset.csv.",
+          "example": "adzuna1",
+          "rules": "Permite relacionar los términos de IA con los datos del dataset principal."
+        },
+        "puesto": {
+          "type": "Texto (String)",
+          "description": "Título estandarizado del puesto al que pertenecen los términos de IA.",
+          "example": "Data Engineer",
+          "rules": "Coincide con el valor asignado en el dataset principal."
+        },
+        "rol": {
+          "type": "Texto (Categoría)",
+          "description": "Área o disciplina técnica a la que pertenecen los términos de IA.",
+          "example": "Datos",
+          "allowed_values": [
+            "Software",
+            "Datos",
+            "Nube",
+            "Seguridad",
+            "Redes"
+          ],
+          "rules": "Coincide con el rol del dataset principal."
+        },
+        "ia_terms": {
+          "type": "Texto (String / Lista)",
+          "description": "Término o conjunto de términos de IA identificados en la vacante.",
+          "example": "Machine Learning",
+          "rules": "Extraído escaneando la descripción y título, después comparado con IA_KEYWORDS."
+        }
+      }
+    }
+  }
+}
