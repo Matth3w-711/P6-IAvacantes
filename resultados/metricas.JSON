@@ -1,0 +1,232 @@
+{
+  "metadata_general": {
+    "proyecto": "Proyecto 6 - IA en vacantes vs Salarios",
+    "descripcion": "Resultados estadísticos integrales, pruebas de hipótesis y modelo de regresión.",
+    "resumen_volumenes": {
+      "total_registros_evaluados": 2276,
+      "total_vacantes_validas_procesadas": 2055,
+      "outliers_identificados_excluidos": 296,
+      "porcentaje_outliers_excluidos": 14.4,
+      "total_vacantes_finales_analizadas": 1759
+    },
+    "vacantes_por_fuente": {
+      "jooble": 1228,
+      "adzuna": 664,
+      "arbeitnow": 206,
+      "getonbrd": 107,
+      "jobicy": 48,
+      "remote_ok": 23
+    }
+  },
+  "analisis_estadistico": {
+    "hipotesis_original_macro": {
+      "etiqueta": "Hipotesis_Original_Macro",
+      "grupo_ia": {
+        "n": 479,
+        "media_mxn": 379786.54,
+        "mediana_mxn": 240000.0,
+        "desviacion_estandar": 351103.98,
+        "q25": 134160.0,
+        "q75": 504000.0
+      },
+      "grupo_no_ia": {
+        "n": 1280,
+        "media_mxn": 357263.27,
+        "mediana_mxn": 300000.0,
+        "desviacion_estandar": 237785.51,
+        "q25": 192000.0,
+        "q75": 469875.0
+      },
+      "comparativa": {
+        "diferencia_media_mxn": 22523.27,
+        "porcentaje_diferencia_media": 6.3,
+        "diferencia_mediana_mxn": -60000.0,
+        "porcentaje_diferencia_mediana": -20.0
+      },
+      "pruebas_hipotesis": {
+        "t_student_welch": {
+          "estadistico_t": 1.2971,
+          "p_valor": 0.195065,
+          "significativo_95": false
+        },
+        "mann_whitney_u": {
+          "estadistico_u": 281924.0,
+          "p_valor": 0.009345,
+          "significativo_95": true
+        },
+        "tamano_efecto": {
+          "cohen_d": 0.0824,
+          "interpretacion": "Despreciable"
+        }
+      }
+    },
+    "hipotesis_reinterpretada_micro": {
+      "etiqueta": "Hipotesis_Reinterpretada_Micro",
+      "grupo_ia": {
+        "n": 452,
+        "media_mxn": 381921.25,
+        "mediana_mxn": 264000.0,
+        "desviacion_estandar": 346494.21,
+        "q25": 134790.0,
+        "q75": 505500.0
+      },
+      "grupo_no_ia": {
+        "n": 1280,
+        "media_mxn": 357263.27,
+        "mediana_mxn": 300000.0,
+        "desviacion_estandar": 237785.51,
+        "q25": 192000.0,
+        "q75": 469875.0
+      },
+      "comparativa": {
+        "diferencia_media_mxn": 24657.98,
+        "porcentaje_diferencia_media": 6.9,
+        "diferencia_mediana_mxn": -36000.0,
+        "porcentaje_diferencia_mediana": -12.0
+      },
+      "pruebas_hipotesis": {
+        "t_student_welch": {
+          "estadistico_t": 1.401,
+          "p_valor": 0.161738,
+          "significativo_95": false
+        },
+        "mann_whitney_u": {
+          "estadistico_u": 269301.5,
+          "p_valor": 0.02877,
+          "significativo_95": true
+        },
+        "tamano_efecto": {
+          "cohen_d": 0.0912,
+          "interpretacion": "Despreciable"
+        }
+      }
+    },
+    "modelo_regresion_ols": {
+      "resumen_modelo": {
+        "formula": "annual_salary ~ C(ia_status) + C(rol) + C(modalidad)",
+        "n_observaciones": 1759,
+        "r_cuadrado": 0.0592,
+        "r_cuadrado_ajustado": 0.056,
+        "estadistico_f": 18.3798,
+        "p_valor_modelo": 0.0
+      },
+      "coeficientes": {
+        "Intercept": {
+          "coeficiente": 354837.44,
+          "error_estandar": 15306.18,
+          "estadistico_t": 23.1826,
+          "p_valor": 0.0,
+          "ic_95_inferior": 324817.14,
+          "ic_95_superior": 384857.75,
+          "significativo_95": true
+        },
+        "C(ia_status)[T.sí]": {
+          "coeficiente": -21718.7,
+          "error_estandar": 15046.67,
+          "estadistico_t": -1.4434,
+          "p_valor": 0.14908,
+          "ic_95_inferior": -51230.01,
+          "ic_95_superior": 7792.62,
+          "significativo_95": false
+        },
+        "C(rol)[T.Nube]": {
+          "coeficiente": -39837.84,
+          "error_estandar": 21266.73,
+          "estadistico_t": -1.8732,
+          "p_valor": 0.061201,
+          "ic_95_inferior": -81548.68,
+          "ic_95_superior": 1873.0,
+          "significativo_95": false
+        },
+        "C(rol)[T.Redes]": {
+          "coeficiente": -155252.49,
+          "error_estandar": 27363.96,
+          "estadistico_t": -5.6736,
+          "p_valor": 0.0,
+          "ic_95_inferior": -208921.95,
+          "ic_95_superior": -101583.03,
+          "significativo_95": true
+        },
+        "C(rol)[T.Seguridad]": {
+          "coeficiente": 63273.4,
+          "error_estandar": 32514.37,
+          "estadistico_t": 1.946,
+          "p_valor": 0.051813,
+          "ic_95_inferior": -497.64,
+          "ic_95_superior": 127044.45,
+          "significativo_95": false
+        },
+        "C(rol)[T.Software]": {
+          "coeficiente": 11069.38,
+          "error_estandar": 16678.74,
+          "estadistico_t": 0.6637,
+          "p_valor": 0.506981,
+          "ic_95_inferior": -21642.96,
+          "ic_95_superior": 43781.72,
+          "significativo_95": false
+        },
+        "C(modalidad)[T.remoto]": {
+          "coeficiente": 102734.49,
+          "error_estandar": 15720.92,
+          "estadistico_t": 6.5349,
+          "p_valor": 0.0,
+          "ic_95_inferior": 71900.75,
+          "ic_95_superior": 133568.22,
+          "significativo_95": true
+        }
+      }
+    }
+  },
+  "desglose_por_rol": {
+    "Datos": {
+      "total_vacantes": 355,
+      "vacantes_ia": 128,
+      "vacantes_no_ia": 227,
+      "proporcion_ia_pct": 36.06,
+      "salario_mediano_mxn": 276000.0,
+      "salario_promedio_mxn": 374788.19,
+      "salario_mediano_ia_mxn": 245880.0,
+      "salario_mediano_no_ia_mxn": 300000.0
+    },
+    "Nube": {
+      "total_vacantes": 290,
+      "vacantes_ia": 45,
+      "vacantes_no_ia": 245,
+      "proporcion_ia_pct": 15.52,
+      "salario_mediano_mxn": 252000.0,
+      "salario_promedio_mxn": 326862.5,
+      "salario_mediano_ia_mxn": 225696.0,
+      "salario_mediano_no_ia_mxn": 252000.0
+    },
+    "Redes": {
+      "total_vacantes": 134,
+      "vacantes_ia": 9,
+      "vacantes_no_ia": 125,
+      "proporcion_ia_pct": 6.72,
+      "salario_mediano_mxn": 185160.0,
+      "salario_promedio_mxn": 203492.96,
+      "salario_mediano_ia_mxn": 89440.0,
+      "salario_mediano_no_ia_mxn": 186000.0
+    },
+    "Seguridad": {
+      "total_vacantes": 83,
+      "vacantes_ia": 17,
+      "vacantes_no_ia": 66,
+      "proporcion_ia_pct": 20.48,
+      "salario_mediano_mxn": 372000.0,
+      "salario_promedio_mxn": 426040.08,
+      "salario_mediano_ia_mxn": 510000.0,
+      "salario_mediano_no_ia_mxn": 324012.0
+    },
+    "Software": {
+      "total_vacantes": 897,
+      "vacantes_ia": 280,
+      "vacantes_no_ia": 617,
+      "proporcion_ia_pct": 31.22,
+      "salario_mediano_mxn": 327600.0,
+      "salario_promedio_mxn": 388790.88,
+      "salario_mediano_ia_mxn": 240000.0,
+      "salario_mediano_no_ia_mxn": 348000.0
+    }
+  }
+}

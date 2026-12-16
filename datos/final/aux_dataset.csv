@@ -1,449 +1,625 @@
 ﻿id_general,rol,puesto,ia_terms
 adzuna4,Datos,Ingeniero de Machine Learning,ai
-adzuna11,Software,Desarrollador Backend,ai
-adzuna19,Datos,Ingeniero de Machine Learning,"machine learning, generative ai, ai, nlp"
-adzuna21,Software,Desarrollador Frontend,ai
-adzuna25,Nube,Administrador de Sistemas,"ia, ai"
-adzuna35,Datos,Ingeniero de Machine Learning,ai
-adzuna42,Redes,Ingeniero de Telecomunicaciones,cv
-adzuna45,Datos,Ingeniero de Machine Learning,ai
-adzuna48,Datos,Ingeniero de Machine Learning,machine learning
-adzuna51,Nube,Ingeniero Cloud,ai
-adzuna56,Software,Ingeniero NLP y LLM,ai
-adzuna59,Datos,Ingeniero de Machine Learning,machine learning
-adzuna61,Software,Desarrollador Backend,ai
-adzuna65,Datos,Ingeniero de Machine Learning,ai
-adzuna66,Software,Ingeniero de Software,ai
-adzuna68,Software,Ingeniero de Software,ai
-adzuna69,Software,Desarrollador Full Stack,ia
-adzuna73,Software,Ingeniero de Software,ai
-adzuna75,Nube,Arquitecto de IA,ai
-adzuna83,Datos,Analista de Datos,"generative ai, ai"
-adzuna90,Datos,Ingeniero de Machine Learning,"machine learning, generative ai, ai"
-adzuna95,Software,Desarrollador Full Stack,ai
-adzuna103,Datos,Ingeniero de Machine Learning,ai
-adzuna106,Software,Ingeniero de Software,ai
-adzuna116,Datos,Ingeniero de Machine Learning,ai
-adzuna121,Software,Ingeniero de Software,"ai, gemini, claude, copilot, github copilot, openai"
-adzuna123,Software,Ingeniero de Software,ai
-adzuna126,Software,Ingeniero de Software,ai
-adzuna131,Datos,Ingeniero de Machine Learning,ai
-adzuna136,Software,Desarrollador Backend,ai
-adzuna138,Software,Ingeniero de Software,"inteligencia artificial, ia"
-adzuna140,Software,Desarrollador Full Stack,ia
-adzuna148,Datos,Ingeniero de Machine Learning,ai
-adzuna149,Software,Ingeniero de Software,ai
-adzuna151,Software,Ingeniero de Software,ai
-adzuna152,Software,Arquitecto de Software,inteligencia artificial
-adzuna154,Software,Ingeniero de Software,"ai, gemini, claude, copilot, github copilot, openai"
-adzuna157,Software,Ingeniero de Software,ai
-adzuna159,Software,Arquitecto de Software,"inteligencia artificial, ai, gemini"
-adzuna165,Software,Ingeniero de Pruebas y QA,ia
-adzuna166,Software,Desarrollador Backend,ai
-adzuna176,Software,Ingeniero de Software,ai
-adzuna180,Software,Desarrollador Backend,"inteligencia artificial, ia generativa, ia"
-adzuna181,Datos,Ingeniero de Machine Learning,ai
-adzuna186,Software,Ingeniero de Pruebas y QA,ia
-adzuna190,Software,Ingeniero de Software,"inteligencia artificial, ia"
-adzuna192,Software,Ingeniero de Software,"ia generativa, ia"
-adzuna194,Datos,Ingeniero de Machine Learning,"artificial intelligence, ai"
-adzuna201,Datos,Científico de Datos,"machine learning, ciencia de datos, scikit-learn, xgboost"
-adzuna204,Datos,Ingeniero de Machine Learning,ai
-adzuna211,Datos,Analista de Datos,ai
-adzuna227,Datos,Arquitecto de Datos,ai
-adzuna230,Datos,Ingeniero de Machine Learning,"inteligencia artificial, machine learning, rag, ai, llms"
-adzuna233,Software,Desarrollador Backend,ai
-adzuna234,Software,Ingeniero de Software,ai
-adzuna238,Software,Desarrollador Full Stack,ia
-adzuna240,Nube,Administrador de Sistemas,inteligencia artificial
-adzuna241,Software,Ingeniero de Software,ai
-adzuna242,Software,Ingeniero NLP y LLM,ai
-adzuna249,Software,Desarrollador Backend,"inteligencia artificial, genai, ia generativa, ia, ai"
-adzuna250,Datos,Ingeniero de Machine Learning,"machine learning, redes neuronales, data science, nlp"
-adzuna252,Datos,Ingeniero de Machine Learning,ai
-adzuna260,Software,Ingeniero de Software,ai
-adzuna264,Datos,Ingeniero de Machine Learning,ai
-adzuna269,Software,Desarrollador Backend,ai
-adzuna270,Software,Arquitecto de Software,"ia, gemini, claude"
-adzuna274,Seguridad,Ingeniero de Ciberseguridad,"ai, llms"
-adzuna275,Software,Arquitecto de Software,ia
-adzuna284,Software,Desarrollador Backend,"inteligencia artificial, genai, ai"
-adzuna285,Datos,Ingeniero de Datos,machine learning
-adzuna295,Datos,Ingeniero de Machine Learning,ai
-adzuna298,Software,Ingeniero de Software,ai
-adzuna308,Datos,Ingeniero de Machine Learning,"machine learning, ai, tensorflow, pytorch, kubeflow"
-adzuna313,Nube,Ingeniero Cloud,"inteligencia artificial, ai"
-adzuna327,Datos,Ingeniero de Machine Learning,ai
-adzuna330,Software,Desarrollador Backend,ia
-adzuna331,Datos,Ingeniero de Machine Learning,ai
-adzuna332,Software,Ingeniero de Pruebas y QA,ia
-adzuna337,Software,Ingeniero de Pruebas y QA,ia
-adzuna341,Software,Ingeniero de Pruebas y QA,ia
-adzuna344,Software,Ingeniero de Software,ai
-adzuna345,Datos,Ingeniero de Machine Learning,ai
-adzuna346,Software,Arquitecto de Software,ia
-adzuna349,Software,Arquitecto de Software,ia
-adzuna351,Software,Arquitecto de Software,ia
-adzuna353,Software,Ingeniero de Pruebas y QA,ai
-adzuna355,Software,Ingeniero de Software,ia
-adzuna356,Software,Ingeniero de Software,ia
-adzuna357,Software,Arquitecto de Software,ia
-adzuna360,Software,Ingeniero de Pruebas y QA,ia
-adzuna361,Software,Desarrollador Full Stack,ai
-adzuna363,Software,Ingeniero de Software,ia
-adzuna365,Software,Ingeniero de Software,ai
-adzuna367,Datos,Ingeniero de Machine Learning,"artificial intelligence, machine learning, ai"
-adzuna370,Software,Ingeniero de Software,"inteligencia artificial, ia, claude"
-adzuna372,Software,Desarrollador Full Stack,ia
-adzuna375,Datos,Ingeniero de Datos,"inteligencia artificial, ia"
-adzuna377,Software,Ingeniero de Pruebas y QA,ia
-adzuna381,Software,Desarrollador Backend,cv
-adzuna384,Nube,Administrador de Sistemas,"inteligencia artificial, computer vision"
-adzuna385,Software,Ingeniero de Software,ai
+adzuna12,Software,Desarrollador Backend,ai
+adzuna20,Datos,Ingeniero de Machine Learning,machine learning
+adzuna20,Datos,Ingeniero de Machine Learning,generative ai
+adzuna20,Datos,Ingeniero de Machine Learning,ai
+adzuna20,Datos,Ingeniero de Machine Learning,nlp
+adzuna22,Software,Desarrollador Frontend,ai
+adzuna26,Nube,Administrador de Sistemas,ia
+adzuna26,Nube,Administrador de Sistemas,ai
+adzuna38,Datos,Ingeniero de Machine Learning,ai
+adzuna45,Redes,Ingeniero de Telecomunicaciones,cv
+adzuna55,Nube,Ingeniero Cloud,ai
+adzuna65,Software,Desarrollador Backend,ai
+adzuna74,Software,Ingeniero de Software,ai
+adzuna75,Software,Desarrollador Full Stack,ia
+adzuna79,Software,Ingeniero de Software,ai
+adzuna105,Software,Desarrollador Full Stack,ai
+adzuna117,Software,Ingeniero de Software,ai
+adzuna136,Software,Ingeniero de Software,ai
+adzuna139,Software,Ingeniero de Software,ai
+adzuna149,Seguridad,Analista de Ciberseguridad,ia
+adzuna151,Software,Desarrollador Backend,ai
+adzuna153,Software,Ingeniero de Software,inteligencia artificial
+adzuna153,Software,Ingeniero de Software,ia
+adzuna155,Software,Desarrollador Full Stack,ia
+adzuna164,Software,Ingeniero de Software,ai
+adzuna166,Software,Ingeniero de Software,ai
+adzuna167,Software,Arquitecto de Software,inteligencia artificial
+adzuna169,Software,Ingeniero de Software,ai
+adzuna169,Software,Ingeniero de Software,gemini
+adzuna169,Software,Ingeniero de Software,claude
+adzuna169,Software,Ingeniero de Software,copilot
+adzuna169,Software,Ingeniero de Software,github copilot
+adzuna169,Software,Ingeniero de Software,openai
+adzuna172,Datos,Analista de Datos,ia
+adzuna172,Datos,Analista de Datos,ai
+adzuna173,Software,Ingeniero de Software,ai
+adzuna183,Software,Ingeniero de Pruebas y QA,ia
+adzuna184,Software,Desarrollador Backend,ai
+adzuna200,Software,Desarrollador Backend,inteligencia artificial
+adzuna200,Software,Desarrollador Backend,ia generativa
+adzuna200,Software,Desarrollador Backend,ia
+adzuna201,Datos,Ingeniero de Machine Learning,ai
+adzuna206,Software,Ingeniero de Pruebas y QA,ia
+adzuna210,Software,Ingeniero de Software,inteligencia artificial
+adzuna210,Software,Ingeniero de Software,ia
+adzuna212,Software,Ingeniero de Software,ia generativa
+adzuna212,Software,Ingeniero de Software,ia
+adzuna215,Datos,Ingeniero de Machine Learning,artificial intelligence
+adzuna215,Datos,Ingeniero de Machine Learning,ai
+adzuna223,Datos,Científico de Datos,machine learning
+adzuna223,Datos,Científico de Datos,ciencia de datos
+adzuna223,Datos,Científico de Datos,scikit-learn
+adzuna223,Datos,Científico de Datos,xgboost
+adzuna235,Datos,Analista de Datos,ai
+adzuna254,Datos,Ingeniero de Machine Learning,inteligencia artificial
+adzuna254,Datos,Ingeniero de Machine Learning,machine learning
+adzuna254,Datos,Ingeniero de Machine Learning,rag
+adzuna254,Datos,Ingeniero de Machine Learning,ai
+adzuna254,Datos,Ingeniero de Machine Learning,llms
+adzuna257,Software,Desarrollador Backend,ai
+adzuna258,Software,Ingeniero de Software,ai
+adzuna263,Software,Desarrollador Full Stack,ia
+adzuna265,Nube,Administrador de Sistemas,inteligencia artificial
+adzuna266,Software,Ingeniero de Software,ai
+adzuna274,Software,Desarrollador Backend,inteligencia artificial
+adzuna274,Software,Desarrollador Backend,genai
+adzuna274,Software,Desarrollador Backend,ia generativa
+adzuna274,Software,Desarrollador Backend,ia
+adzuna274,Software,Desarrollador Backend,ai
+adzuna275,Datos,Ingeniero de Machine Learning,machine learning
+adzuna275,Datos,Ingeniero de Machine Learning,redes neuronales
+adzuna275,Datos,Ingeniero de Machine Learning,data science
+adzuna275,Datos,Ingeniero de Machine Learning,nlp
+adzuna285,Software,Ingeniero de Software,ai
+adzuna290,Datos,Ingeniero de Machine Learning,ai
+adzuna295,Software,Desarrollador Backend,ai
+adzuna296,Software,Arquitecto de Software,ia
+adzuna296,Software,Arquitecto de Software,gemini
+adzuna296,Software,Arquitecto de Software,claude
+adzuna300,Seguridad,Ingeniero de Ciberseguridad,ai
+adzuna300,Seguridad,Ingeniero de Ciberseguridad,llms
+adzuna301,Software,Arquitecto de Software,ia
+adzuna311,Software,Desarrollador Backend,inteligencia artificial
+adzuna311,Software,Desarrollador Backend,genai
+adzuna311,Software,Desarrollador Backend,ai
+adzuna312,Datos,Ingeniero de Datos,machine learning
+adzuna323,Seguridad,Analista de Ciberseguridad,ia
+adzuna336,Datos,Ingeniero de Machine Learning,machine learning
+adzuna336,Datos,Ingeniero de Machine Learning,ai
+adzuna336,Datos,Ingeniero de Machine Learning,tensorflow
+adzuna336,Datos,Ingeniero de Machine Learning,pytorch
+adzuna336,Datos,Ingeniero de Machine Learning,kubeflow
+adzuna342,Nube,Ingeniero Cloud,inteligencia artificial
+adzuna342,Nube,Ingeniero Cloud,ai
+adzuna361,Software,Desarrollador Backend,ia
+adzuna363,Software,Ingeniero de Pruebas y QA,ia
+adzuna368,Software,Ingeniero de Pruebas y QA,ia
+adzuna374,Software,Ingeniero de Pruebas y QA,ia
+adzuna377,Software,Ingeniero de Software,ai
+adzuna379,Software,Arquitecto de Software,ia
+adzuna382,Software,Arquitecto de Software,ia
+adzuna384,Software,Arquitecto de Software,ia
+adzuna389,Software,Ingeniero de Software,ia
+adzuna390,Software,Ingeniero de Software,ia
+adzuna391,Software,Arquitecto de Software,ia
+adzuna394,Software,Ingeniero de Pruebas y QA,ia
+adzuna395,Software,Desarrollador Full Stack,ai
+adzuna397,Software,Ingeniero de Software,ia
 adzuna399,Software,Ingeniero de Software,ai
-adzuna403,Software,Ingeniero de Pruebas y QA,ia
-adzuna407,Software,Ingeniero de Software,"ia, gemini, claude"
-adzuna408,Nube,Arquitecto de IA,ai
-adzuna410,Datos,Arquitecto de Datos,ai
-adzuna420,Software,Ingeniero de Pruebas y QA,ia
-adzuna425,Software,Desarrollador Full Stack,ia
-adzuna430,Software,Desarrollador Full Stack,ia
-adzuna431,Software,Desarrollador Full Stack,ia
-adzuna433,Software,Desarrollador Full Stack,ia
-adzuna437,Software,Desarrollador Full Stack,ia
-adzuna441,Software,Ingeniero de Software,ia
-adzuna446,Software,Ingeniero de Pruebas y QA,ia
-adzuna455,Seguridad,Analista de Ciberseguridad,ia
-adzuna457,Software,Ingeniero de Software,ai
-adzuna458,Seguridad,Analista de Ciberseguridad,ia
-adzuna469,Software,Desarrollador Backend,ai
-adzuna473,Seguridad,Analista de Ciberseguridad,ia
-adzuna474,Seguridad,Analista de Ciberseguridad,ia
-adzuna476,Software,Ingeniero de Software,ia
-adzuna478,Nube,Ingeniero Cloud,ai
-adzuna485,Software,Ingeniero de Software,ia
-adzuna492,Nube,Ingeniero MLOps,"ia generativa, ia, ai, tensorflow, pytorch, kubeflow"
-adzuna493,Software,Ingeniero de Software,ai
-adzuna496,Datos,Arquitecto de Datos,ai
-adzuna497,Nube,Ingeniero MLOps,ai
-adzuna499,Software,Desarrollador Full Stack,cv
-adzuna514,Software,Ingeniero de Pruebas y QA,ia
-adzuna515,Software,Ingeniero de Pruebas y QA,ai
-adzuna516,Software,Ingeniero de Pruebas y QA,ia
+adzuna401,Datos,Ingeniero de Machine Learning,artificial intelligence
+adzuna401,Datos,Ingeniero de Machine Learning,machine learning
+adzuna401,Datos,Ingeniero de Machine Learning,ai
+adzuna404,Software,Ingeniero de Software,inteligencia artificial
+adzuna404,Software,Ingeniero de Software,ia
+adzuna404,Software,Ingeniero de Software,claude
+adzuna407,Software,Desarrollador Full Stack,ia
+adzuna410,Datos,Ingeniero de Datos,inteligencia artificial
+adzuna410,Datos,Ingeniero de Datos,ia
+adzuna412,Software,Ingeniero de Pruebas y QA,ia
+adzuna416,Software,Desarrollador Backend,cv
+adzuna417,Seguridad,Analista de Ciberseguridad,ia
+adzuna420,Nube,Administrador de Sistemas,inteligencia artificial
+adzuna420,Nube,Administrador de Sistemas,computer vision
+adzuna421,Software,Ingeniero de Software,ai
+adzuna436,Software,Ingeniero de Software,ai
+adzuna440,Software,Ingeniero de Pruebas y QA,ia
+adzuna444,Software,Ingeniero de Software,ia
+adzuna444,Software,Ingeniero de Software,gemini
+adzuna444,Software,Ingeniero de Software,claude
+adzuna445,Nube,Arquitecto de IA,ai
+adzuna456,Seguridad,Analista de Ciberseguridad,ia
+adzuna459,Software,Ingeniero de Pruebas y QA,ia
+adzuna464,Software,Desarrollador Full Stack,ia
+adzuna469,Software,Desarrollador Full Stack,ia
+adzuna470,Software,Desarrollador Full Stack,ia
+adzuna472,Software,Desarrollador Full Stack,ia
+adzuna476,Software,Desarrollador Full Stack,ia
+adzuna480,Software,Ingeniero de Software,ia
+adzuna482,Seguridad,Analista de Ciberseguridad,ia
+adzuna486,Software,Ingeniero de Pruebas y QA,ia
+adzuna495,Seguridad,Analista de Ciberseguridad,ia
+adzuna499,Software,Ingeniero de Software,ai
+adzuna500,Seguridad,Analista de Ciberseguridad,ia
+adzuna511,Software,Desarrollador Backend,ai
+adzuna515,Seguridad,Analista de Ciberseguridad,ia
 adzuna517,Seguridad,Analista de Ciberseguridad,ia
-adzuna529,Nube,Arquitecto de IA,"genai, rag, ai, openai, langchain"
-adzuna530,Nube,Administrador de Sistemas,ai
-adzuna531,Software,Desarrollador Móvil,prompt engineering
-adzuna541,Datos,Analista de Datos,ia
-adzuna555,Datos,Científico de Datos,data science
-adzuna557,Seguridad,Analista de Ciberseguridad,ia
-adzuna563,Datos,Analista de Datos,ia
-adzuna565,Datos,Analista de Datos,ia
-adzuna572,Seguridad,Analista de Ciberseguridad,ia
-adzuna577,Datos,Analista de Datos,ia
-adzuna578,Datos,Analista de Datos,ia
-adzuna579,Datos,Ingeniero de Machine Learning,machine learning
-adzuna588,Datos,Ingeniero de Datos,ai
-adzuna590,Datos,Analista de Datos,ia
-adzuna596,Datos,Ingeniero de Machine Learning,"inteligencia artificial, machine learning, procesamiento de lenguaje natural, ia, nlp"
+adzuna519,Software,Ingeniero de Software,ia
+adzuna521,Nube,Ingeniero Cloud,ai
+adzuna529,Software,Ingeniero de Software,ia
+adzuna537,Software,Ingeniero de Software,ai
+adzuna541,Nube,Ingeniero MLOps,ai
+adzuna543,Software,Desarrollador Full Stack,cv
+adzuna560,Software,Ingeniero de Pruebas y QA,ia
+adzuna561,Software,Ingeniero de Pruebas y QA,ai
+adzuna562,Software,Ingeniero de Pruebas y QA,ia
+adzuna564,Seguridad,Analista de Ciberseguridad,ia
+adzuna577,Nube,Arquitecto de IA,genai
+adzuna577,Nube,Arquitecto de IA,rag
+adzuna577,Nube,Arquitecto de IA,ai
+adzuna577,Nube,Arquitecto de IA,openai
+adzuna577,Nube,Arquitecto de IA,langchain
+adzuna578,Nube,Administrador de Sistemas,ai
+adzuna579,Software,Desarrollador Móvil,prompt engineering
+adzuna598,Seguridad,Analista de Ciberseguridad,ia
+adzuna607,Datos,Científico de Datos,data science
+adzuna609,Seguridad,Analista de Ciberseguridad,ia
+adzuna625,Seguridad,Analista de Ciberseguridad,ia
+adzuna633,Datos,Ingeniero de Machine Learning,machine learning
+adzuna650,Datos,Ingeniero de Machine Learning,inteligencia artificial
+adzuna650,Datos,Ingeniero de Machine Learning,machine learning
+adzuna650,Datos,Ingeniero de Machine Learning,procesamiento de lenguaje natural
+adzuna650,Datos,Ingeniero de Machine Learning,ia
+adzuna650,Datos,Ingeniero de Machine Learning,nlp
 arbeitnow1,Software,Desarrollador Backend,ai
-arbeitnow2,Software,Desarrollador Backend,"rag, ai, llm, llms"
+arbeitnow2,Software,Desarrollador Backend,rag
+arbeitnow2,Software,Desarrollador Backend,ai
+arbeitnow2,Software,Desarrollador Backend,llm
+arbeitnow2,Software,Desarrollador Backend,llms
 arbeitnow3,Software,Desarrollador Frontend,ai
 arbeitnow4,Software,Desarrollador Frontend,ai
 arbeitnow7,Software,Desarrollador Frontend,ai
-arbeitnow8,Software,Arquitecto de Software,llm
-arbeitnow9,Software,Desarrollador Backend,"artificial intelligence, ai"
+arbeitnow9,Software,Desarrollador Backend,artificial intelligence
+arbeitnow9,Software,Desarrollador Backend,ai
 arbeitnow10,Nube,Ingeniero Cloud,ai
-arbeitnow11,Seguridad,Especialista IAM y PAM,"ai, copilot, mistral, openai, anthropic"
+arbeitnow11,Nube,Administrador de Sistemas,ai
+arbeitnow11,Nube,Administrador de Sistemas,copilot
+arbeitnow11,Nube,Administrador de Sistemas,mistral
+arbeitnow11,Nube,Administrador de Sistemas,openai
+arbeitnow11,Nube,Administrador de Sistemas,anthropic
 arbeitnow12,Software,Arquitecto de Software,ai
 arbeitnow14,Software,Ingeniero de Software,ai
-arbeitnow15,Datos,Analista de Datos,"data science, ai"
+arbeitnow15,Datos,Analista de Datos,data science
+arbeitnow15,Datos,Analista de Datos,ai
 arbeitnow16,Datos,Administrador de Bases de Datos,ai
 arbeitnow17,Software,Ingeniero de Software,ai
-arbeitnow18,Software,Ingeniero de Software,ai
-arbeitnow19,Software,Desarrollador Backend,"data science, prompts, ai, llm, claude, langchain"
-arbeitnow21,Software,Arquitecto de Software,"ai, llm, gpt, chatgpt, gemini, claude"
-arbeitnow23,Software,Desarrollador Backend,ai
+arbeitnow21,Software,Arquitecto de Software,ai
+arbeitnow21,Software,Arquitecto de Software,llm
+arbeitnow21,Software,Arquitecto de Software,gpt
+arbeitnow21,Software,Arquitecto de Software,chatgpt
+arbeitnow21,Software,Arquitecto de Software,gemini
+arbeitnow21,Software,Arquitecto de Software,claude
 arbeitnow24,Redes,Ingeniero de Telecomunicaciones,ai
-arbeitnow25,Software,Desarrollador Backend,"ai, llms"
-arbeitnow26,Software,Ingeniero de Software,"ai, llm, chatgpt, claude, hugging face"
+arbeitnow25,Software,Desarrollador Backend,ai
+arbeitnow25,Software,Desarrollador Backend,llms
 arbeitnow27,Software,Ingeniero de Pruebas y QA,ai
 arbeitnow29,Software,Ingeniero de Software,ai
-arbeitnow31,Software,Desarrollador Frontend,ai
 arbeitnow32,Software,Ingeniero de Software,ai
-arbeitnow33,Datos,Ingeniero de Machine Learning,"machine learning, genai, ia, ai, llm, llms, mistral, llama, mlflow"
-arbeitnow34,Software,Arquitecto de Software,"ai, claude"
-arbeitnow36,Datos,Ingeniero de Machine Learning,"machine learning, data science, rag, ai, llm, langchain, qdrant"
-arbeitnow37,Software,Ingeniero de Software,"ai, openai"
-arbeitnow38,Datos,Científico de Investigación en IA,"ai, gpt, claude, anthropic, fine-tuning, reinforcement learning"
-arbeitnow39,Datos,Científico de Investigación en IA,"deep learning, ai, llm, gpt, anthropic"
-arbeitnow40,Nube,Administrador de Sistemas,"artificial intelligence, generative ai, ai, llms"
-arbeitnow41,Software,Desarrollador Frontend,"genai, ai, claude"
-arbeitnow43,Software,Ingeniero de Software,ai
-arbeitnow44,Software,Desarrollador Backend,"rag, ai, llm"
-arbeitnow45,Software,Ingeniero de Pruebas y QA,"ai, llms"
+arbeitnow33,Datos,Ingeniero de Machine Learning,machine learning
+arbeitnow33,Datos,Ingeniero de Machine Learning,genai
+arbeitnow33,Datos,Ingeniero de Machine Learning,ia
+arbeitnow33,Datos,Ingeniero de Machine Learning,ai
+arbeitnow33,Datos,Ingeniero de Machine Learning,llm
+arbeitnow33,Datos,Ingeniero de Machine Learning,llms
+arbeitnow33,Datos,Ingeniero de Machine Learning,mistral
+arbeitnow33,Datos,Ingeniero de Machine Learning,llama
+arbeitnow33,Datos,Ingeniero de Machine Learning,mlflow
+arbeitnow34,Software,Arquitecto de Software,ai
+arbeitnow34,Software,Arquitecto de Software,claude
+arbeitnow36,Datos,Ingeniero de Machine Learning,machine learning
+arbeitnow36,Datos,Ingeniero de Machine Learning,data science
+arbeitnow36,Datos,Ingeniero de Machine Learning,rag
+arbeitnow36,Datos,Ingeniero de Machine Learning,ai
+arbeitnow36,Datos,Ingeniero de Machine Learning,llm
+arbeitnow36,Datos,Ingeniero de Machine Learning,langchain
+arbeitnow36,Datos,Ingeniero de Machine Learning,qdrant
+arbeitnow38,Datos,Científico de Investigación en IA,ai
+arbeitnow38,Datos,Científico de Investigación en IA,gpt
+arbeitnow38,Datos,Científico de Investigación en IA,claude
+arbeitnow38,Datos,Científico de Investigación en IA,anthropic
+arbeitnow38,Datos,Científico de Investigación en IA,fine-tuning
+arbeitnow38,Datos,Científico de Investigación en IA,reinforcement learning
+arbeitnow39,Datos,Científico de Investigación en IA,deep learning
+arbeitnow39,Datos,Científico de Investigación en IA,ai
+arbeitnow39,Datos,Científico de Investigación en IA,llm
+arbeitnow39,Datos,Científico de Investigación en IA,gpt
+arbeitnow39,Datos,Científico de Investigación en IA,anthropic
+arbeitnow44,Software,Desarrollador Backend,rag
+arbeitnow44,Software,Desarrollador Backend,ai
+arbeitnow44,Software,Desarrollador Backend,llm
+arbeitnow45,Software,Ingeniero de Pruebas y QA,ai
+arbeitnow45,Software,Ingeniero de Pruebas y QA,llms
 arbeitnow46,Datos,Administrador de Bases de Datos,cv
-arbeitnow49,Datos,Administrador de Bases de Datos,"ai, copilot"
-arbeitnow50,Software,Ingeniero de Software,"ai, llms"
+arbeitnow49,Datos,Administrador de Bases de Datos,ai
+arbeitnow49,Datos,Administrador de Bases de Datos,copilot
 arbeitnow51,Software,Desarrollador Full Stack,ai
 arbeitnow52,Software,Desarrollador Backend,ai
-arbeitnow53,Software,Arquitecto de Software,"ia, ai, llms, claude, mistral, openai, anthropic"
+arbeitnow53,Software,Arquitecto de Software,ia
+arbeitnow53,Software,Arquitecto de Software,ai
+arbeitnow53,Software,Arquitecto de Software,llms
+arbeitnow53,Software,Arquitecto de Software,claude
+arbeitnow53,Software,Arquitecto de Software,mistral
+arbeitnow53,Software,Arquitecto de Software,openai
+arbeitnow53,Software,Arquitecto de Software,anthropic
 arbeitnow54,Nube,Ingeniero de Confiabilidad (SRE),ai
 arbeitnow55,Software,Desarrollador Backend,ai
 arbeitnow56,Datos,Arquitecto de Datos,ai
-arbeitnow57,Datos,Ingeniero de Machine Learning,"artificial intelligence, machine learning, computer vision, ai, tensorflow, pytorch, opencv"
-arbeitnow58,Software,Desarrollador Backend,"genai, ai"
-arbeitnow59,Datos,Ingeniero de Machine Learning,"machine learning, ai"
-arbeitnow61,Datos,Ingeniero de Machine Learning,"machine learning, ai"
+arbeitnow57,Datos,Ingeniero de Machine Learning,artificial intelligence
+arbeitnow57,Datos,Ingeniero de Machine Learning,machine learning
+arbeitnow57,Datos,Ingeniero de Machine Learning,computer vision
+arbeitnow57,Datos,Ingeniero de Machine Learning,ai
+arbeitnow57,Datos,Ingeniero de Machine Learning,tensorflow
+arbeitnow57,Datos,Ingeniero de Machine Learning,pytorch
+arbeitnow57,Datos,Ingeniero de Machine Learning,opencv
+arbeitnow59,Datos,Ingeniero de Machine Learning,machine learning
+arbeitnow59,Datos,Ingeniero de Machine Learning,ai
+arbeitnow61,Datos,Ingeniero de Machine Learning,machine learning
+arbeitnow61,Datos,Ingeniero de Machine Learning,ai
 arbeitnow63,Software,Desarrollador Backend,ai
-arbeitnow64,Software,Desarrollador Frontend,"ai, anthropic"
-arbeitnow65,Software,Ingeniero de Software,"ai, llm, chatgpt, claude, hugging face"
-arbeitnow66,Datos,Ingeniero de Datos,"ai, cv"
-arbeitnow67,Datos,Ingeniero de Machine Learning,"machine learning, ai"
-arbeitnow68,Software,Desarrollador Backend,"ai, gemini, claude"
-arbeitnow69,Software,Desarrollador Backend,"ai, gemini, claude"
-arbeitnow70,Software,Desarrollador Backend,"ai, gemini, claude"
-arbeitnow72,Software,Ingeniero de Pruebas y QA,"ai, llms"
-arbeitnow73,Datos,Científico de Investigación en IA,"ai, llms"
+arbeitnow64,Software,Desarrollador Frontend,ai
+arbeitnow64,Software,Desarrollador Frontend,anthropic
+arbeitnow66,Datos,Ingeniero de Datos,ai
+arbeitnow66,Datos,Ingeniero de Datos,cv
+arbeitnow67,Datos,Ingeniero de Machine Learning,machine learning
+arbeitnow67,Datos,Ingeniero de Machine Learning,ai
+arbeitnow72,Software,Ingeniero de Pruebas y QA,ai
+arbeitnow72,Software,Ingeniero de Pruebas y QA,llms
 arbeitnow74,Software,Desarrollador Full Stack,computer vision
-arbeitnow75,Software,Arquitecto de Software,"ai, llm, claude"
-arbeitnow76,Software,Ingeniero de Software,"ai, llm, cv, claude"
-arbeitnow77,Software,Ingeniero de Software,"ai, cv, claude"
-arbeitnow78,Datos,Analista de Datos,"ai, chatgpt, claude"
-arbeitnow79,Datos,Ingeniero de Machine Learning,"artificial intelligence, machine learning"
-arbeitnow80,Datos,Científico de Investigación en IA,"artificial intelligence, ai"
-arbeitnow83,Datos,Administrador de Bases de Datos,"ai, llm, pln, vector database"
+arbeitnow80,Datos,Científico de Investigación en IA,artificial intelligence
+arbeitnow80,Datos,Científico de Investigación en IA,ai
 arbeitnow84,Software,Ingeniero de Software,ai
-arbeitnow85,Datos,Administrador de Bases de Datos,ai
 arbeitnow87,Software,Ingeniero de Software,ai
-arbeitnow88,Datos,Ingeniero de Machine Learning,"machine learning, ai, llm, llms"
+arbeitnow88,Datos,Ingeniero de Machine Learning,machine learning
+arbeitnow88,Datos,Ingeniero de Machine Learning,ai
+arbeitnow88,Datos,Ingeniero de Machine Learning,llm
+arbeitnow88,Datos,Ingeniero de Machine Learning,llms
 arbeitnow89,Redes,Ingeniero de Redes,ai
-arbeitnow91,Software,Diseñador UX/UI,"ai, cv, claude"
-arbeitnow92,Software,Ingeniero de Software,ai
-arbeitnow93,Software,Desarrollador Full Stack,ai
-arbeitnow94,Software,Desarrollador Full Stack,ai
-arbeitnow95,Datos,Científico de Investigación en IA,"artificial intelligence, ai"
-arbeitnow96,Software,Ingeniero de Software,ai
-arbeitnow97,Software,Ingeniero de Software,ai
+arbeitnow91,Software,Diseñador UX/UI,ai
+arbeitnow91,Software,Diseñador UX/UI,cv
+arbeitnow91,Software,Diseñador UX/UI,claude
+arbeitnow95,Datos,Científico de Investigación en IA,artificial intelligence
+arbeitnow95,Datos,Científico de Investigación en IA,ai
 arbeitnow98,Datos,Ingeniero de Datos,ai
 arbeitnow99,Software,Ingeniero de Pruebas y QA,ai
-arbeitnow100,Software,Ingeniero de Software,"generative ai, rag, ai, llm"
-arbeitnow101,Datos,Ingeniero de Datos,"artificial intelligence, ai, hugging face, tensorflow, pytorch, scikit-learn, xgboost"
-arbeitnow102,Nube,Ingeniero de Confiabilidad (SRE),ai
-arbeitnow103,Software,Ingeniero de Software,"prompts, llms"
+arbeitnow100,Software,Ingeniero de Software,generative ai
+arbeitnow100,Software,Ingeniero de Software,rag
+arbeitnow100,Software,Ingeniero de Software,ai
+arbeitnow100,Software,Ingeniero de Software,llm
+arbeitnow101,Datos,Ingeniero de Datos,artificial intelligence
+arbeitnow101,Datos,Ingeniero de Datos,ai
+arbeitnow101,Datos,Ingeniero de Datos,hugging face
+arbeitnow101,Datos,Ingeniero de Datos,tensorflow
+arbeitnow101,Datos,Ingeniero de Datos,pytorch
+arbeitnow101,Datos,Ingeniero de Datos,scikit-learn
+arbeitnow101,Datos,Ingeniero de Datos,xgboost
+arbeitnow103,Software,Ingeniero de Software,prompts
+arbeitnow103,Software,Ingeniero de Software,llms
 arbeitnow104,Software,Ingeniero de Software,ai
-arbeitnow105,Software,Ingeniero de Software,"generative ai, rag, ai, llm, llms"
+arbeitnow105,Software,Ingeniero de Software,generative ai
+arbeitnow105,Software,Ingeniero de Software,rag
+arbeitnow105,Software,Ingeniero de Software,ai
+arbeitnow105,Software,Ingeniero de Software,llm
+arbeitnow105,Software,Ingeniero de Software,llms
 arbeitnow106,Software,Ingeniero de Software,ai
-arbeitnow107,Datos,Administrador de Bases de Datos,"artificial intelligence, ai"
+arbeitnow107,Datos,Administrador de Bases de Datos,artificial intelligence
+arbeitnow107,Datos,Administrador de Bases de Datos,ai
 arbeitnow108,Software,Desarrollador Backend,ai
-arbeitnow109,Datos,Ingeniero de Datos,ai
-arbeitnow110,Software,Desarrollador Backend,"data science, ai, llm, cv"
-arbeitnow111,Datos,Administrador de Bases de Datos,"ai, llm, pln, vector database"
-arbeitnow114,Software,Arquitecto de Software,"ai, claude"
+arbeitnow110,Software,Desarrollador Backend,data science
+arbeitnow110,Software,Desarrollador Backend,ai
+arbeitnow110,Software,Desarrollador Backend,llm
+arbeitnow110,Software,Desarrollador Backend,cv
+arbeitnow114,Software,Arquitecto de Software,ai
+arbeitnow114,Software,Arquitecto de Software,claude
 arbeitnow115,Software,Ingeniero de Pruebas y QA,ai
-arbeitnow116,Software,Ingeniero de Software,ai
 arbeitnow118,Datos,Ingeniero de Machine Learning,machine learning
-arbeitnow119,Software,Desarrollador Backend,"genai, rag, ai, llm"
-arbeitnow120,Software,Desarrollador Full Stack,"rag, ai, llm, llms, openai, anthropic"
-arbeitnow121,Redes,Ingeniero de Redes,ai
-arbeitnow122,Software,Ingeniero de Software,ai
-arbeitnow123,Software,Ingeniero de Software,ai
-arbeitnow124,Software,Ingeniero de Software,"artificial intelligence, openai"
-arbeitnow125,Software,Ingeniero de Software,"artificial intelligence, openai"
-arbeitnow127,Datos,Ingeniero de Machine Learning,"ai, llm, llms, perplexity, openai, anthropic, pytorch"
+arbeitnow119,Software,Desarrollador Backend,genai
+arbeitnow119,Software,Desarrollador Backend,rag
+arbeitnow119,Software,Desarrollador Backend,ai
+arbeitnow119,Software,Desarrollador Backend,llm
+arbeitnow120,Software,Desarrollador Full Stack,rag
+arbeitnow120,Software,Desarrollador Full Stack,ai
+arbeitnow120,Software,Desarrollador Full Stack,llm
+arbeitnow120,Software,Desarrollador Full Stack,llms
+arbeitnow120,Software,Desarrollador Full Stack,openai
+arbeitnow120,Software,Desarrollador Full Stack,anthropic
+arbeitnow127,Datos,Ingeniero de Machine Learning,ai
+arbeitnow127,Datos,Ingeniero de Machine Learning,llm
+arbeitnow127,Datos,Ingeniero de Machine Learning,llms
+arbeitnow127,Datos,Ingeniero de Machine Learning,perplexity
+arbeitnow127,Datos,Ingeniero de Machine Learning,openai
+arbeitnow127,Datos,Ingeniero de Machine Learning,anthropic
+arbeitnow127,Datos,Ingeniero de Machine Learning,pytorch
 arbeitnow128,Software,Desarrollador Backend,ai
-arbeitnow129,Software,Ingeniero de Software,"ai, llms"
+arbeitnow129,Software,Ingeniero de Software,ai
+arbeitnow129,Software,Ingeniero de Software,llms
 arbeitnow131,Software,Ingeniero de Software,ai
-arbeitnow132,Datos,Ingeniero de Machine Learning,"machine learning, data science, ai, llm"
-arbeitnow133,Datos,Ingeniero de Machine Learning,"machine learning, data science, generative ai, ai, llm"
-arbeitnow134,Software,Ingeniero de Pruebas y QA,"ai, cv"
+arbeitnow133,Datos,Ingeniero de Machine Learning,machine learning
+arbeitnow133,Datos,Ingeniero de Machine Learning,data science
+arbeitnow133,Datos,Ingeniero de Machine Learning,generative ai
+arbeitnow133,Datos,Ingeniero de Machine Learning,ai
+arbeitnow133,Datos,Ingeniero de Machine Learning,llm
 arbeitnow135,Software,Arquitecto de Software,ai
-arbeitnow136,Software,Desarrollador Backend,ai
-arbeitnow137,Software,Arquitecto de Software,ai
-arbeitnow138,Software,Ingeniero de Software,"ai, llm, llms"
-arbeitnow139,Software,Ingeniero de Software,"genai, ai, llm, llms, openai, langchain, llamaindex"
-arbeitnow140,Software,Ingeniero de Software,ai
-arbeitnow141,Software,Desarrollador Backend,"ai, llms"
-arbeitnow142,Software,Desarrollador Backend,ai
-arbeitnow143,Datos,Ingeniero de Machine Learning,"ai, llm, llms, perplexity, openai, anthropic, pytorch"
+arbeitnow143,Datos,Ingeniero de Machine Learning,ai
+arbeitnow143,Datos,Ingeniero de Machine Learning,llm
+arbeitnow143,Datos,Ingeniero de Machine Learning,llms
+arbeitnow143,Datos,Ingeniero de Machine Learning,perplexity
+arbeitnow143,Datos,Ingeniero de Machine Learning,openai
+arbeitnow143,Datos,Ingeniero de Machine Learning,anthropic
+arbeitnow143,Datos,Ingeniero de Machine Learning,pytorch
 arbeitnow144,Datos,Científico de Datos,data science
-arbeitnow145,Software,Ingeniero de Software,"artificial intelligence, data science, ai"
-arbeitnow146,Software,Desarrollador Backend,"ai, claude"
+arbeitnow145,Software,Ingeniero de Software,artificial intelligence
+arbeitnow145,Software,Ingeniero de Software,data science
+arbeitnow145,Software,Ingeniero de Software,ai
 arbeitnow147,Redes,Ingeniero de Redes,ai
-arbeitnow148,Redes,Ingeniero de Redes,ai
-arbeitnow149,Software,Ingeniero de Pruebas y QA,ai
-arbeitnow150,Software,Arquitecto de Software,"ai, tensorflow, pytorch"
-arbeitnow151,Redes,Ingeniero de Redes,ai
-arbeitnow152,Software,Ingeniero NLP y LLM,ai
-arbeitnow153,Software,Ingeniero de Pruebas y QA,ai
-arbeitnow154,Datos,Científico de Datos,"data science, generative ai, ai, gemini"
+arbeitnow148,Software,Ingeniero de Software,ai
+arbeitnow150,Software,Arquitecto de Software,ai
+arbeitnow150,Software,Arquitecto de Software,tensorflow
+arbeitnow150,Software,Arquitecto de Software,pytorch
+arbeitnow151,Software,Ingeniero NLP y LLM,ai
+arbeitnow152,Software,Ingeniero de Pruebas y QA,ai
 arbeitnow155,Redes,Ingeniero de Redes,ai
-arbeitnow156,Redes,Ingeniero de Redes,ai
-arbeitnow157,Redes,Ingeniero de Redes,ai
-arbeitnow158,Redes,Ingeniero de Redes,ai
-arbeitnow159,Software,Ingeniero NLP y LLM,ai
-arbeitnow160,Software,Ingeniero de Pruebas y QA,ai
-arbeitnow162,Redes,Ingeniero de Redes,ai
-arbeitnow163,Redes,Ingeniero de Redes,ai
-arbeitnow164,Redes,Ingeniero de Redes,ai
-arbeitnow165,Software,Ingeniero NLP y LLM,ai
-arbeitnow166,Software,Ingeniero de Pruebas y QA,ai
-arbeitnow167,Software,Ingeniero de Software,ai
-arbeitnow168,Datos,Ingeniero de Machine Learning,"machine learning, ai"
-arbeitnow169,Software,Arquitecto de Software,ai
-arbeitnow170,Software,Ingeniero de Software,"ai, llm"
-arbeitnow171,Datos,Ingeniero de Machine Learning,"ai, llm, llms, perplexity, openai, anthropic, pytorch"
-arbeitnow172,Datos,Ingeniero de Machine Learning,"ai, llm, llms, openai, anthropic, pytorch"
-arbeitnow173,Software,Ingeniero de Software,ai
-arbeitnow174,Software,Desarrollador Backend,"rag, ai, llm, gemini, openai, anthropic"
-arbeitnow177,Software,Ingeniero de Pruebas y QA,"computer vision, ai, sora"
-arbeitnow178,Software,Ingeniero de Pruebas y QA,"computer vision, ai, sora"
-arbeitnow179,Datos,Ingeniero de Machine Learning,"machine learning, ai"
-arbeitnow180,Redes,Ingeniero de Redes,ai
+arbeitnow156,Software,Ingeniero de Software,ai
+arbeitnow157,Software,Ingeniero NLP y LLM,ai
+arbeitnow158,Software,Ingeniero de Pruebas y QA,ai
+arbeitnow160,Redes,Ingeniero de Redes,ai
+arbeitnow161,Software,Ingeniero de Software,ai
+arbeitnow162,Software,Ingeniero NLP y LLM,ai
+arbeitnow163,Software,Ingeniero de Pruebas y QA,ai
+arbeitnow165,Datos,Ingeniero de Machine Learning,machine learning
+arbeitnow165,Datos,Ingeniero de Machine Learning,ai
+arbeitnow168,Datos,Ingeniero de Machine Learning,ai
+arbeitnow168,Datos,Ingeniero de Machine Learning,llm
+arbeitnow168,Datos,Ingeniero de Machine Learning,llms
+arbeitnow168,Datos,Ingeniero de Machine Learning,perplexity
+arbeitnow168,Datos,Ingeniero de Machine Learning,openai
+arbeitnow168,Datos,Ingeniero de Machine Learning,anthropic
+arbeitnow168,Datos,Ingeniero de Machine Learning,pytorch
+arbeitnow169,Datos,Ingeniero de Machine Learning,ai
+arbeitnow169,Datos,Ingeniero de Machine Learning,llm
+arbeitnow169,Datos,Ingeniero de Machine Learning,llms
+arbeitnow169,Datos,Ingeniero de Machine Learning,openai
+arbeitnow169,Datos,Ingeniero de Machine Learning,anthropic
+arbeitnow169,Datos,Ingeniero de Machine Learning,pytorch
+arbeitnow170,Software,Ingeniero de Software,ai
+arbeitnow171,Software,Desarrollador Backend,rag
+arbeitnow171,Software,Desarrollador Backend,ai
+arbeitnow171,Software,Desarrollador Backend,llm
+arbeitnow171,Software,Desarrollador Backend,gemini
+arbeitnow171,Software,Desarrollador Backend,openai
+arbeitnow171,Software,Desarrollador Backend,anthropic
+arbeitnow174,Software,Ingeniero de Pruebas y QA,computer vision
+arbeitnow174,Software,Ingeniero de Pruebas y QA,ai
+arbeitnow174,Software,Ingeniero de Pruebas y QA,sora
+arbeitnow175,Software,Ingeniero de Pruebas y QA,computer vision
+arbeitnow175,Software,Ingeniero de Pruebas y QA,ai
+arbeitnow175,Software,Ingeniero de Pruebas y QA,sora
+arbeitnow176,Datos,Ingeniero de Machine Learning,machine learning
+arbeitnow176,Datos,Ingeniero de Machine Learning,ai
+arbeitnow177,Redes,Ingeniero de Redes,ai
+arbeitnow178,Software,Ingeniero de Software,ai
+arbeitnow179,Software,Ingeniero NLP y LLM,ai
+arbeitnow180,Software,Ingeniero de Pruebas y QA,ai
 arbeitnow181,Redes,Ingeniero de Redes,ai
-arbeitnow182,Redes,Ingeniero de Redes,ai
-arbeitnow183,Software,Ingeniero NLP y LLM,ai
-arbeitnow184,Software,Ingeniero de Pruebas y QA,ai
-arbeitnow185,Redes,Ingeniero de Redes,ai
-arbeitnow186,Redes,Ingeniero de Redes,ai
-arbeitnow187,Software,Arquitecto de Software,ai
-arbeitnow188,Software,Ingeniero de Software,ai
-arbeitnow189,Datos,Ingeniero de Machine Learning,"ai, llm, llms, perplexity, openai, anthropic, pytorch"
-arbeitnow190,Datos,Ingeniero de Machine Learning,"ai, llm, llms, openai, anthropic, pytorch"
-arbeitnow191,Software,Desarrollador Backend,ai
-arbeitnow192,Datos,Ingeniero de Machine Learning,"artificial intelligence, machine learning, ai"
-arbeitnow193,Software,Desarrollador Backend,"ai, claude, copilot, github copilot"
-arbeitnow194,Datos,Ingeniero de Machine Learning,machine learning
-arbeitnow195,Datos,Ingeniero de Machine Learning,"artificial intelligence, machine learning, ai"
-arbeitnow196,Software,Ingeniero de Software,ai
-arbeitnow197,Datos,Científico de Investigación en IA,"ai, llm, llms, fine-tuning"
-arbeitnow198,Datos,Ingeniero de Datos,ai
-arbeitnow199,Software,Ingeniero de Software,ai
-arbeitnow200,Software,Ingeniero de Software,"ai, mistral, openai"
-arbeitnow202,Redes,Ingeniero de Redes,ai
-get_on_board1,Software,Ingeniero de Software,"chatgpt, claude"
-get_on_board2,Software,Desarrollador Backend,ai
-get_on_board4,Software,Ingeniero de Software,"ai, claude"
-get_on_board6,Software,Desarrollador Backend,"ai, llm, openai"
-get_on_board10,Datos,Administrador de Bases de Datos,"prompts, ai, llm, claude"
+arbeitnow182,Software,Arquitecto de Software,ai
+arbeitnow184,Datos,Ingeniero de Machine Learning,ai
+arbeitnow184,Datos,Ingeniero de Machine Learning,llm
+arbeitnow184,Datos,Ingeniero de Machine Learning,llms
+arbeitnow184,Datos,Ingeniero de Machine Learning,perplexity
+arbeitnow184,Datos,Ingeniero de Machine Learning,openai
+arbeitnow184,Datos,Ingeniero de Machine Learning,anthropic
+arbeitnow184,Datos,Ingeniero de Machine Learning,pytorch
+arbeitnow185,Datos,Ingeniero de Machine Learning,ai
+arbeitnow185,Datos,Ingeniero de Machine Learning,llm
+arbeitnow185,Datos,Ingeniero de Machine Learning,llms
+arbeitnow185,Datos,Ingeniero de Machine Learning,openai
+arbeitnow185,Datos,Ingeniero de Machine Learning,anthropic
+arbeitnow185,Datos,Ingeniero de Machine Learning,pytorch
+arbeitnow186,Software,Desarrollador Backend,ai
+arbeitnow187,Datos,Ingeniero de Machine Learning,artificial intelligence
+arbeitnow187,Datos,Ingeniero de Machine Learning,machine learning
+arbeitnow187,Datos,Ingeniero de Machine Learning,ai
+arbeitnow188,Software,Desarrollador Backend,ai
+arbeitnow188,Software,Desarrollador Backend,claude
+arbeitnow188,Software,Desarrollador Backend,copilot
+arbeitnow188,Software,Desarrollador Backend,github copilot
+arbeitnow189,Datos,Ingeniero de Machine Learning,machine learning
+arbeitnow190,Datos,Ingeniero de Machine Learning,artificial intelligence
+arbeitnow190,Datos,Ingeniero de Machine Learning,machine learning
+arbeitnow190,Datos,Ingeniero de Machine Learning,ai
+arbeitnow192,Datos,Científico de Investigación en IA,ai
+arbeitnow192,Datos,Científico de Investigación en IA,llm
+arbeitnow192,Datos,Científico de Investigación en IA,llms
+arbeitnow192,Datos,Científico de Investigación en IA,fine-tuning
+arbeitnow193,Datos,Ingeniero de Datos,ai
+arbeitnow194,Software,Ingeniero de Software,ai
+arbeitnow195,Software,Ingeniero de Software,ai
+arbeitnow195,Software,Ingeniero de Software,mistral
+arbeitnow195,Software,Ingeniero de Software,openai
+arbeitnow197,Software,Ingeniero de Software,ai
+arbeitnow199,Datos,Ingeniero de Datos,ai
+arbeitnow202,Datos,Administrador de Bases de Datos,prompts
+arbeitnow202,Datos,Administrador de Bases de Datos,ai
+arbeitnow202,Datos,Administrador de Bases de Datos,gemini
+arbeitnow202,Datos,Administrador de Bases de Datos,claude
+get_on_board1,Software,Ingeniero de Software,chatgpt
+get_on_board1,Software,Ingeniero de Software,claude
+get_on_board4,Software,Ingeniero de Software,ai
+get_on_board4,Software,Ingeniero de Software,claude
+get_on_board6,Software,Desarrollador Backend,ai
+get_on_board6,Software,Desarrollador Backend,llm
+get_on_board6,Software,Desarrollador Backend,openai
+get_on_board10,Datos,Administrador de Bases de Datos,prompts
+get_on_board10,Datos,Administrador de Bases de Datos,ai
+get_on_board10,Datos,Administrador de Bases de Datos,llm
+get_on_board10,Datos,Administrador de Bases de Datos,claude
 get_on_board11,Software,Ingeniero de Software,ai
 get_on_board12,Software,Desarrollador Backend,ia
 get_on_board14,Software,Desarrollador Full Stack,ia
 get_on_board16,Software,Ingeniero de Software,ai
-get_on_board17,Software,Ingeniero de Software,"ai, claude"
-get_on_board19,Software,Desarrollador Backend,ai
+get_on_board17,Software,Ingeniero de Software,ai
+get_on_board17,Software,Ingeniero de Software,claude
 get_on_board20,Software,Desarrollador Backend,ai
-get_on_board21,Software,Desarrollador Backend,"rag, ia, ai, llms"
-get_on_board23,Software,Desarrollador Backend,"ai, llm"
-get_on_board29,Datos,Administrador de Bases de Datos,ai
-get_on_board32,Software,Desarrollador Full Stack,"prompts, rag, ia, chatgpt, claude, copilot, github copilot"
-get_on_board35,Software,Desarrollador Web,"ai, claude"
+get_on_board21,Software,Desarrollador Backend,rag
+get_on_board21,Software,Desarrollador Backend,ia
+get_on_board21,Software,Desarrollador Backend,ai
+get_on_board21,Software,Desarrollador Backend,llms
+get_on_board32,Software,Desarrollador Full Stack,prompts
+get_on_board32,Software,Desarrollador Full Stack,rag
+get_on_board32,Software,Desarrollador Full Stack,ia
+get_on_board32,Software,Desarrollador Full Stack,chatgpt
+get_on_board32,Software,Desarrollador Full Stack,claude
+get_on_board32,Software,Desarrollador Full Stack,copilot
+get_on_board32,Software,Desarrollador Full Stack,github copilot
+get_on_board35,Software,Desarrollador Web,ai
+get_on_board35,Software,Desarrollador Web,claude
 get_on_board37,Software,Desarrollador Backend,cv
 get_on_board47,Datos,Analista de Business Intelligence,data science
-get_on_board50,Datos,Ingeniero de Machine Learning,"machine learning, deep learning, prompt engineering, llms"
-get_on_board51,Datos,Ingeniero de Datos,claude
+get_on_board50,Datos,Ingeniero de Machine Learning,machine learning
+get_on_board50,Datos,Ingeniero de Machine Learning,deep learning
+get_on_board50,Datos,Ingeniero de Machine Learning,prompt engineering
+get_on_board50,Datos,Ingeniero de Machine Learning,llms
 get_on_board52,Datos,Analista de Datos,ia
 get_on_board55,Datos,Científico de Datos,machine learning
 get_on_board59,Datos,Científico de Datos,machine learning
-get_on_board62,Datos,Analista de Business Intelligence,"ai, copilot"
+get_on_board62,Datos,Analista de Business Intelligence,ai
+get_on_board62,Datos,Analista de Business Intelligence,copilot
 get_on_board65,Software,Ingeniero de Pruebas y QA,ai
 get_on_board66,Software,Ingeniero de Software,ai
-get_on_board67,Software,Ingeniero de Pruebas y QA,ai
-get_on_board69,Software,Desarrollador Frontend,"ai, claude, copilot"
+get_on_board69,Software,Desarrollador Frontend,ai
+get_on_board69,Software,Desarrollador Frontend,claude
+get_on_board69,Software,Desarrollador Frontend,copilot
 get_on_board70,Software,Ingeniero de Software,ia
-get_on_board76,Software,Desarrollador Full Stack,"ai, claude"
-get_on_board77,Datos,Administrador de Bases de Datos,"inteligencia artificial, ia"
+get_on_board76,Software,Desarrollador Full Stack,ai
+get_on_board76,Software,Desarrollador Full Stack,claude
+get_on_board77,Datos,Administrador de Bases de Datos,inteligencia artificial
+get_on_board77,Datos,Administrador de Bases de Datos,ia
 get_on_board81,Software,Desarrollador Backend,ai
-get_on_board82,Datos,Administrador de Bases de Datos,ai
 get_on_board83,Software,Ingeniero de Software,inteligencia artificial
-get_on_board84,Software,Desarrollador Backend,"computer vision, ai, llms"
+get_on_board84,Software,Desarrollador Backend,computer vision
+get_on_board84,Software,Desarrollador Backend,ai
+get_on_board84,Software,Desarrollador Backend,llms
 get_on_board86,Datos,Ingeniero de Datos,inteligencia artificial
-get_on_board88,Software,Desarrollador Backend,ai
 get_on_board89,Software,Desarrollador Full Stack,ai
-get_on_board91,Software,Desarrollador Backend,"ai, llm, openai, anthropic"
-get_on_board94,Software,Desarrollador Backend,"ai, llm, claude, copilot"
-get_on_board95,Software,Desarrollador Full Stack,"ia, claude"
-get_on_board100,Software,Ingeniero de Software,"inteligencia artificial, ia, ai, claude"
-get_on_board103,Seguridad,Analista de Ciberseguridad,"prompts, ia"
-jobicy1,Software,Desarrollador Backend,"prompts, ai, chatgpt, gemini, claude"
-jobicy2,Software,Ingeniero de Pruebas y QA,"prompt engineering, ai"
-jobicy3,Datos,Administrador de Bases de Datos,"prompt engineering, prompts, ai, llm, claude"
-jobicy4,Software,Desarrollador Backend,"ai, claude, copilot, openai"
-jobicy5,Software,Desarrollador Backend,"ai, claude, copilot, openai"
-jobicy6,Software,Desarrollador Backend,ai
-jobicy7,Software,Ingeniero de Software,"data science, ai"
-jobicy8,Software,Desarrollador Backend,"data science, ai"
-jobicy9,Software,Desarrollador Backend,"data science, ai"
-jobicy10,Software,Desarrollador Backend,"data science, ai"
-jobicy11,Datos,Científico de Datos,"data science, openai"
+get_on_board91,Software,Desarrollador Backend,ai
+get_on_board91,Software,Desarrollador Backend,llm
+get_on_board91,Software,Desarrollador Backend,openai
+get_on_board91,Software,Desarrollador Backend,anthropic
+get_on_board94,Software,Desarrollador Backend,ai
+get_on_board94,Software,Desarrollador Backend,llm
+get_on_board94,Software,Desarrollador Backend,claude
+get_on_board94,Software,Desarrollador Backend,copilot
+get_on_board95,Software,Desarrollador Full Stack,ia
+get_on_board95,Software,Desarrollador Full Stack,claude
+get_on_board100,Software,Ingeniero de Software,inteligencia artificial
+get_on_board100,Software,Ingeniero de Software,ia
+get_on_board100,Software,Ingeniero de Software,ai
+get_on_board100,Software,Ingeniero de Software,claude
+jobicy1,Software,Desarrollador Backend,prompts
+jobicy1,Software,Desarrollador Backend,ai
+jobicy1,Software,Desarrollador Backend,chatgpt
+jobicy1,Software,Desarrollador Backend,gemini
+jobicy1,Software,Desarrollador Backend,claude
+jobicy2,Software,Ingeniero de Pruebas y QA,prompt engineering
+jobicy2,Software,Ingeniero de Pruebas y QA,ai
+jobicy7,Software,Ingeniero de Software,data science
+jobicy7,Software,Ingeniero de Software,ai
+jobicy8,Software,Desarrollador Backend,data science
+jobicy8,Software,Desarrollador Backend,ai
+jobicy10,Software,Desarrollador Backend,data science
+jobicy10,Software,Desarrollador Backend,ai
 jobicy12,Software,Ingeniero de Software,ai
-jobicy13,Datos,Administrador de Bases de Datos,"data science, ai"
+jobicy13,Datos,Administrador de Bases de Datos,data science
+jobicy13,Datos,Administrador de Bases de Datos,ai
 jobicy14,Nube,Administrador de Sistemas,ai
-jobicy15,Software,Desarrollador Backend,openai
-jobicy16,Software,Desarrollador Backend,"ai, llm, claude, copilot, github copilot"
-jobicy17,Software,Desarrollador Backend,ai
-jobicy18,Software,Arquitecto de Software,"data science, prompt engineering, prompts, ai, llm"
+jobicy18,Software,Arquitecto de Software,data science
+jobicy18,Software,Arquitecto de Software,prompt engineering
+jobicy18,Software,Arquitecto de Software,prompts
+jobicy18,Software,Arquitecto de Software,ai
+jobicy18,Software,Arquitecto de Software,llm
 jobicy19,Software,Desarrollador Backend,ai
-jobicy20,Software,Ingeniero de Software,"data science, ai"
-jobicy21,Software,Ingeniero de Software,"data science, ai"
-jobicy22,Datos,Administrador de Bases de Datos,"generative ai, ai, llms, claude, anthropic"
-jobicy23,Datos,Ingeniero de Datos,"machine learning, data science, ai"
-jobicy24,Datos,Ingeniero de Machine Learning,"machine learning, ai"
-jobicy25,Software,Desarrollador Frontend,ai
-jobicy26,Software,Ingeniero de Software,"ai, llms, claude"
+jobicy20,Software,Ingeniero de Software,data science
+jobicy20,Software,Ingeniero de Software,ai
+jobicy21,Software,Ingeniero de Software,data science
+jobicy21,Software,Ingeniero de Software,ai
 jobicy27,Software,Desarrollador Frontend,ai
 jobicy28,Datos,Ingeniero de Datos,ai
-jobicy29,Software,Desarrollador Backend,"data science, ai"
-jobicy30,Software,Desarrollador Backend,"data science, ai"
-jobicy31,Datos,Ingeniero de Machine Learning,"machine learning, rag, ai, llm, langchain"
-jobicy32,Software,Ingeniero de Software,"prompts, ai"
-jobicy33,Software,Desarrollador Backend,ai
-jobicy34,Software,Desarrollador Frontend,"data science, ai"
-jobicy35,Software,Ingeniero de Software,"data science, ai"
-jobicy36,Software,Ingeniero de Software,"data science, ai"
-jobicy37,Software,Desarrollador Backend,"data science, ai"
-jobicy38,Datos,Ingeniero de Datos,"artificial intelligence, ai, llms"
-jobicy39,Software,Desarrollador Backend,ai
-jobicy40,Software,Desarrollador Backend,ai
-jobicy41,Datos,Analista de Datos,ai
-jobicy43,Software,Ingeniero de Software,"ai, claude"
-jobicy44,Software,Desarrollador Frontend,"artificial intelligence, ai"
-jobicy45,Software,Desarrollador Backend,ai
+jobicy29,Software,Desarrollador Backend,data science
+jobicy29,Software,Desarrollador Backend,ai
+jobicy30,Software,Desarrollador Backend,data science
+jobicy30,Software,Desarrollador Backend,ai
+jobicy32,Software,Ingeniero de Software,prompts
+jobicy32,Software,Ingeniero de Software,ai
+jobicy34,Software,Desarrollador Frontend,data science
+jobicy34,Software,Desarrollador Frontend,ai
+jobicy35,Software,Ingeniero de Software,data science
+jobicy35,Software,Ingeniero de Software,ai
+jobicy36,Software,Ingeniero de Software,data science
+jobicy36,Software,Ingeniero de Software,ai
+jobicy37,Software,Desarrollador Backend,data science
+jobicy37,Software,Desarrollador Backend,ai
 jobicy46,Datos,Ingeniero de Datos,genai
 jobicy47,Software,Ingeniero de Software,ai
+jobicy48,Software,Desarrollador Backend,ai
+jobicy48,Software,Desarrollador Backend,claude
 jooble2,Software,Ingeniero de Pruebas y QA,ai
 jooble11,Software,Ingeniero de Pruebas y QA,ai
-jooble12,Software,Ingeniero de Pruebas y QA,"ia, ai"
-jooble19,Software,Ingeniero NLP y LLM,"rag, ai, llm, pinecone"
-jooble26,Software,Arquitecto de Software,"genai, ia generativa, ia"
+jooble12,Software,Ingeniero de Pruebas y QA,ia
+jooble12,Software,Ingeniero de Pruebas y QA,ai
+jooble26,Software,Arquitecto de Software,genai
+jooble26,Software,Arquitecto de Software,ia generativa
+jooble26,Software,Arquitecto de Software,ia
 jooble27,Software,Desarrollador Backend,ia
 jooble29,Nube,Arquitecto de IA,ai
 jooble30,Nube,Ingeniero DevOps,ai
 jooble31,Software,Arquitecto de Software,ia
-jooble32,Software,Ingeniero NLP y LLM,"ia generativa, rag, ia, ai"
-jooble36,Nube,Arquitecto de IA,"inteligencia artificial, ia"
-jooble37,Software,Ingeniero de Software,"ia, llm"
+jooble32,Software,Ingeniero NLP y LLM,ia generativa
+jooble32,Software,Ingeniero NLP y LLM,rag
+jooble32,Software,Ingeniero NLP y LLM,ia
+jooble32,Software,Ingeniero NLP y LLM,ai
+jooble36,Nube,Arquitecto de IA,inteligencia artificial
+jooble36,Nube,Arquitecto de IA,ia
+jooble37,Software,Ingeniero de Software,ia
+jooble37,Software,Ingeniero de Software,llm
 jooble38,Seguridad,Analista de Ciberseguridad,ai
 jooble43,Seguridad,Analista de Ciberseguridad,ia
-jooble47,Software,Arquitecto de Software,"ia generativa, ia"
+jooble47,Software,Arquitecto de Software,ia generativa
+jooble47,Software,Arquitecto de Software,ia
 jooble50,Software,Desarrollador Backend,ia
 jooble51,Nube,Arquitecto Cloud,ai
 jooble55,Software,Ingeniero de Software,ai
 jooble56,Software,Desarrollador Backend,ai
 jooble59,Software,Ingeniero de Software,ai
 jooble61,Software,Desarrollador Backend,ia
-jooble70,Datos,Ingeniero de Datos,"ia, ai"
+jooble70,Datos,Ingeniero de Datos,ia
+jooble70,Datos,Ingeniero de Datos,ai
 jooble74,Software,Arquitecto de Software,ai
 jooble75,Software,Arquitecto de Software,ai
-jooble79,Nube,Administrador de Sistemas,ai
+jooble79,Datos,Arquitecto de Datos,ai
 jooble100,Software,Arquitecto de Software,cv
 jooble115,Software,Desarrollador Backend,cv
 jooble118,Software,Desarrollador Backend,cv
-jooble119,Software,Desarrollador Backend,"prompt engineering, ia, chatgpt, claude"
+jooble119,Software,Desarrollador Backend,prompt engineering
+jooble119,Software,Desarrollador Backend,ia
+jooble119,Software,Desarrollador Backend,chatgpt
+jooble119,Software,Desarrollador Backend,claude
 jooble127,Software,Desarrollador Backend,ia
 jooble130,Software,Desarrollador Backend,ai
-jooble134,Software,Desarrollador Full Stack,"ai, claude"
-jooble138,Software,Desarrollador Backend,"ia, llms"
+jooble134,Software,Desarrollador Full Stack,ai
+jooble134,Software,Desarrollador Full Stack,claude
+jooble138,Software,Desarrollador Backend,ia
+jooble138,Software,Desarrollador Backend,llms
 jooble149,Software,Desarrollador Full Stack,cv
 jooble155,Software,Desarrollador Frontend,ai
 jooble167,Software,Desarrollador Frontend,ai
@@ -456,25 +632,35 @@ jooble196,Software,Ingeniero de Software,ia
 jooble198,Software,Ingeniero de Software,cv
 jooble201,Software,Ingeniero de Software,ai
 jooble205,Software,Ingeniero de Software,ai
-jooble235,Nube,Arquitecto de IA,"generative ai, rag, ai, llm"
+jooble235,Nube,Arquitecto de IA,generative ai
+jooble235,Nube,Arquitecto de IA,rag
+jooble235,Nube,Arquitecto de IA,ai
+jooble235,Nube,Arquitecto de IA,llm
 jooble238,Software,Ingeniero NLP y LLM,ai
 jooble241,Datos,Ingeniero de Datos,ai
 jooble243,Nube,Ingeniero de Confiabilidad (SRE),ai
 jooble248,Datos,Científico de Datos,ai
-jooble252,Seguridad,Analista de Ciberseguridad,"ia, ai"
-jooble256,Nube,Ingeniero DevOps,"genai, ai"
-jooble262,Software,Desarrollador Backend,"ia generativa, ia"
+jooble252,Seguridad,Analista de Ciberseguridad,ia
+jooble252,Seguridad,Analista de Ciberseguridad,ai
+jooble256,Nube,Ingeniero DevOps,genai
+jooble256,Nube,Ingeniero DevOps,ai
+jooble262,Software,Desarrollador Backend,ia generativa
+jooble262,Software,Desarrollador Backend,ia
 jooble265,Nube,Ingeniero DevOps,ia
 jooble267,Software,Ingeniero de Pruebas y QA,ai
 jooble269,Software,Desarrollador Full Stack,ai
-jooble273,Software,Ingeniero de Pruebas y QA,"ai, claude"
-jooble274,Nube,Ingeniero DevOps,"ia, ai"
+jooble273,Software,Ingeniero de Pruebas y QA,ai
+jooble273,Software,Ingeniero de Pruebas y QA,claude
+jooble274,Nube,Ingeniero DevOps,ia
+jooble274,Nube,Ingeniero DevOps,ai
 jooble302,Nube,Administrador de Sistemas,cv
-jooble303,Datos,Científico de Datos,inteligencia artificial
 jooble308,Datos,Analista de Datos,machine learning
-jooble315,Software,Ingeniero de Software,"inteligencia artificial, machine learning"
-jooble316,Software,Ingeniero de Software,"inteligencia artificial, machine learning, ia"
-jooble324,Software,Ingeniero de Software,ai
+jooble315,Datos,Ingeniero de Machine Learning,inteligencia artificial
+jooble315,Datos,Ingeniero de Machine Learning,machine learning
+jooble316,Datos,Ingeniero de Machine Learning,inteligencia artificial
+jooble316,Datos,Ingeniero de Machine Learning,machine learning
+jooble316,Datos,Ingeniero de Machine Learning,ia
+jooble324,Datos,Arquitecto de Datos,ai
 jooble355,Software,Ingeniero de Software,ia
 jooble367,Software,Ingeniero de Software,cv
 jooble381,Software,Ingeniero de Software,inteligencia artificial
@@ -485,67 +671,197 @@ jooble387,Datos,Científico de Datos,ai
 jooble388,Datos,Científico de Datos,ai
 jooble389,Datos,Científico de Datos,ai
 jooble390,Datos,Científico de Datos,ai
-jooble391,Datos,Científico de Datos,"machine learning, generative ai, ai, nlp"
+jooble391,Datos,Científico de Datos,machine learning
+jooble391,Datos,Científico de Datos,generative ai
+jooble391,Datos,Científico de Datos,ai
+jooble391,Datos,Científico de Datos,nlp
 jooble392,Datos,Científico de Datos,ciencia de datos
 jooble393,Datos,Científico de Datos,ciencia de datos
 jooble397,Datos,Analista de Datos,ia
 jooble407,Nube,Administrador de Sistemas,cv
 jooble409,Software,Ingeniero NLP y LLM,ia
-jooble426,Software,Ingeniero NLP y LLM,"ai, cv"
+jooble426,Software,Ingeniero de Software,ai
+jooble426,Software,Ingeniero de Software,cv
 jooble427,Software,Desarrollador Backend,cv
-jooble436,Datos,Analista de Datos,ai
 jooble439,Datos,Analista de Datos,ciencia de datos
 jooble452,Nube,Administrador de Sistemas,inteligencia artificial
 jooble481,Datos,Científico de Datos,ia
-jooble485,Nube,Ingeniero de Plataforma,ai
-jooble501,Software,Desarrollador Full Stack,inteligencia artificial
-jooble503,Software,Desarrollador Full Stack,ai
-jooble515,Datos,Científico de Datos,"ciencia de datos, ia"
-jooble554,Nube,Ingeniero MLOps,"machine learning, ai, nlp"
-jooble555,Datos,Ingeniero de Machine Learning,machine learning
-jooble556,Datos,Ingeniero de Machine Learning,ai
-jooble557,Software,Ingeniero NLP y LLM,ai
-jooble558,Software,Ingeniero NLP y LLM,"inteligencia artificial, ia"
-jooble559,Software,Ingeniero NLP y LLM,copilot
-jooble562,Nube,Ingeniero de Plataforma,ai
-jooble563,Software,Ingeniero NLP y LLM,"inteligencia artificial, ia"
-jooble565,Software,Ingeniero NLP y LLM,"inteligencia artificial, ia generativa, ia, ai, llm"
-jooble568,Datos,Ingeniero de Datos,ai
-jooble570,Nube,Administrador de Sistemas,ai
-jooble578,Software,Desarrollador Backend,ia
-jooble580,Software,Desarrollador Backend,"data science, ai"
-jooble586,Software,Desarrollador Backend,"prompts, ai"
-jooble628,Software,Desarrollador Backend,"machine learning, data science"
-jooble629,Datos,Científico de Datos,"machine learning, ciencia de datos, ia, ai, llm"
-jooble632,Software,Desarrollador Backend,ai
-jooble635,Nube,Administrador de Sistemas,cv
-jooble639,Software,Desarrollador Backend,"ia, ai, llm"
-jooble641,Nube,Administrador de Sistemas,cv
-jooble675,Nube,Administrador de Sistemas,inteligencia artificial
-jooble685,Datos,Analista de Datos,ai
-jooble688,Datos,Analista de Datos,ai
-jooble691,Datos,Científico de Datos,ciencia de datos
-jooble692,Datos,Analista de Datos,machine learning
-jooble696,Software,Ingeniero NLP y LLM,ai
-jooble704,Software,Desarrollador Backend,"ai, copilot, github copilot"
-jooble710,Nube,Administrador de Sistemas,ai
-remote_ok1,Software,Desarrollador Backend,"artificial intelligence, prompt engineering, rag, ai, chatgpt, claude"
+jooble486,Nube,Ingeniero de Plataforma,ai
+jooble504,Software,Desarrollador Full Stack,inteligencia artificial
+jooble506,Software,Desarrollador Full Stack,ai
+jooble518,Datos,Científico de Datos,ciencia de datos
+jooble518,Datos,Científico de Datos,ia
+jooble559,Datos,Ingeniero de Machine Learning,machine learning
+jooble559,Datos,Ingeniero de Machine Learning,ai
+jooble559,Datos,Ingeniero de Machine Learning,nlp
+jooble560,Datos,Ingeniero de Machine Learning,machine learning
+jooble561,Datos,Ingeniero de Machine Learning,ai
+jooble562,Software,Ingeniero NLP y LLM,ai
+jooble563,Software,Ingeniero NLP y LLM,inteligencia artificial
+jooble563,Software,Ingeniero NLP y LLM,ia
+jooble567,Nube,Ingeniero de Plataforma,ai
+jooble568,Software,Ingeniero NLP y LLM,inteligencia artificial
+jooble568,Software,Ingeniero NLP y LLM,ia
+jooble570,Software,Ingeniero NLP y LLM,inteligencia artificial
+jooble570,Software,Ingeniero NLP y LLM,ia generativa
+jooble570,Software,Ingeniero NLP y LLM,ia
+jooble570,Software,Ingeniero NLP y LLM,ai
+jooble570,Software,Ingeniero NLP y LLM,llm
+jooble573,Datos,Ingeniero de Datos,ai
+jooble575,Software,Ingeniero de Software,ai
+jooble583,Software,Desarrollador Backend,ia
+jooble585,Software,Desarrollador Backend,data science
+jooble585,Software,Desarrollador Backend,ai
+jooble591,Software,Desarrollador Backend,prompts
+jooble591,Software,Desarrollador Backend,ai
+jooble633,Datos,Ingeniero de Machine Learning,machine learning
+jooble633,Datos,Ingeniero de Machine Learning,data science
+jooble634,Datos,Científico de Datos,machine learning
+jooble634,Datos,Científico de Datos,ciencia de datos
+jooble634,Datos,Científico de Datos,ia
+jooble634,Datos,Científico de Datos,ai
+jooble634,Datos,Científico de Datos,llm
+jooble637,Software,Desarrollador Backend,ai
+jooble640,Nube,Administrador de Sistemas,cv
+jooble644,Software,Desarrollador Backend,ia
+jooble644,Software,Desarrollador Backend,ai
+jooble644,Software,Desarrollador Backend,llm
+jooble646,Nube,Administrador de Sistemas,cv
+jooble680,Nube,Administrador de Sistemas,inteligencia artificial
+jooble693,Datos,Analista de Datos,ai
+jooble696,Datos,Científico de Datos,ciencia de datos
+jooble697,Datos,Analista de Datos,machine learning
+jooble701,Software,Ingeniero NLP y LLM,ai
+jooble709,Software,Desarrollador Backend,ai
+jooble709,Software,Desarrollador Backend,copilot
+jooble709,Software,Desarrollador Backend,github copilot
+jooble731,Nube,Ingeniero DevOps,ai
+jooble759,Software,Ingeniero de Software,cv
+jooble767,Software,Ingeniero de Software,cv
+jooble799,Software,Ingeniero de Software,artificial intelligence
+jooble799,Software,Ingeniero de Software,ai
+jooble800,Software,Ingeniero de Software,ai
+jooble801,Nube,Ingeniero Cloud,ai
+jooble803,Software,Arquitecto de Software,ai
+jooble813,Datos,Ingeniero de Machine Learning,ai
+jooble814,Software,Ingeniero NLP y LLM,ai
+jooble834,Datos,Analista de Datos,cv
+jooble847,Datos,Administrador de Bases de Datos,ia
+jooble851,Datos,Científico de Datos,ciencia de datos
+jooble861,Datos,Analista de Datos,inteligencia artificial
+jooble866,Software,Desarrollador Backend,ia generativa
+jooble866,Software,Desarrollador Backend,ia
+jooble868,Datos,Analista de Datos,ia
+jooble871,Datos,Ingeniero de Datos,cv
+jooble885,Datos,Científico de Datos,ciencia de datos
+jooble886,Datos,Científico de Datos,ciencia de datos
+jooble893,Nube,Administrador de Sistemas,cv
+jooble894,Datos,Ingeniero de Datos,cv
+jooble902,Nube,Administrador de Sistemas,inteligencia artificial
+jooble908,Nube,Administrador de Sistemas,cv
+jooble919,Redes,Ingeniero de Telecomunicaciones,cv
+jooble921,Software,Ingeniero de Software,ia
+jooble926,Software,Ingeniero de Software,inteligencia artificial
+jooble926,Software,Ingeniero de Software,ia
+jooble938,Nube,Administrador de Sistemas,cv
+jooble941,Software,Ingeniero de Software,ia
+jooble946,Software,Desarrollador Full Stack,ia
+jooble946,Software,Desarrollador Full Stack,chatgpt
+jooble946,Software,Desarrollador Full Stack,claude
+jooble951,Nube,Administrador de Sistemas,cv
+jooble965,Datos,Científico de Datos,inteligencia artificial
+jooble965,Datos,Científico de Datos,ciencia de datos
+jooble972,Datos,Científico de Datos,ciencia de datos
+jooble972,Datos,Científico de Datos,ai
+jooble983,Datos,Ingeniero de Machine Learning,inteligencia artificial
+jooble983,Datos,Ingeniero de Machine Learning,machine learning
+jooble983,Datos,Ingeniero de Machine Learning,ia generativa
+jooble983,Datos,Ingeniero de Machine Learning,ia
+jooble983,Datos,Ingeniero de Machine Learning,ai
+jooble1063,Datos,Ingeniero de Datos,inteligencia artificial
+jooble1064,Nube,Administrador de Sistemas,inteligencia artificial
+jooble1066,Software,Ingeniero de Software,inteligencia artificial
+jooble1066,Software,Ingeniero de Software,ia
+jooble1066,Software,Ingeniero de Software,ai
+jooble1066,Software,Ingeniero de Software,cv
+jooble1068,Software,Ingeniero de Software,inteligencia artificial
+jooble1070,Software,Arquitecto de Software,inteligencia artificial
+jooble1070,Software,Arquitecto de Software,prompts
+jooble1070,Software,Arquitecto de Software,llm
+jooble1070,Software,Arquitecto de Software,chatgpt
+jooble1070,Software,Arquitecto de Software,gemini
+jooble1070,Software,Arquitecto de Software,claude
+jooble1071,Software,Arquitecto de Software,inteligencia artificial
+jooble1072,Software,Ingeniero de Software,inteligencia artificial
+jooble1072,Software,Ingeniero de Software,claude
+jooble1072,Software,Ingeniero de Software,copilot
+jooble1072,Software,Ingeniero de Software,github copilot
+jooble1075,Software,Desarrollador Full Stack,inteligencia artificial
+jooble1076,Datos,Científico de Datos,inteligencia artificial
+jooble1076,Datos,Científico de Datos,ciencia de datos
+jooble1076,Datos,Científico de Datos,ia
+jooble1081,Software,Ingeniero de Software,artificial intelligence
+jooble1081,Software,Ingeniero de Software,ai
+jooble1095,Datos,Científico de Datos,ciencia de datos
+jooble1095,Datos,Científico de Datos,ia
+jooble1096,Nube,Administrador de Sistemas,ia
+jooble1098,Datos,Científico de Datos,ia
+jooble1099,Software,Ingeniero NLP y LLM,ia
+jooble1099,Software,Ingeniero NLP y LLM,ai
+jooble1100,Software,Desarrollador Full Stack,ia
+jooble1100,Software,Desarrollador Full Stack,claude
+jooble1101,Nube,Administrador de Sistemas,ia
+jooble1105,Nube,Administrador de Sistemas,ia
+jooble1105,Nube,Administrador de Sistemas,ai
+jooble1109,Nube,Administrador de Sistemas,ai
+jooble1111,Software,Ingeniero de Software,ai
+jooble1114,Software,Ingeniero de Pruebas y QA,ai
+jooble1118,Software,Ingeniero de Pruebas y QA,ai
+jooble1128,Datos,Analista de Datos,ai
+jooble1131,Datos,Analista de Datos,ai
+jooble1132,Software,Ingeniero de Pruebas y QA,ai
+jooble1133,Datos,Ingeniero de Machine Learning,ai
+jooble1135,Datos,Analista de Datos,ai
+jooble1135,Datos,Analista de Datos,chatgpt
+jooble1135,Datos,Analista de Datos,perplexity
+jooble1136,Datos,Analista de Datos,ai
+jooble1138,Datos,Científico de Datos,machine learning
+jooble1138,Datos,Científico de Datos,ciencia de datos
+jooble1139,Datos,Ingeniero de Machine Learning,machine learning
+jooble1139,Datos,Ingeniero de Machine Learning,data science
+jooble1140,Datos,Ingeniero de Machine Learning,machine learning
+jooble1140,Datos,Ingeniero de Machine Learning,data science
+jooble1140,Datos,Ingeniero de Machine Learning,pandas
+jooble1140,Datos,Ingeniero de Machine Learning,numpy
+jooble1141,Datos,Ingeniero de Machine Learning,machine learning
+jooble1141,Datos,Ingeniero de Machine Learning,generative ai
+jooble1141,Datos,Ingeniero de Machine Learning,ai
+jooble1141,Datos,Ingeniero de Machine Learning,nlp
+jooble1142,Datos,Ingeniero de Datos,machine learning
+jooble1146,Software,Ingeniero de Software,ia
+jooble1146,Software,Ingeniero de Software,ai
+jooble1146,Software,Ingeniero de Software,llm
+jooble1147,Software,Ingeniero NLP y LLM,generative ai
+jooble1147,Software,Ingeniero NLP y LLM,genai
+jooble1147,Software,Ingeniero NLP y LLM,rag
+jooble1147,Software,Ingeniero NLP y LLM,ai
+jooble1147,Software,Ingeniero NLP y LLM,llm
+jooble1149,Nube,Ingeniero MLOps,data science
+jooble1149,Nube,Ingeniero MLOps,genai
+jooble1149,Nube,Ingeniero MLOps,ai
+jooble1149,Nube,Ingeniero MLOps,nlp
+jooble1154,Datos,Administrador de Bases de Datos,ia
+jooble1218,Nube,Administrador de Sistemas,ai
 remote_ok2,Software,Ingeniero de Software,ai
-remote_ok5,Datos,Ingeniero de Datos,"machine learning, data science, ai, llm"
-remote_ok6,Software,Ingeniero de Pruebas y QA,ai
-remote_ok7,Software,Desarrollador Backend,"artificial intelligence, prompt engineering, rag, ai, llm, openai, anthropic"
-remote_ok8,Software,Ingeniero de Software,ai
-remote_ok9,Datos,Ingeniero de Datos,"machine learning, data science, ai, llm"
-remote_ok10,Software,Ingeniero de Software,"prompts, ai, llm, claude"
-remote_ok11,Software,Ingeniero de Software,ai
-remote_ok12,Nube,Administrador de Sistemas,"ai, cv"
-remote_ok14,Datos,Administrador de Bases de Datos,"ai, gemini, claude"
-remote_ok15,Datos,Ingeniero de Machine Learning,"machine learning, computer vision, ai, pytorch"
-remote_ok16,Software,Arquitecto de Software,"prompt engineering, ai, llm, gemini, claude, openai, anthropic"
-remote_ok17,Datos,Ingeniero de Datos,"machine learning, data science, ai, llm"
-remote_ok18,Datos,Ingeniero de Machine Learning,"machine learning, ai, llm, cv"
-remote_ok19,Software,Ingeniero de Software,"ai, chatgpt, gemini, claude"
-remote_ok20,Software,Ingeniero de Software,"rag, ai, llm"
-remote_ok21,Datos,Ingeniero de Datos,"machine learning, ai, llm"
+remote_ok14,Datos,Administrador de Bases de Datos,ai
+remote_ok14,Datos,Administrador de Bases de Datos,gemini
+remote_ok14,Datos,Administrador de Bases de Datos,claude
+remote_ok15,Datos,Ingeniero de Machine Learning,machine learning
+remote_ok15,Datos,Ingeniero de Machine Learning,computer vision
+remote_ok15,Datos,Ingeniero de Machine Learning,ai
+remote_ok15,Datos,Ingeniero de Machine Learning,pytorch
+remote_ok18,Datos,Ingeniero de Machine Learning,machine learning
+remote_ok18,Datos,Ingeniero de Machine Learning,ai
+remote_ok18,Datos,Ingeniero de Machine Learning,llm
+remote_ok18,Datos,Ingeniero de Machine Learning,cv
 remote_ok22,Software,Ingeniero de Software,ai
-remote_ok23,Redes,Ingeniero de Redes,"artificial intelligence, ai"
